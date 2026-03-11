@@ -1,0 +1,26 @@
+{
+  "brutal.honor_evo_graph_slash_evo": {
+    "category": "master",
+    "sounds": [
+      "honor_evo:brutal/honor_evo/graph_slash_evo"
+    ]
+  },
+  "brutal.honor_evo_impact": {
+    "category": "master",
+    "sounds": [
+      "honor_evo:brutal/honor_evo/honor_evo_impact"
+    ]
+  },
+  "brutal.antares_evo_slash": {
+    "category": "master",
+    "sounds": [
+      "honor_evo:brutal/antares/antares_evo_slash"
+    ]
+  },
+  "brutal.antares_evo_dash": {
+    "category": "master",
+    "sounds": [
+      "honor_evo:brutal/antares/antares_evo_dash"
+    ]
+  }
+}

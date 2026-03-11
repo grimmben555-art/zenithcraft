@@ -1,0 +1,62 @@
+# ==========================================
+# ZENITHCRAFT - WELCOME GUI SEASON 1 (FINAL)
+# ==========================================
+
+options:
+    store: &bzenithcraft.fun
+    sosmed: &f@zenithcraft.id
+
+command /joingui:
+    trigger:
+        set {_gui} to chest inventory with 6 rows named "      &0ᴢᴇɴɪᴛʜᴄʀᴀꜰᴛ sᴇᴀsᴏɴ 1"
+        
+        # --- DECORATION ---
+        set slots (0, 1, 2, 3, 5, 6, 7, 8, 45, 46, 47, 48, 50, 51, 52, 53) of {_gui} to gray stained glass pane named " "
+
+        # --- ROLE HIERARCHY (BLUE THEME) ---
+        set slot 4 of {_gui} to nether star named "&b&lʀᴀɴᴋ ʜɪᴇʀᴀʀᴄʜʏ"
+        set line 1 of lore of slot 4 of {_gui} to "&7ᴜʀᴜᴛᴀɴ ᴘᴀɴɢᴋᴀᴛ sᴇʀᴠᴇʀ:"
+        set line 2 of lore of slot 4 of {_gui} to ""
+        set line 3 of lore of slot 4 of {_gui} to "&f1. ᴋɴɪɢʜᴛ &8- &7[ &fᴋɴɪɢʜᴛ &7]"
+        set line 4 of lore of slot 4 of {_gui} to "&e2. ᴠᴀɴɢᴜᴀʀᴅ &8- &7[ &eᴠᴀɴɢᴜᴀʀᴅ &7]"
+        set line 5 of lore of slot 4 of {_gui} to "&d3. ᴇᴛᴇʀɴᴀʟ &8- &7[ &dᴇᴛᴇʀɴᴀʟ &7]"
+        set line 6 of lore of slot 4 of {_gui} to "&34. ᴍᴏɴᴀʀᴄʜ &8- &7[ &3ᴍᴏɴᴀʀᴄʜ &7]"
+        set line 7 of lore of slot 4 of {_gui} to "&b5. ᴢᴇɴɪᴛʜ &8- &7[ &bᴢᴇɴɪᴛʜ &7] &8(&lᴜʟᴛɪᴍᴀᴛᴇ&8)"
+
+        # --- FEATURE LIST ---
+        set slot 10 of {_gui} to totem of undying named "&bᴛᴏᴛᴇᴍ sᴛᴀᴄᴋ" with lore "&fᴛᴏᴛᴇᴍ ᴅᴀᴘᴀᴛ ᴅɪᴛᴜᴍᴘᴜᴋ ʜɪɴɢɢᴀ" and "&b7 ʙᴜᴀʜ &fᴅᴀʟᴀᴍ sᴀᴛᴜ sʟᴏᴛ."
+        set slot 11 of {_gui} to gold ingot named "&bᴇᴄᴏɴᴏᴍʏ sʏsᴛᴇᴍ" with lore "&fᴊᴜᴀʟ ʙᴇʟɪ ɪᴛᴇᴍ ᴅɪ" and "&fᴀᴜᴄᴛɪᴏɴ ʜᴏᴜsᴇ."
+        set slot 12 of {_gui} to chest named "&bᴅᴀɪʟʏ ʀᴇᴡᴀʀᴅs" with lore "&fᴋʟᴀɪᴍ ʜᴀᴅɪᴀʜ ʜᴀʀɪᴀɴ" and "&fᴅᴀɴ ᴍɪɴɢɢᴜᴀɴ."
+        set slot 13 of {_gui} to compass named "&bᴘʟᴀʏᴇʀ ᴡᴀʀᴘs" with lore "&fᴋᴜɴᴊᴜɴɢɪ ʟᴏᴋᴀsɪ ʙᴜᴀᴛᴀɴ" and "&fᴘᴇᴍᴀɪɴ ʟᴀɪɴ."
+        set slot 14 of {_gui} to iron sword named "&bᴀʀᴇɴᴀ ᴘᴠᴘ" with lore "&fᴜᴊɪ ᴋᴇᴛᴀɴɢᴋᴀsᴀɴ ʙᴇʀᴛᴀʀᴜɴɢ" and "&fᴅɪ ᴀʀᴇɴᴀ."
+        set slot 15 of {_gui} to campfire named "&bᴀꜰᴋ ᴢᴏɴᴇ" with lore "&fᴅᴀᴘᴀᴛᴋᴀɴ ʜᴀᴅɪᴀʜ ᴅᴇɴɢᴀɴ" and "&fʙᴇʀᴅɪᴀᴍ ᴅɪ ᴀʀᴇᴀ ᴀꜰᴋ."
+        set slot 16 of {_gui} to bundle named "&bᴠᴀᴜʟᴛ sʏsᴛᴇᴍ" with lore "&fᴘᴇɴʏɪᴍᴘᴀɴᴀɴ ᴛᴀᴍʙᴀʜᴀɴ" and "&fʏᴀɴɢ ᴀᴍᴀɴ."
+        set slot 21 of {_gui} to ender chest named "&bɢᴀᴄʜᴀ sʏsᴛᴇᴍ" with lore "&fᴜᴊɪ ᴋᴇʙᴇʀᴜɴᴛᴜɴɢᴀɴ ᴅɪ" and "&bᴛʜᴇ ɢᴏᴅ's ɢᴀᴍʙʟᴇ."
+        set slot 22 of {_gui} to ender eye named "&bɴɪɢʜᴛ ᴠɪsɪᴏɴ" with lore "&fᴋᴇᴛɪᴋ &b/ɴᴠ &fᴜɴᴛᴜᴋ ᴘᴇɴɢʟɪʜᴀᴛᴀɴ" and "&fᴛᴇʀᴀɴɢ ᴀʙᴀDIR."
+        set slot 23 of {_gui} to white bed named "&bᴛᴇʟᴇᴘᴏʀᴛᴀsɪ" with lore "&fᴀᴋsᴇs &b/sᴇᴛʜᴏᴍᴇ&f, &b/ᴛᴘᴀ&f," and "&b/ᴛᴘᴀʜᴇʀᴇ&f."
+
+        # --- INFO & SOCIALS ---
+        set slot 31 of {_gui} to book named "&3sᴇʀᴠᴇʀ ʀᴜʟᴇs" with lore "&71. &fᴅɪʟᴀʀᴀɴɢ ʜᴀᴄᴋɪɴɢ/ᴄʜᴇᴀᴛɪɴɢ", "&72. &fᴅɪʟᴀʀᴀɴɢ ɢʀɪᴇꜰɪɴɢ", "&73. &fᴅɪʟᴀʀᴀɴɢ sᴀʀᴀ/ᴛᴏxɪᴄ" and "&74. &fʜᴏʀᴍᴀᴛɪ sᴇsᴀᴍᴀ ᴘᴇᴍᴀɪɴ"
+        set slot 39 of {_gui} to experience bottle named "&3sᴏᴄɪᴀʟ ᴍᴇᴅɪᴀ" with lore "&fꜰᴏʟʟᴏᴡ ᴋᴀᴍɪ ᴅɪ:" and "&b{@sosmed}"
+        set slot 41 of {_gui} to nether star named "&3ᴡᴇʙ sᴛᴏʀᴇ" with lore "&fᴅᴜᴋᴜɴɢ sᴇʀᴠᴇʀ ᴋᴀᴍɪ ᴅɪ:" and "&b{@store}"
+
+        # --- CLOSE ---
+        set slot 49 of {_gui} to barrier named "&cᴄʟᴏsᴇ ᴍᴇɴᴜ"
+        open {_gui} to player
+
+# --- HANDLER ---
+on inventory click:
+    if name of event-inventory contains "ᴢᴇɴɪᴛʜᴄʀᴀꜰᴛ":
+        cancel event
+        if index of clicked slot is 49:
+            close player's inventory
+
+# --- AUTO OPEN HANDLER ---
+on command:
+    command is "login" or "register":
+        wait 2 seconds
+        execute player command "/joingui"
+
+on join:
+    wait 5 seconds
+    execute player command "/joingui"

@@ -1,0 +1,48 @@
+# Downloaded from https://nullforums.net/resources/samus2002-rpg-class-series-reaper.5258
+SOUL_SLICE:
+    mythicmobs-skill-id: Soul_Slice
+    modifiers:
+    - damage
+
+DEATH_SPIN:
+    mythicmobs-skill-id: Death_Spin
+    modifiers:
+    - damage
+    
+SOUL_COLLECTOR:
+    mythicmobs-skill-id: Soul_Collector
+    passive-type: TIMER
+    
+REAPING_CLAW:
+    mythicmobs-skill-id: Reaping_Claw
+    modifiers:
+    - damage
+    
+SURGE:
+    mythicmobs-skill-id: Surge
+    modifiers:
+    - damage
+    
+SOUL_SCYTHE:
+    mythicmobs-skill-id: Soul_Scythe
+    passive-type: TIMER
+    modifiers:
+    - damage
+    - heal
+    
+GOD_OF_DEATH:
+    mythicmobs-skill-id: God_Of_Death
+    modifiers:
+    - damage
+    - duration
+
+REAPER_LACERATION:
+    mythicmobs-skill-id: Reaper_Laceration
+    modifiers:
+    - damage
+    
+REAPER_FORBIDDEN_ART:
+    mythicmobs-skill-id: Reaper_Forbidden_Art
+    modifiers:
+    - damage
+# d6c5c201226340603acb09a02073aa9b92df8fe9 # 44687

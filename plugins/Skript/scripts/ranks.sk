@@ -1,0 +1,91 @@
+# ==========================================
+# ZENITHCRAFT - RANKS STORE (ULTIMATE VERSION)
+# ==========================================
+
+options:
+    p: &b&lZENITH&f&lCRAFT &8» 
+    store: zenithcraft.fun/store
+    price_vanguard: 20000
+    price_eternal: 50000
+    price_monarch: 100000
+    price_zenith: 500000
+
+command /ranks:
+    aliases: /belirank, /rankstore
+    trigger:
+        set {_gui} to a new chest inventory with 3 rows named "&8ᴢᴇɴɪᴛʜ ʀᴀɴᴋ sᴛᴏʀᴇ"
+        set slots (0,1,2,3,4,5,6,7,8,9,17,18,19,21,23,24,25,26) of {_gui} to black stained glass pane named "&7"
+        
+        # --- VANGUARD ---
+        set slot 12 of {_gui} to gold ingot named "&e&lᴠᴀɴɢᴜᴀʀᴅ ʀᴀɴᴋ" with lore "&7ʜᴀʀɢᴀ: &b20,000 ᴘᴏɪɴᴛs", "", "&bꜰᴇᴀᴛᴜʀᴇs:", "&8» &f/fly &7(ᴛᴇʀʙᴀɴɢ ᴅɪ ʟᴏʙʙʏ/sᴜʀᴠɪᴠᴀʟ)", "&8» &f/near &7(ᴄᴇᴋ ᴘᴇᴍᴀɪɴ ᴅɪ sᴇᴋɪᴛᴀʀᴍᴜ)", "&8» &f/ptime &7(ᴜʙᴀʜ ᴡᴀᴋᴛᴜ ᴘʀɪʙᴀᴅɪ)", "&8» &f/pweather &7(ᴜʙᴀʜ ᴄᴜᴀᴄᴀ ᴘʀɪʙᴀᴅɪ)", "", "&bʟɪᴍɪᴛ ᴀᴄᴄᴇss:", "&8» &fᴘʟᴀʏᴇʀ ᴠᴀᴜʟᴛ (1-3)", "&8» &fᴍᴀx 10 sᴇᴛʜᴏᴍᴇ", "", "&bʙᴏɴᴜs ʀᴇᴡᴀʀᴅ:", "&8» &fɪɴsᴛᴀɴᴛ ʙᴀʟᴀɴᴄᴇ: &a$200,000", "", "&eᴋʟɪᴋ ᴜɴᴛᴜᴋ ᴍᴇᴍʙᴇʟɪ"
+        
+        # --- ETERNAL ---
+        set slot 13 of {_gui} to amethyst shard named "&d&lᴇᴛᴇʀɴᴀʟ ʀᴀɴᴋ" with lore "&7ʜᴀʀɢᴀ: &b50,000 ᴘᴏɪɴᴛs", "", "&bꜰᴇᴀᴛᴜʀᴇs:", "&8» &fᴀʟʟ ᴠᴀɴɢᴜᴀʀᴅ ᴘᴇʀᴍs", "&8» &f/heal &7(ᴘᴜʟɪʜᴋᴀɴ ᴅᴀʀᴀʜ sᴇᴋᴇᴊᴀᴘ)", "&8» &f/feed &7(ᴘᴜʟɪʜᴋᴀɴ ʟᴀᴘᴀʀ sᴇᴋᴇᴊᴀᴘ)", "&8» &f/repair &7(ᴘᴇʀʙᴀɪᴋɪ ɪᴛᴇᴍ ᴅɪ ᴛᴀɴɢᴀɴ)", "&8» &f/anvil &7(ʙᴜᴋᴀ ᴀɴᴠɪʟ ᴅɪ ᴍᴀɴᴀ sᴀᴊᴀ)", "&8» &f/workbench &7(ʙᴜᴋᴀ ᴄʀᴀꜰᴛɪɴɢ ᴛᴀʙʟᴇ)", "", "&bʟɪᴍɪᴛ ᴀᴄᴄᴇss:", "&8» &fᴘʟᴀʏᴇʀ ᴠᴀᴜʟᴛ (1-6)", "&8» &fᴍᴀx 20 sᴇᴛʜᴏᴍᴇ", "", "&bʙᴏɴᴜs ʀᴇᴡᴀʀᴅ:", "&8» &fɪɴsᴛᴀɴᴛ ʙᴀʟᴀɴᴄᴇ: &a$500,000", "&8» &fᴀꜰᴋ ᴢᴏɴᴇ: &e$100 / 30 ᴅᴇᴛɪᴋ", "", "&eᴋʟɪᴋ ᴜɴᴛᴜᴋ ᴍᴇᴍʙᴇʟɪ"
+        
+        # --- MONARCH ---
+        set slot 14 of {_gui} to diamond named "&3&lᴍᴏɴᴀʀᴄʜ ʀᴀɴᴋ" with lore "&7ʜᴀʀɢᴀ: &b100,000 ᴘᴏɪɴᴛs", "", "&bꜰᴇᴀᴛᴜʀᴇs:", "&8» &fᴀʟʟ ᴇᴛᴇʀɴᴀʟ ᴘᴇʀᴍs", "&8» &f/repair all &7(ᴘᴇʀʙᴀɪᴋɪ sᴇᴍᴜᴀ ɪᴛᴇᴍ)", "&8» &f/nick &7(ᴜʙᴀʜ ɴᴀᴍᴀ sᴀᴍᴀʀᴀɴ)", "&8» &f/hat &7(ɢᴜɴᴀᴋᴀɴ ʙʟᴏᴄᴋ ᴅɪ ᴋᴇᴘᴀʟᴀ)", "&8» &f/time &7(ᴀᴛᴜʀ ᴡᴀᴋᴛᴜ sᴇʀᴠᴇʀ)", "&8» &f/weather &7(ᴀᴛᴜʀ ᴄᴜᴀᴄᴀ sᴇʀᴠᴇʀ)", "&8» &f/rtp nether/end &7(ʀᴛᴘ ᴅɪ ᴡᴏʀʟᴅ ʟᴀɪɴ)", "", "&bʟɪᴍɪᴛ ᴀᴄᴄᴇss:", "&8» &fᴘʟᴀʏᴇʀ ᴠᴀᴜʟᴛ (ᴜɴʟɪᴍɪᴛᴇᴅ)", "&8» &fᴍᴀx 50 sᴇᴛʜᴏᴍᴇ", "", "&bʙᴏɴᴜs ʀᴇᴡᴀʀᴅ:", "&8» &fɪɴsᴛᴀɴᴛ ʙᴀʟᴀɴᴄᴇ: &a$1,000,000", "&8» &fᴀꜰᴋ ᴢᴏɴᴇ: &e$100 / 30 ᴅᴇᴛɪᴋ", "&8» &fʙʏᴘᴀss ʀᴛᴘ ᴄᴏᴏʟᴅᴏᴡɴ", "", "&eᴋʟɪᴋ ᴜɴᴛᴜᴋ ᴍᴇᴍʙᴇʟɪ"
+        
+        # --- ZENITH ---
+        set slot 15 of {_gui} to nether star named "&b&lᴢᴇɴɪᴛʜ ʀᴀɴᴋ" with lore "&7ʜᴀʀɢᴀ: &b500,000 ᴘᴏɪɴᴛs", "", "&bꜰᴇᴀᴛᴜʀᴇs:", "&8» &fᴀʟʟ ᴍᴏɴᴀʀᴄʜ ᴘᴇʀᴍs", "&8» &f/vanish &7(ᴍᴇɴɢʜɪʟᴀɴɢ ᴛᴀᴋ ᴛᴇʀʟɪʜᴀᴛ)", "&8» &f/itemname &7(ᴜʙᴀʜ ɴᴀᴍᴀ sᴇɴᴊᴀᴛᴀᴍᴜ)", "&8» &f/itemlore &7(ᴜʙᴀʜ ᴅᴇsᴋʀɪᴘsɪ sᴇɴᴊᴀᴛᴀ)", "&8» &f/teleport &7(ᴀᴄᴄᴇss ᴛᴘ & ᴛᴘʜᴇʀᴇ)", "", "&bʟɪᴍɪᴛ ᴀᴄᴄᴇss:", "&8» &fᴘʟᴀʏᴇʀ ᴠᴀᴜʟᴛ (ᴜɴʟɪᴍɪᴛᴇᴅ)", "&8» &fᴍᴀx sᴇᴛʜᴏᴍᴇ (ᴜɴʟɪᴍɪᴛᴇᴅ)", "", "&bʙᴏɴᴜs ʀᴇᴡᴀʀᴅ:", "&8» &fɪɴsᴛᴀɴᴛ ʙᴀʟᴀɴᴄᴇ: &a$5,000,000", "&8» &fᴀꜰᴋ ᴢᴏɴᴇ: &e$100 / 30 ᴅᴇᴛɪᴋ", "&8» &fʙʏᴘᴀss ʀᴛᴘ ᴄᴏᴏʟᴅᴏᴡɴ", "", "&b&nᴜʟᴛɪᴍᴀᴛᴇ sᴜʟᴛᴀɴ ʀᴀɴᴋ"
+        
+        set {_bal} to placeholder "playerpoints_points_formatted" from player
+        set slot 20 of {_gui} to player's skull named "&bʏᴏᴜʀ ᴘʀᴏꜰɪʟᴇ" with lore "&7ᴘʟᴀʏᴇʀ: &f%player%", "", "&7sᴀʟᴅᴏ ᴘᴏɪɴᴛs: &b%{_bal}%", "", "&fᴋʟɪᴋ ᴜɴᴛᴜᴋ ʙᴇʟɪ ᴘᴏɪɴᴛs ᴅɪ:", "&b&n{@store}"
+        set slot 11 of {_gui} to iron ingot named "&fᴋɴɪɢʜᴛ" with lore "&7sᴛᴀᴛᴜs: &aᴅᴇꜰᴀᴜʟᴛ ʀᴀɴᴋ", "" and "&fᴘᴀɴɢᴋᴀᴛ ᴀᴡᴀʟ ᴘᴇᴍᴀɪɴ."
+        set slot 22 of {_gui} to arrow named "&e&lʙᴀᴄᴋ"
+        open {_gui} to player
+
+on inventory click:
+    if name of event-inventory is "&8ᴢᴇɴɪᴛʜ ʀᴀɴᴋ sᴛᴏʀᴇ":
+        cancel event
+        if index of event-slot is 20:
+            send "{@p} &fꜱɪʟᴀᴋᴀɴ ᴋᴜɴᴊᴜɴɢɪ: <link:https://{@store}>&b&nᴋʟɪᴋ ᴅɪ sɪɴɪ<reset>"
+            close player's inventory
+        else if index of event-slot is 22:
+            execute player command "/store"
+            
+        set {_price} to 0
+        set {_bal_bonus} to 0
+        if index of event-slot is 12:
+            set {_price} to {@price_vanguard}
+            set {_rank} to "vanguard"
+            set {_req} to "default"
+            set {_bal_bonus} to 200000
+        else if index of event-slot is 13:
+            set {_price} to {@price_eternal}
+            set {_rank} to "eternal"
+            set {_req} to "vanguard"
+            set {_bal_bonus} to 500000
+        else if index of event-slot is 14:
+            set {_price} to {@price_monarch}
+            set {_rank} to "monarch"
+            set {_req} to "eternal"
+            set {_bal_bonus} to 1000000
+        else if index of event-slot is 15:
+            set {_price} to {@price_zenith}
+            set {_rank} to "zenith"
+            set {_req} to "monarch"
+            set {_bal_bonus} to 5000000
+
+        if {_rank} is set:
+            if player has permission "group.%{_rank}%":
+                send "{@p} &cᴋᴀᴍᴜ sᴜᴅᴀʜ ᴍᴇᴍɪʟɪᴋɪ ʀᴀɴᴋ ɪɴɪ!"
+                stop
+            if player has permission "group.%{_req}%":
+                set {_points} to placeholder "playerpoints_points" from player parsed as number
+                if {_points} >= {_price}:
+                    execute console command "points take %player% %{_price}%"
+                    execute console command "lp user %player% parent set %{_rank}%"
+                    execute console command "eco give %player% %{_bal_bonus}%"
+                    
+                    send "{@p} &fʙᴇʀʜᴀsɪʟ ᴜᴘɢʀᴀᴅᴇ ᴋᴇ &b%uppercase {_rank}%&f!"
+                    send "{@p} &aʙᴏɴᴜs ʙᴀʟᴀɴᴄᴇ &f$%{_bal_bonus}% &aᴛᴇʟᴀʜ ᴅɪᴛᴀᴍʙᴀʜᴋᴀɴ!"
+                    play sound "entity.player.levelup" to player
+                    if {_rank} is "zenith":
+                        broadcast "&b&lᴢᴇɴɪᴛʜ&f&lᴄʀᴀꜰᴛ &8» &f%player% ᴛᴇʟᴀʜ ᴍᴇɴᴄᴀᴘᴀɪ ʀᴀɴᴋ &b&lᴢᴇɴɪᴛʜ&f!"
+                    close player's inventory
+                else:
+                    send "{@p} &cᴘᴏɪɴᴛs ᴛɪᴅᴀᴋ ᴄᴜᴋᴜᴘ!"
+                    play sound "entity.villager.no" to player
+            else:
+                send "{@p} &cᴋᴀᴍᴜ ʜᴀʀᴜs ᴍᴇᴍɪʟɪᴋɪ ʀᴀɴᴋ &b%uppercase {_req}% &cᴅᴜʟᴜ!"
+                play sound "entity.villager.no" to player

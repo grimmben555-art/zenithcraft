@@ -1,0 +1,266 @@
+[
+  {
+    "id": 1,
+    "hologramHeight": 0.0,
+    "skin": "",
+    "signature": "",
+    "skinName": "Steve",
+    "location": {
+      "world": "lobby",
+      "x": -7.5,
+      "y": 77.0,
+      "z": -19.5,
+      "yaw": 0.15977207,
+      "pitch": -1.4300512
+    },
+    "npcType": "VILLAGER",
+    "hologramLines": [
+      "&7click-to-store-zenithcraft",
+      "&b&lSTORE-ZENITHCRAFT"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "CMD",
+        "clickType": "DEFAULT",
+        "action": "store",
+        "delay": 0
+      }
+    ],
+    "bukkitAttributes": {},
+    "npcEquip": {},
+    "npcFunctions": {},
+    "customizationMap": {}
+  },
+  {
+    "id": 2,
+    "hologramHeight": 0.0,
+    "skin": "",
+    "signature": "",
+    "skinName": "Steve",
+    "location": {
+      "world": "lobby",
+      "x": 3.5,
+      "y": 76.0,
+      "z": -27.5,
+      "yaw": 89.91204,
+      "pitch": 0.36498815
+    },
+    "npcType": "VILLAGER",
+    "hologramLines": [
+      "&7click-to-sosmed",
+      "&b&lSOSMED"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "CMD",
+        "clickType": "DEFAULT",
+        "action": "sosmed",
+        "delay": 0
+      }
+    ],
+    "bukkitAttributes": {},
+    "npcEquip": {},
+    "npcFunctions": {},
+    "customizationMap": {}
+  },
+  {
+    "id": 3,
+    "hologramHeight": 0.0,
+    "skin": "",
+    "signature": "",
+    "skinName": "Steve",
+    "location": {
+      "world": "lobby",
+      "x": -7.5,
+      "y": 76.0,
+      "z": -32.5,
+      "yaw": 2.4386597,
+      "pitch": -1.4300903
+    },
+    "npcType": "VILLAGER",
+    "hologramLines": [
+      "&7click-to-rules",
+      "&b&lRULES-SERVER"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "CMD",
+        "clickType": "DEFAULT",
+        "action": "rules",
+        "delay": 0
+      }
+    ],
+    "bukkitAttributes": {},
+    "npcEquip": {},
+    "npcFunctions": {},
+    "customizationMap": {}
+  },
+  {
+    "id": 4,
+    "hologramHeight": 0.0,
+    "skin": "",
+    "signature": "",
+    "skinName": "Steve",
+    "location": {
+      "world": "lobby",
+      "x": -26.5,
+      "y": 75.0,
+      "z": -30.5,
+      "yaw": -87.40796,
+      "pitch": -1.771492
+    },
+    "npcType": "VILLAGER",
+    "hologramLines": [
+      "&7click-to-rewards",
+      "&b&lREWARDS"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "CMD",
+        "clickType": "DEFAULT",
+        "action": "rewards",
+        "delay": 0
+      }
+    ],
+    "bukkitAttributes": {},
+    "npcEquip": {},
+    "npcFunctions": {},
+    "customizationMap": {}
+  },
+  {
+    "id": 5,
+    "hologramHeight": 0.0,
+    "skin": "",
+    "signature": "",
+    "skinName": "Steve",
+    "location": {
+      "world": "lobby",
+      "x": -24.5,
+      "y": 74.5,
+      "z": -49.5,
+      "yaw": 1.6208496,
+      "pitch": 1.8185824
+    },
+    "npcType": "VILLAGER",
+    "hologramLines": [
+      "&7click-to-auction-house",
+      "&b&lAUCTION-HOUSE"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "CMD",
+        "clickType": "DEFAULT",
+        "action": "ah open",
+        "delay": 0
+      }
+    ],
+    "bukkitAttributes": {},
+    "npcEquip": {},
+    "npcFunctions": {},
+    "customizationMap": {}
+  },
+  {
+    "id": 6,
+    "hologramHeight": 0.0,
+    "skin": "",
+    "signature": "",
+    "skinName": "Steve",
+    "location": {
+      "world": "lobby",
+      "x": -16.5,
+      "y": 76.0,
+      "z": -69.5,
+      "yaw": -89.92822,
+      "pitch": -1.0984042
+    },
+    "npcType": "VILLAGER",
+    "hologramLines": [
+      "&7click-to-server-shop",
+      "&b&lSERVER-SHOP"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "CMD",
+        "clickType": "DEFAULT",
+        "action": "shop",
+        "delay": 0
+      }
+    ],
+    "bukkitAttributes": {},
+    "npcEquip": {},
+    "npcFunctions": {},
+    "customizationMap": {}
+  },
+  {
+    "id": 7,
+    "hologramHeight": 0.0,
+    "skin": "",
+    "signature": "",
+    "skinName": "Steve",
+    "location": {
+      "world": "lobby",
+      "x": -1.5,
+      "y": 77.0,
+      "z": -68.5,
+      "yaw": -0.7528076,
+      "pitch": 2.716013
+    },
+    "npcType": "VILLAGER",
+    "hologramLines": [
+      "&7click-to-warps",
+      "&b&lWARPS"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "CMD",
+        "clickType": "DEFAULT",
+        "action": "warp",
+        "delay": 0
+      }
+    ],
+    "bukkitAttributes": {},
+    "npcEquip": {},
+    "npcFunctions": {},
+    "customizationMap": {}
+  },
+  {
+    "id": 8,
+    "hologramHeight": 0.0,
+    "skin": "",
+    "signature": "",
+    "skinName": "Steve",
+    "location": {
+      "world": "lobby",
+      "x": 13.5,
+      "y": 77.0,
+      "z": -49.5,
+      "yaw": 91.35101,
+      "pitch": 4.1794643
+    },
+    "npcType": "VILLAGER",
+    "hologramLines": [
+      "&7click-to-vaults",
+      "&b&lVAULT"
+    ],
+    "refreshSkinDuration": 0,
+    "clickActions": [
+      {
+        "actionType": "CMD",
+        "clickType": "DEFAULT",
+        "action": "vault",
+        "delay": 0
+      }
+    ],
+    "bukkitAttributes": {},
+    "npcEquip": {},
+    "npcFunctions": {},
+    "customizationMap": {}
+  }
+]

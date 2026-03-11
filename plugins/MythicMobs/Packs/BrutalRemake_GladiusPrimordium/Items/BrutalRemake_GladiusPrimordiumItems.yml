@@ -1,0 +1,8 @@
+# primordium flame #
+
+Primordium_Flame:
+  Id: paper
+  Display: "&6"
+  Model: 666901
+  Hide:
+  - ATTRIBUTES

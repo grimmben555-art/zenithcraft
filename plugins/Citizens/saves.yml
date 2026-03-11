@@ -1,0 +1,461 @@
+# Citizens NPC Storage
+
+last-created-npc-id: 12
+npc:
+  '6':
+    metadata:
+      cached-skin-uuid: c15681cb-b5b8-4220-b179-6c4bd3f4e0e4
+      cached-skin-uuid-name: rules
+      nameplate-visible: 'false'
+    name: rules
+    uuid: cb8a7a8a-bf7a-4f1c-a6a4-37e586826dd7
+    traits:
+      location:
+        bodyYaw: 3.1413574
+        world: lobby
+        x: -7.5141
+        y: 76.0
+        z: -32.4507
+        yaw: 3.1414
+        pitch: 0.0
+      skintrait:
+        signature: DH+/HXxsHvFaLls4vlo+T+gpzA/2cLLdAhBNTs+oVfKnImpc/P8RxuK+Vhq/n3trtkR9Wa/vM1UKW6UYLFVmhVszPAXWMBzr7mtCl1VWqQToStJBfuuziT+ddbhYWLThsjwyBYlg0osnTgiQb5HceQu+i5fqwvZWo+6+WuhqjvBq17WZ27ukN6jyfm/1e/ecwEENjvQYRT+jQlKAPmh3nUOOj1eZ98vm0AkM8adoXsJR0yF0KMtGfUNytUiEOrrC0fxh207xe5nsFpxfFRTlpyEwe+esM2nAMBXVvHwhUvmAdroqjMi3MSWC/cmKQ6TUkmGC5pu4S9oa1CbsjJ7jeYpyXO9YjWQr6IIAySLsc673YuUSCJJ7GQDuR8cpPe5bmapjwtogGuwov1JHSY3FfxQqIX5sRgZGRGuFAhpBfSfNMgKNXy6O/AwFT1QPWd5HYdW8fsvTZztXdMcoJsBRfiYg0U4HIlm1myOvfH04w0iMsbTJN0qDEo39e/hYzcYk9C4R0O4rXcs83IkNbaZ3xeXui12uwkFVidY3ZzgpvRAwfYQCNUB9UVGq3VtJ+fuFJMuQTXRkmP3EHNoIgkyRAZWdc6LRSIz664JF+3GkJbzyG6IeFUMf/yCI5YfEHvKeGT6VTNRYY1/cTTHURREKVYTUqyxCtFBjHgtNCg3bVkM=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc3MzEyMDkyMTIwMiwKICAicHJvZmlsZUlkIiA6ICJjMTU2ODFjYmI1Yjg0MjIwYjE3OTZjNGJkM2Y0ZTBlNCIsCiAgInByb2ZpbGVOYW1lIiA6ICJSdWxlcyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS80ZDJkZWU2NzE1YjBlMjNkYzZmZDkwYTdiY2M4MDVlNjdiYzkzOWFmZjc1ZGM3NTczM2VlMzVhZWM4Y2IxYjNjIgogICAgfQogIH0KfQ==
+      commandtrait:
+        commands:
+          '0':
+            command: rules
+            hand: RIGHT
+            player: true
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+      spawned: true
+      owner:
+        uuid: 45180356-bdc5-3c25-b203-19a0f8641ad8
+      hologramtrait:
+        lines:
+          '0':
+            text: '&7right click to rules'
+            margin:
+              top: 0.0
+              bottom: 0.0
+          '1':
+            text: '&b&lRULES SERVER'
+            margin:
+              top: 0.0
+              bottom: 0.0
+      type: VILLAGER
+    traitnames: location,skintrait,inventory,scoreboardtrait,commandtrait,spawned,owner,hologramtrait,type
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '4':
+    metadata:
+      nameplate-visible: 'false'
+    name: sosmed
+    uuid: 871b1516-931e-42ed-b3d7-70747ea4d833
+    traits:
+      location:
+        bodyYaw: 90.95459
+        world: lobby
+        x: 3.3711
+        y: 76.0
+        z: -27.5313
+        yaw: 90.9546
+        pitch: 0.0
+      commandtrait:
+        commands:
+          '0':
+            command: sosmed
+            hand: RIGHT
+            player: true
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+      spawned: true
+      owner:
+        uuid: 45180356-bdc5-3c25-b203-19a0f8641ad8
+      hologramtrait:
+        lines:
+          '0':
+            text: '&7right click to sosmed'
+            margin:
+              top: 0.0
+              bottom: 0.0
+          '1':
+            text: '&b&lSOSMED'
+            margin:
+              top: 0.0
+              bottom: 0.0
+      type: VILLAGER
+    traitnames: location,skintrait,inventory,scoreboardtrait,commandtrait,spawned,owner,hologramtrait,type
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '12':
+    metadata:
+      cached-skin-uuid: c8c4e96f-0e5a-4023-8e96-1efcedc72f8a
+      cached-skin-uuid-name: vault
+      nameplate-visible: 'false'
+    name: vault
+    uuid: e96541a3-324f-4cb8-8717-f591bd5217fa
+    traits:
+      location:
+        bodyYaw: 90.664795
+        world: lobby
+        x: 13.3254
+        y: 77.0
+        z: -49.5579
+        yaw: 90.6648
+        pitch: 0.0
+      skintrait:
+        signature: JSYtgDKPLzAhGUu62xES/7h6y9ElRKUbWdu0bdQsYvLt/Lorh49uZDSTh0Ajh9E+9Xk5MmM4m/bQF47TAQ5rXoKhsluHHgL/a82S/FopBtOnfSp8Iuo6HFWlgD9XxwWOFiipBZjf21yVQEynohR8lnwr+3ADOGfqtxlRzYo7wJMewxrjAAdKpI0TePFFuS9mdQ5vV/nZXtWCwvlEcq9//J9i1MH/uA1QhVyH/bgb3p9RgEVf+jntMBje0Nn8CpqnKLF7fMqHpP3ia2reWN0hXfXyYS1s7+zfPF+3LypZ38nwNM1mHdaX/W+jYG0Rf7Cfkzd+1cQFSeZPm5+FcGNDTCwZri2Mo0RkepCoobpwRCcsUgGwnhS4iwpxw2uNoxADIUWlovxLy8a0rTfnydwurdEOWW0xw79//pJNwJN4gF75oSmGFqkEk4NKBL7fsboUqBO/C6vE17gonQaUQ/iQsEDIQO2lqMQTLMzGw6sv93XJyysrYz9ZlogpJWPu61ruol9YdDWa12voUoEvPSk1eFsK9CwxYsH9xT/2n+/zQ41yBhLHIHMqJ7Ioh7O/jgoIjEbI+EXNBmngnHjGZEQCvgSsXtmcakMCliPV+3Knmkm8/TAQwElPorESswC4pxkEL81pJZNzYM5hL7O32eTG6TEGDi0RYvrN3ctgpWyC78E=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc3MzEyMjIwNzI5MSwKICAicHJvZmlsZUlkIiA6ICJjOGM0ZTk2ZjBlNWE0MDIzOGU5NjFlZmNlZGM3MmY4YSIsCiAgInByb2ZpbGVOYW1lIiA6ICJWYXVsdCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9lZWU1MjI2MTEwMDVhY2YyNTZkYmQxNTJlOTkyYzYwYzBiYjc5NzhjYjBmMzEyNzgwNzcwMGU0NzhhZDk3NjY0IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=
+      commandtrait:
+        commands:
+          '0':
+            command: vault
+            hand: RIGHT
+            player: true
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+      spawned: true
+      owner:
+        uuid: 45180356-bdc5-3c25-b203-19a0f8641ad8
+      hologramtrait:
+        lines:
+          '0':
+            text: '&7right click to vault'
+            margin:
+              top: 0.0
+              bottom: 0.0
+          '1':
+            text: '&b&lVAULT'
+            margin:
+              top: 0.0
+              bottom: 0.0
+      type: VILLAGER
+    traitnames: location,skintrait,inventory,scoreboardtrait,commandtrait,spawned,owner,hologramtrait,type
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '8':
+    metadata:
+      nameplate-visible: 'false'
+    name: keyshop
+    uuid: 4af602b7-32a2-4167-9864-e8d3c0865ff7
+    traits:
+      location:
+        bodyYaw: -88.97949
+        world: lobby
+        x: -16.9573
+        y: 76.0
+        z: -65.3462
+        yaw: -88.9795
+        pitch: 0.0
+      spawned: true
+      owner:
+        uuid: 45180356-bdc5-3c25-b203-19a0f8641ad8
+      hologramtrait:
+        lines:
+          '0':
+            text: '&7right click to keyshop'
+            margin:
+              top: 0.0
+              bottom: 0.0
+          '1':
+            text: '&b&lKEYSHOP'
+            margin:
+              top: 0.0
+              bottom: 0.0
+      type: VILLAGER
+    traitnames: location,scoreboardtrait,spawned,owner,hologramtrait,type
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '11':
+    metadata:
+      cached-skin-uuid: 5703cc6b-ee8e-4664-9cd9-1ef09efb6e6a
+      cached-skin-uuid-name: main
+      nameplate-visible: 'false'
+    name: main
+    uuid: 0bfe85bb-d4db-48c7-b032-6dc6bdc934fd
+    traits:
+      location:
+        bodyYaw: -0.23242188
+        world: lobby
+        x: -1.4927
+        y: 77.0
+        z: -68.422
+        yaw: -0.2324
+        pitch: 0.0
+      skintrait:
+        signature: P6T/oWtLGiVRu2DFYjOSVgOg/k9QVl4iJe3dxkYwrizXk3WAMyH8lGih7lpW9UVdVX2tnj7Fzi8GLNRZxtRUIRKE3MIOvzP/sXLL9nZR180tKHzAEd6dGTm7VvABwVRocjN02PFlLy5vcqBKZIOvYQH1xx7HcB0nWNjptB1OHcBPRK/EJ8wu35np01ypdTGWhkl/1zpnUloljKqXW7mD0+iSDflae2bWaQIQL2xnH7/Msx2t6fgofIfQhu2vCBWHz7T0ap0r2dYUXWU3W3sJOIH375LSDOHkkGHe8fFPfE2gYPQmoBUinvJsX8/Q0aNZE4lhdE3A9oRzT53bY+FqCPGjPHSQ2TvFj2dsFLTe2r+CqbFwEw9ZSxN/FjP41rlOU9yHEKRvIVQVXmTQD40ssce7r1obQGX4xd4w0pi4Dy/HyQeCKspvEZIMK/5TZ9R0mCdTybdv9Tuq+0w10rrYkc2tdL3hvcQ391GK91dVpZ9EsFjIB6bODQ17fDeAZmYU8EbzBEdpQQTHkFtwM2aitLSZh8HiiY+RV2WcUfl3ZM/CDlBILmAva9O1AQoW8Z/uVPGTR62Y/Vv3aNwJ5iDf5VM32Iiff7nc/zyjTSfnEhScliAwitP5dT8Gg7B6auPB57Fl6VNujPECe15Da3XRviyVdXa2mVyHkeNOMC+G2kU=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc3MzEyMTMwNjAzOCwKICAicHJvZmlsZUlkIiA6ICI1NzAzY2M2YmVlOGU0NjY0OWNkOTFlZjA5ZWZiNmU2YSIsCiAgInByb2ZpbGVOYW1lIiA6ICJNYWluIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2RmYjI2ZjQ2ZGQ4M2NjM2E1ZTc4NWVmNDdkYTRhODRhZjU2NTYwYTlkNTU5YzM0ZjhiNDRmZDY5YWNhYWU5MDYiCiAgICB9CiAgfQp9
+      commandtrait:
+        commands:
+          '0':
+            command: warp
+            hand: RIGHT
+            player: true
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+      spawned: true
+      owner:
+        uuid: 45180356-bdc5-3c25-b203-19a0f8641ad8
+      hologramtrait:
+        lines:
+          '0':
+            text: '&7right click to warps'
+            margin:
+              top: 0.0
+              bottom: 0.0
+          '1':
+            text: '&b&lWARPS'
+            margin:
+              top: 0.0
+              bottom: 0.0
+      type: VILLAGER
+    traitnames: location,skintrait,inventory,scoreboardtrait,commandtrait,spawned,owner,hologramtrait,type
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '10':
+    metadata:
+      nameplate-visible: 'false'
+    name: server shop
+    uuid: 5b85d5f5-1825-4e9b-b580-ccebd076ee90
+    traits:
+      location:
+        bodyYaw: -89.19141
+        world: lobby
+        x: -16.9297
+        y: 76.0
+        z: -69.4075
+        yaw: -89.1914
+        pitch: 0.0
+      commandtrait:
+        commands:
+          '0':
+            command: shop
+            hand: RIGHT
+            player: true
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+      spawned: true
+      owner:
+        uuid: 45180356-bdc5-3c25-b203-19a0f8641ad8
+      hologramtrait:
+        lines:
+          '0':
+            text: '&7right click to server shop'
+            margin:
+              top: 0.0
+              bottom: 0.0
+          '1':
+            text: '&b&lSERVER SHOP'
+            margin:
+              top: 0.0
+              bottom: 0.0
+      type: VILLAGER
+    traitnames: location,scoreboardtrait,commandtrait,spawned,owner,hologramtrait,type
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '3':
+    metadata:
+      cached-skin-uuid: 1b234a3c-563a-46a4-be90-7a3c5d909dd4
+      cached-skin-uuid-name: store
+      nameplate-visible: 'false'
+    name: store
+    uuid: 01b2ee38-ca33-438d-a361-a099ff7214d5
+    traits:
+      location:
+        bodyYaw: 2.6427002
+        world: lobby
+        x: -7.5323
+        y: 77.0
+        z: -19.4841
+        yaw: 2.6427
+        pitch: 0.0
+      skintrait:
+        signature: i0AghF3qMAWU9OTpWn7gJtjOzSkVkAnLvPIiukU2VpH/v++E6BJ9XPP4so9jRhJwGqm8h6M48RvBUDNyEuZzuMWGxhY/42I6xxt5st69/vIbwMOh2TMNqrPBocRaa12hd5OHtDv2jQWLpDDHT6irfg4kAVDsqm/abGp0ifmMRdFQoJO+T3RYsxv8Wy4RDLyXyTejNBgAkgDCGG+Es7D+O/NcJD8b3cuGjHPd1VP5RqvFMuDQkGLRtJKs9/Es1Nux9DqOO0/T5HqRy13Gs47CktuoLStgjhbxgQ8ovKIo9XUGzfgQWrKyECGURAMRPyDih2KmMiA+MGExPiKxRKGlm/UovOVkx7QAgzks0/fre15/BgA6UQte4iiYfLLHRVgtu1w3AXBt6XD59hy/68oe2gXT7bZLm5AvHIINivKNGQpgsujcI6rJHpIBGFG5ds4hLODvZdqX+syuLmZKFO+YCcpIhkIW5zCGGYN6dDGoN0vJ/Pj4trfH2T77HaOVK09wDIU6+GiPxdil6pHYgiIMDFzdLwJXCqumBTEuRw002tCP4vm+o3JBf2+qX9p1YDgU6aTafpbE/uuFOwqkvz3MoyBRkAGetSTRVgxkR98NcuVQkpntjdKgRuCRk1OXadcEy+WHksNiiRRmx5dh6razYgp13Y7ba2AweUAEV6RkLe4=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc3MzEyMDAzODg4OSwKICAicHJvZmlsZUlkIiA6ICIxYjIzNGEzYzU2M2E0NmE0YmU5MDdhM2M1ZDkwOWRkNCIsCiAgInByb2ZpbGVOYW1lIiA6ICJTdG9yZSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS80YWYwMTllYThkNDlkMDI1MzU3ZjBiODljMDQ1MDc0OTQ2MGQzOWIwNTM5NjdkYzZjNzQ1ZmM3NzgzMWZmMjg2IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0sCiAgICAiQ0FQRSIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWZkNTUzYjM5MzU4YTI0ZWRmZTNiOGE5YTkzOWZhNWZhNGZhYTRkOWE5YzNkNmFmOGVhZmIzNzdmYTA1YzJiYiIKICAgIH0KICB9Cn0=
+      commandtrait:
+        commands:
+          '0':
+            command: store
+            hand: RIGHT
+            player: true
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+      spawned: true
+      owner:
+        uuid: 45180356-bdc5-3c25-b203-19a0f8641ad8
+      hologramtrait:
+        lines:
+          '0':
+            text: '&7right click to store'
+            margin:
+              top: 0.0
+              bottom: 0.0
+          '1':
+            text: '&b&lSTORE ZENITHCRAFT'
+            margin:
+              top: 0.0
+              bottom: 0.0
+      type: VILLAGER
+    traitnames: location,skintrait,inventory,scoreboardtrait,commandtrait,spawned,owner,hologramtrait,type
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '7':
+    metadata:
+      cached-skin-uuid: a47df667-8be9-4755-bf2c-985a1fda964b
+      cached-skin-uuid-name: auction
+      nameplate-visible: 'false'
+    name: auction
+    uuid: 7c034298-99ff-42d5-a0f0-2f23b89293b1
+    traits:
+      location:
+        bodyYaw: 1.2802734
+        world: lobby
+        x: -24.5029
+        y: 74.5
+        z: -49.4217
+        yaw: 1.2803
+        pitch: 0.0
+      skintrait:
+        signature: bvz4T97Xhoj6tOXIhz5/712FTFeTkkfwig60WbG8o+5rE/d8swRw5PDJgMMFkW1prS4ZO0rREKzinpP0q3kstLpqRI19KJw/TUO6ZgLLolQL56bFRDh1jyBTOirRa8dAtpCqa4qLXXNfYRv6a3gw/vI8pPpX8nfFcot/p4Embwgs4URdrFZIz7li7CUMEA1jKT6Agofh849TUG0rl/n0iVYbeb18MzC62jgZyR0aG813Lf83QwsLVt2nZXuMm9OYGct7u0DnZVADrNWNwvLXoIw5d/F6sk8rqF053F/YUSZDFZad+mUzczzq17DmCOFga6PSni/IqB7UuiUmJc+SM7O154xK9B27SeN40Cq/5AOaM2kdJh3agsPEkSFEfoXMpDdNX/u5QaDcOC9fZIhr0vuJcdfm5OiAEKq9elGBxHYx32xIug1186moUUjhSB2q54xIr5yStqDehuR/TQH3ImTZrdUBOwN/GnbUUyidk3wMv8L8Jw3bogODACooFlSqeYXBKMoPq/Lv/dtDui7yT3dZV9l19FPiIEGHZuluM/TL3zm7Kz89nmvzxk9s8S8uf4dTL5w0YECH1NPJE5z393WAmetDc0vZEpnHfdl0A2prvQ9ZH7NITwoIunZi8JM1bVpxqCsGLrl93ayFUFCBZRrWJE5ENLNKXT2iE7tvnZA=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc3MzEyMTAwNjQwOCwKICAicHJvZmlsZUlkIiA6ICJhNDdkZjY2NzhiZTk0NzU1YmYyYzk4NWExZmRhOTY0YiIsCiAgInByb2ZpbGVOYW1lIiA6ICJBdWN0aW9uIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2M5NTA0N2ExMjI1ZGRhYmQxYjgxMGFhZjIzNjY5NTY3OGQ0MmIxZmY4NDQ3MWM4ODMxOGMyMDRhNTU3YzdjZCIKICAgIH0KICB9Cn0=
+      commandtrait:
+        commands:
+          '0':
+            command: ah open
+            hand: RIGHT
+            player: true
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+      spawned: true
+      owner:
+        uuid: 45180356-bdc5-3c25-b203-19a0f8641ad8
+      hologramtrait:
+        lines:
+          '0':
+            text: '&7right click to auction'
+            margin:
+              top: 0.0
+              bottom: 0.0
+          '1':
+            text: '&b&lAUCTION HOUSE'
+            margin:
+              top: 0.0
+              bottom: 0.0
+      type: VILLAGER
+    traitnames: location,skintrait,inventory,scoreboardtrait,commandtrait,spawned,owner,hologramtrait,type
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '5':
+    metadata:
+      cached-skin-uuid: d7e1b4b3-0881-4917-afef-11beec4a2909
+      cached-skin-uuid-name: rewards
+      nameplate-visible: 'false'
+    name: rewards
+    uuid: bb20d20f-a029-4e1f-8e35-80df34afa8fa
+    traits:
+      location:
+        bodyYaw: -90.08984
+        world: lobby
+        x: -25.7824
+        y: 75.0
+        z: -30.5288
+        yaw: -90.0898
+        pitch: 0.0
+      skintrait:
+        signature: iWSKx/WMeU3W9MmPVtqtvAvGXXByD75X3iEo1293UUvNIPC2kjwZlY9/yBHh+0I1E8VE+/BGom5gy3nK3khOeiJSEou6DPbndeepi2yVuMKcafKXNo9UOtlAM57RX96rB5OmjojRuA/5UTm73/VxgoYroG84bjX6QN7cgcK0+11R+2OcNo5KTauV1pk6oN4F3dxjt/U25eP1yBGbtyQuaRZT+7K7R28Rt8afeas1AtVwrQcYO61uVcANQ8bikjTdqRvSSSqIYfs8AWDjbA64bHZA5hBdtGBL9xcuOk1BlqMYF++sQbHd/45ITayNFR5xOtSjR2N/1XSP0as5QiOwIZ9rp2YvS9M1M8LBPXhCbwVNEaVIqXYaJeZXwJGn1xUEoVdNcvUcx0lDCRTLTSLTPrMnSNTOq+MauUtfZTrbMQTlYk0TN1/ODaVlmajn0LtnnBSE7oUeGsWl2cnQWeJiOjRzPOdW3h/xYiyuc2wrN/QKjvr1dOJNp5eS/kAzIKTjFX8U589yYn0/aPlvEvqa+/gqwwtRd6bBkppinUyA17VPuK6roV9yQAAwIAtKtsjjpk48NV/oxzBtlvOEB3hzPq9aK0D9Zi2BktL2sfglz/Gh+kIE97wQYl3We3aMr3UbkLiX02Y49KSFYKPMTzSsadclaOIWQy5IkmykC8QLT60=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc3MzEyMDE5MjA3MSwKICAicHJvZmlsZUlkIiA6ICJkN2UxYjRiMzA4ODE0OTE3YWZlZjExYmVlYzRhMjkwOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJSZXdhcmRzIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzc4MjFhNDVmNGMwOTY1Y2JkZTk1MWM3Yjc3ODUwNTE1YTllN2RiZGZlZDVjZTNiNWZhZjBhMzYyYTEwNGM2MTQiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==
+      commandtrait:
+        commands:
+          '0':
+            command: rewards
+            hand: RIGHT
+            player: true
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+      spawned: true
+      owner:
+        uuid: 45180356-bdc5-3c25-b203-19a0f8641ad8
+      hologramtrait:
+        lines:
+          '0':
+            text: '&7right click to rewards'
+            margin:
+              top: 0.0
+              bottom: 0.0
+          '1':
+            text: '&b&lREWARDS'
+            margin:
+              top: 0.0
+              bottom: 0.0
+      type: VILLAGER
+    traitnames: location,skintrait,inventory,scoreboardtrait,commandtrait,spawned,owner,hologramtrait,type
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false

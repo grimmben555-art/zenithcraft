@@ -1,0 +1,28 @@
+GRAPH_SLASH_EVO:
+  mythicmobs-skill-id: Graph_Slash_Evo
+  modifiers:
+  - damage
+  - cooldown
+  
+ESOTERIC_DASH_EVO:
+  mythicmobs-skill-id: Esoteric_Dash_Evo
+  modifiers:
+  - cooldown
+  
+LIGHT_FLAME_ANTARES:
+  mythicmobs-skill-id: Light_Flame_Antares
+  modifiers:
+  - damage
+  - cooldown
+  
+HEAVEN_JUDGEMENT_EVO:
+  mythicmobs-skill-id: Heaven_Judgement_Evo
+  modifiers:
+  - damage
+  - cooldown
+  
+AETHER_STRIKE_EVO:
+  mythicmobs-skill-id: Aether_Strike_Evo
+  modifiers:
+  - damage
+  - cooldown

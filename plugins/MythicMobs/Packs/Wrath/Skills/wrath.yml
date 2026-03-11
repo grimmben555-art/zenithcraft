@@ -1,0 +1,306 @@
+
+#--------Satan_Strike--------#
+
+Satan_Strike:
+  Cooldown: 0.1
+  Conditions:
+  - crouching false
+  Skills:
+  - randomskill{skills=Satan_Strike_1,Satan_Strike_2,Satan_Strike_3}
+
+Satan_Strike_1:
+  Conditions:
+  - hasaurastacks{auraName=Satan_Strike_Stack;stacks=1} false
+  - hasaurastacks{auraName=Satan_Strike_Stack;stacks=2} false
+  - hasaurastacks{auraName=Soul_Strike_1} false
+  - hasaurastacks{auraName=Soul_Strike_2} false
+  - hasaurastacks{auraName=Soul_Strike_3} false
+  Skills:
+  - Aura{auraName=Satan_Strike_Stack;duration=120;maxStacks=2;delay=1} @self
+  - effect:sound{s=wrath_sounds:brutal.satan_strike;volume=1;pitch=1} @self
+  - SudoSkill{s=Wrath_Strike_1;setcasterastrigger=true} @MIR{r=2;t=Spirit_Guardian;target=armorstands}
+  - totem{md=2;c=1;oH=Satan_Strike_DAMAGE;hnp=true;hp=true;hR=2;vR=1;i=1} @forward{f=3}
+  - summon{type=Satan_Strike_1;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=7;y=0.3;sideOffset=0.5}
+  
+Satan_Strike_2:
+  Conditions:
+  - hasaurastacks{auraName=Satan_Strike_Stack;stacks=1} true
+  - hasaurastacks{auraName=Satan_Strike_Stack;stacks=2} false
+  - hasaurastacks{auraName=Soul_Strike_2} false
+  - hasaurastacks{auraName=Soul_Strike_3} false
+  Skills:
+  - Aura{auraName=Satan_Strike_Stack;duration=120;maxStacks=2;delay=1} @self
+  - effect:sound{s=wrath_sounds:brutal.satan_strike;volume=1;pitch=1} @self
+  - SudoSkill{s=Wrath_Strike_2;setcasterastrigger=true} @MIR{r=2;t=Spirit_Guardian;target=armorstands}
+  - totem{md=2;c=1;oH=Satan_Strike_DAMAGE;hnp=true;hp=true;hR=2;vR=1;i=1} @forward{f=3}
+  - summon{type=Satan_Strike_2;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=7;y=-0.5;sideOffset=-1}
+  
+Satan_Strike_3:
+  Conditions:
+  - hasaurastacks{auraName=Satan_Strike_Stack;stacks=1} false
+  - hasaurastacks{auraName=Satan_Strike_Stack;stacks=2} true
+  - hasaurastacks{auraName=Soul_Strike_1} false
+  - hasaurastacks{auraName=Soul_Strike_3} false
+  Skills:
+  - auraremove{aura=Satan_Strike_Stack;delay=1} @self
+  - effect:sound{s=wrath_sounds:brutal.satan_strike;volume=1;pitch=1} @self
+  - SudoSkill{s=Wrath_Strike_3;setcasterastrigger=true} @MIR{r=2;t=Spirit_Guardian;target=armorstands}
+  - totem{md=2;c=1;oH=Satan_Strike_DAMAGE;hnp=true;hp=true;hR=2;vR=1;i=1} @forward{f=3}
+  - summon{type=Satan_Strike_3;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=7;y=0;sideOffset=-0.8}
+  
+Satan_Strike_DAMAGE:
+  Skills:
+  - damage{a=3.5;pkb=false;hnp=true;hp=true}
+  
+
+Wrath_Strike_1:
+  TargetConditions:
+  - isChild{} true
+  Skills:
+  - state{s=attack1;lo=7} @self
+  - Aura{auraName=Soul_Strike_1;interval=1;duration=25} @self
+  - partvisibility{p=big_slash;v=true;delay=10} @self
+  - partvisibility{p=big_slash;v=false;delay=15} @self
+   
+Wrath_Strike_2:
+  TargetConditions:
+  - isChild{} true
+  Skills:
+  - state{s=attack2;lo=7} @self
+  - Aura{auraName=Soul_Strike_2;interval=1;duration=25} @self
+  - partvisibility{p=big_slash;v=true;delay=10} @self
+  - partvisibility{p=big_slash;v=false;delay=15} @self
+    
+Wrath_Strike_3:
+  TargetConditions:
+  - isChild{} true
+  Skills:
+  - state{s=attack3;lo=7} @self
+  - Aura{auraName=Soul_Strike_3;interval=1;duration=45} @self
+  
+#-------Wrath-------#
+
+Wrath:
+  Cooldown: 3
+  Conditions:
+  - crouching false
+  Skills:
+  - lunge{velocity=5;velocityY=0.2} @forward{f=12;y=0.1}
+  - summon{type=Wrath;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=0;y=0;lockpitch=true}
+  - summon{type=Wrath_rotated;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=0;y=0;lockpitch=true}
+  - effect:particles{particle=flash;hS=2;vS=1;y=0.6;speed=0;forwardOffset=0;sideOffset=0} @self
+  - summon{type=ground_crack_debris;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=0;y=0}
+  - effect:sound{s=wrath_sounds:brutal.wrath_dashes;volume=1;pitch=1} @self
+
+
+#--------Wrath_Of_Satan--------#
+
+Wrath_Of_Satan:
+  Conditions:
+  - hasaurastacks{auraName=Wrath_Of_Satan_aura} castinstead Wrath_Of_Satan_SKILL
+  Skills:
+  - Aura{auraName=Wrath_Of_Satan_aura;interval=1;duration=5} @self
+
+Wrath_Of_Satan_SKILL:
+  Cooldown: 15
+  Skills:
+  - summon{type=Wrath;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=0;y=0}
+  - summon{type=Wrath_rotated;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=0;y=0}
+  - effect:particles{particle=flash;hS=2;vS=1;y=0.6;speed=0;forwardOffset=0;sideOffset=0} @self
+  - summon{type=ground_crack_debris;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=0;y=0}
+  - delay 1
+  - effect:sound{s=wrath_sounds:brutal.wrath_of_satan;volume=1;pitch=1} @self
+  - potion{type=DAMAGE_RESISTANCE;duration=60;level=2;hasParticles=false} @self
+  - potion{type=REGENERATION;duration=40;level=2;hasParticles=false} @self
+  
+  - potion{type=SLOW;duration=40;level=50;hasParticles=false}
+  
+  
+#-------Pact_Of_Satan--------#
+
+Pact_Of_Satan:
+  Skills:
+  - Aura{auraName=lostassets_revenant_st;t=17} @self
+  - effect:sound{s=entity.iron_golem.death;volume=0.4;pitch=0.5} @self
+  - effect:sound{s=entity.wither.spawn;volume=0.2;pitch=1} @self
+  - summon{t=lostassets_revenant_skill2} @Forward{f=0;y=8;sideOffset=0;lockpitch=true}
+  - summon{t=lostassets_revenant_src_3} @Forward{f=10;y=0.0;sideOffset=0;lockpitch=true}
+  - skill{s=lostassets_revenant_src_totem} @forward{a=5;lockpitch=true}
+lostassets_revenant_src_totem:
+  Skills: 
+  - totem{ch=1;onStart=lostassets_revenant_src_dmg;int=1;hR=3;md=1}
+
+lostassets_revenant_src_dmg:
+  Skills:
+  - delay 44
+  - effect:sound{s=entity.zombie_villager.cure;volume=0.2;pitch=0.5} @self
+  - setNoDamageTicks{ticks=0;delay=1} @EntitiesNearOrigin{r=10}
+  - damage{a="30";pkb=false;hnp=true;hp=false} @EntitiesNearOrigin{r=10}
+lostassets_revenant_src_pp:
+  Skills:
+  - projectile{onTick=lostassets_revenant_src_effects;g=0;v=40;i=1;hR=1;vR=1;mr=20;hnp=true;hO=0;vO=0;sE=false;sB=false;hs=false;hfs=0;sfo=1;syo=0;tyo=1.5} @Forward{f=15;y=0;lockpitch=true};
+  - projectile{onTick=lostassets_revenant_src_effects;g=0;v=40;i=1;hR=1;vR=1;mr=20;hnp=true;hO=45;vO=0;sE=false;sB=false;hs=false;hfs=0;sfo=1;syo=0;tyo=1.5} @Forward{f=15;y=0;lockpitch=true};
+  - projectile{onTick=lostassets_revenant_src_effects;g=0;v=40;i=1;hR=1;vR=1;mr=20;hnp=true;hO=90;vO=0;sE=false;sB=false;hs=false;hfs=0;sfo=1;syo=0;tyo=1.5} @Forward{f=15;y=0;lockpitch=true};
+  - projectile{onTick=lostassets_revenant_src_effects;g=0;v=40;i=1;hR=1;vR=1;mr=20;hnp=true;hO=135;vO=0;sE=false;sB=false;hs=false;hfs=0;sfo=1;syo=0;tyo=1.5} @Forward{f=15;y=0;lockpitch=true};
+  - projectile{onTick=lostassets_revenant_src_effects;g=0;v=40;i=1;hR=1;vR=1;mr=20;hnp=true;hO=180;vO=0;sE=false;sB=false;hs=false;hfs=0;sfo=1;syo=0;tyo=1.5} @Forward{f=15;y=0;lockpitch=true};
+  - projectile{onTick=lostassets_revenant_src_effects;g=0;v=40;i=1;hR=1;vR=1;mr=20;hnp=true;hO=225;vO=0;sE=false;sB=false;hs=false;hfs=0;sfo=1;syo=0;tyo=1.5} @Forward{f=15;y=0;lockpitch=true};
+  - projectile{onTick=lostassets_revenant_src_effects;g=0;v=40;i=1;hR=1;vR=1;mr=20;hnp=true;hO=270;vO=0;sE=false;sB=false;hs=false;hfs=0;sfo=1;syo=0;tyo=1.5} @Forward{f=15;y=0;lockpitch=true};
+  - projectile{onTick=lostassets_revenant_src_effects;g=0;v=40;i=1;hR=1;vR=1;mr=20;hnp=true;hO=315;vO=0;sE=false;sB=false;hs=false;hfs=0;sfo=1;syo=0;tyo=1.5} @Forward{f=15;y=0;lockpitch=true};
+lostassets_revenant_src_effects:
+  Skills:
+  - summon{t=lostassets_revenant_src_1} @origin
+  - summon{t=lostassets_revenant_src_2} @origin
+  - effect:particles{particle=spell_witch;m=water;amount=10;hS=2;vS=1;y=0.6;speed=0;forwardOffset=0;sideOffset=0}
+  - effect:particles{particle=smoke_normal;m=water;amount=5;hS=2;vS=1;y=0.6;speed=0;forwardOffset=0;sideOffset=0}
+
+#-------Satan--------#
+
+Satan:
+  Cooldown: 0
+  Conditions:
+  - crouching castinstead Spirit_Guardian_STACK
+  - hasaura{n=Spirit_Guardian_STACK} false
+  Skills:
+  - skill{s=Spirit_Guardian_ACTIVATE} @self
+  - auraremove{aura=Spirit_Guardian_STACK} @self
+  - auraremove{aura=Soul_Strike_1} @self
+  - auraremove{aura=Soul_Strike_2} @self
+  - auraremove{aura=Soul_Strike_3} @self
+
+Spirit_Guardian_BUFF:
+  Cooldown: 20
+  Conditions:
+  - hasaurastacks{auraName=Spirit_Guardian_STOP} false
+  Skills:
+  - orbital{bulletType=MOB;mob=Spirit_Guardian;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=40000;oy=0;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0} @self
+  
+Spirit_Guardian_STACK:
+  Conditions:
+  - hasaura{n=Spirit_Guardian} false
+  - hasaurastacks{auraName=Spirit_Guardian_STACK;stacks=5} castinstead Spirit_Guardian_BUFF
+  Skills:
+  - Aura{auraName=Spirit_Guardian_STACK;duration=240;maxStacks=10} @self
+  
+Spirit_Guardian_REMOVE:
+  Cooldown: 0
+  Conditions:
+  - hasaurastacks{auraName=Spirit_Guardian} false
+  Skills:
+  - remove{delay=1} @self
+  - effect:particles{particle=redstone;color=#33ffdd;amount=20;hS=1.3;vS=1.2;y=2;speed=0;forwardOffset=-2;sideOffset=0} @self
+  - effect:particles{particle=redstone;color=#cff0ff;amount=20;hS=1.3;vS=1.2;y=2;speed=0;forwardOffset=-2;sideOffset=0} @self
+
+Spirit_Guardian_REMOVE_BUFF:
+  Cooldown: 0
+  TargetConditions:
+  - hasaurastacks{auraName=Spirit_Guardian_STOP} true
+  Skills:
+  - remove{delay=1} @self
+  - effect:particles{particle=redstone;color=#33ffdd;amount=20;hS=1.3;vS=1.2;y=2;speed=0;forwardOffset=-2;sideOffset=0} @self
+  - effect:particles{particle=redstone;color=#cff0ff;amount=20;hS=1.3;vS=1.2;y=2;speed=0;forwardOffset=-2;sideOffset=0} @self
+
+Spirit_Guardian_ACTIVATE:
+  Conditions:
+  - hasaurastacks{auraName=Spirit_Guardian_STOP} false
+  Skills:
+  - SudoSkill{s=Spirit_Guardian_SKILL1;setcasterastrigger=true} @MIR{r=2;t=Spirit_Guardian;target=armorstands}
+  
+Spirit_Guardian_SKILL1:
+  TriggerConditions:
+  - owner{} true
+  Skills:
+  - Aura{auraName=Spirit_Guardian;interval=1;duration=40} @self
+
+#--------Permaflame_Greatsword-------#
+
+Permaflame_Greatsword:
+  Skills:
+  - orbital{bulletType=MOB;mob=Permafrost_Lance1;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=20;oy=1.5;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0} @self
+  - delay 8
+  - lunge{velocity=0.45;velocityY=0.02;repeat=4;repeatinterval=1} @forward{f=12;y=0.05;lockpitch=true}
+  - effect:sound{s=entity.warden.sonic_boom;volume=0.7;pitch=1.5} @self
+  - effect:sound{s=item.trident.throw;volume=0.8;pitch=0.5} @self
+  - totem{md=2;c=1;oH=Permafrost_Lance_DAMAGE_D;hnp=true;hp=true;hR=2;vR=2;i=1} @forward{f=3;lockpitch=true}
+  - summon{type=Frost_Strike_1_ULT;amount=1;radius=0;yRadius=0;onSurface=true;delay=2} @forward{f=3;y=0.2;sideOffset=0;lockpitch=true}
+
+  - delay 7
+  
+  - orbital{bulletType=MOB;mob=Permafrost_Lance2;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=20;oy=1.5;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0} @self
+  - delay 8
+  - lunge{velocity=0.45;velocityY=0.02;repeat=4;repeatinterval=1} @forward{f=12;y=0.05;lockpitch=true}
+  - effect:sound{s=entity.warden.sonic_boom;volume=0.7;pitch=1.5} @self
+  - effect:sound{s=item.trident.throw;volume=0.8;pitch=0.5} @self
+  - totem{md=2;c=1;oH=Permafrost_Lance_DAMAGE_D;hnp=true;hp=true;hR=2;vR=2;i=1} @forward{f=3;lockpitch=true}
+  - summon{type=Frost_Strike_2_ULT;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=3;y=0.2;sideOffset=0;lockpitch=true}
+
+  - delay 7
+  
+  - orbital{bulletType=MOB;mob=Permafrost_Lance3;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=20;oy=1.5;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0} @self
+  - delay 9
+  - lunge{velocity=0.01;velocityY=1.15;repeat=4;repeatinterval=1} @forward{f=0;y=5;lockpitch=true}
+  - effect:sound{s=entity.warden.sonic_boom;volume=0.7;pitch=1.5} @self
+  - effect:sound{s=item.trident.throw;volume=0.8;pitch=0.5} @self
+  - totem{md=2;c=1;oH=Permafrost_Lance_DAMAGE_D3;hnp=true;hp=true;hR=2;vR=2;i=1} @forward{f=3;lockpitch=true}
+  - orbital{bulletType=MOB;mob=Frost_Strike_3_ULT;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=16;oy=1.5;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0} @self
+  
+  - stun{d=10;f=false;CancelOnTakeDamage=false;CancelOnDeath=true;delay=7} @self
+  
+  - delay 15
+  
+  - effect:sound{s=entity.warden.roar;volume=0.9;pitch=1.3} @self
+  - lunge{velocity=0.9;velocityY=-1.5;repeat=4;repeatinterval=1} @forward{f=3;y=-5;lockpitch=true}
+  - onDamaged{auraName=landresists;d=20;cE=true} @self
+  - projectile{bulletType=MOB;mob=Permafrost_Lance_PRO;onHitBlockSkill=Permafrost_Lance_HIT_D;v=35;i=1;hR=1;vR=1;mr=30;hnp=true;hO=0;sE=false;sB=true;hs=false;hfs=0;sfo=0;syo=5;tyo=0} @Forward{f=15;y=-20;lockpitch=true}
+
+Permafrost_Lance_HIT_D:
+  Skills:
+  - summon{type=Permafrost_Lance4;amount=1;radius=0;yRadius=0;onSurface=true} @ProjectileForward{f=5;y=6}
+  - effect:sound{s=entity.zombie.break_wooden_door;volume=0.7;pitch=1.2} @origin
+  - effect:sound{s=block.glass.break;volume=0.7;pitch=0.4} @origin
+  - effect:sound{s=entity.warden.attack_impact;volume=0.75;pitch=0.4} @origin
+  - effect:sound{s=entity.dragon_fireball.explode;volume=0.5;pitch=0.7} @origin
+  - effect:sound{s=entity.warden.death;volume=0.6;pitch=0.65} @origin
+  - summon{type=Glacier_Smash_Land;amount=1;radius=0;yRadius=0;onSurface=true} @ProjectileForward{f=2;y=1.8}
+  - summon{type=Glacier_Smash_Big2;amount=1;radius=0;yRadius=0;onSurface=true} @ProjectileForward{f=2;y=2}
+  - skill{s=Permafrost_Lance_HIT} @EntitiesNearOrigin{r=8}
+  - effect:particles{particle=flash;amount=1;hS=0;vS=0;y=0.2;speed=0.2;forwardOffset=0;sideOffset=0} @ProjectileForward{f=2;y=1.8}
+
+  
+Permafrost_Lance_HIT:
+  TargetConditions:
+  - entitytype{t=ARMOR_STAND} false
+  - mythicmobtype{t=Frost_Shield_Shield} false
+  - hasaura{n=Permafrost_Lance_HIT} false
+  - mmoCanTarget{interaction=OFFENSE_ACTION} true
+  Skills:
+  - Aura{auraName=Permafrost_Lance_HIT;duration=5}
+  - damage{a=31;pkb=true;hnp=true;hp=true;delay=1}
+  - throw{velocity=5;velocityY=-12}
+  - delay 5
+  - potion{type=SLOW;duration="<modifier.duration> * 20";level=50;hasParticles=false}
+  
+Permafrost_Lance_DAMAGE_D:
+  Skills:
+  - skill{s=Permafrost_Lance_DAMAGE} @EntitiesNearOrigin{r=7}
+  
+Permafrost_Lance_DAMAGE:
+  TargetConditions:
+  - entitytype{t=ARMOR_STAND} false
+  - mythicmobtype{t=Frost_Shield_Shield} false
+  - mmoCanTarget{interaction=OFFENSE_ACTION} true
+  Skills:
+  - damage{a=31;pkb=true;hnp=true;hp=true;delay=1}
+  - throw{velocity=10;velocityY=2}
+  
+Permafrost_Lance_DAMAGE_D3:
+  Skills:
+  - skill{s=Permafrost_Lance_DAMAGE3} @EntitiesNearOrigin{r=7}
+  
+Permafrost_Lance_DAMAGE3:
+  TargetConditions:
+  - entitytype{t=ARMOR_STAND} false
+  - mythicmobtype{t=Frost_Shield_Shield} false
+  - mmoCanTarget{interaction=OFFENSE_ACTION} true
+  Skills:
+  - damage{a=31;pkb=true;hnp=true;hp=true;delay=1}
+  - throw{velocity=0;velocityY=9}

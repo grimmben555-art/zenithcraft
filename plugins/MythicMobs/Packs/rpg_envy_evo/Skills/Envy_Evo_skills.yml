@@ -1,0 +1,452 @@
+######## created by XenzzRPG #########
+
+# Singularity_Arrow #
+
+Singularity_Arrow:
+  Skills:
+  - recoil{r=1;pitch=-3} @self
+  - effect:sound{s=envy_evo_sounds:xenzzrpg.envy_evo_arrow_shoot;volume=1.5;pitch=1} @self
+  - projectile{bulletType=MOB;mob=Singularity_Arrow;onEnd=Singularity_Arrow_END;onHit=Singularity_Arrow_HIT;v=35;i=1;hR=1;vR=1;mr=40;hnp=true;hO=0;sE=true;sB=true;hs=false;hfs=0;syo=1.5;tyo=1.5} @Forward{f=40;y=0}
+  
+Singularity_Arrow_HIT:
+  TargetConditions:
+  - owner{} false
+  - mythicmobtype{t=Retreat} false
+  - mythicmobtype{t=Blackhole_Shot} false
+  - mythicmobtype{t=Blackhole} false
+  - mythicmobtype{t=Void_Rain} false
+  - mythicmobtype{t=Void_Rain_Arrow} false
+  - mythicmobtype{t=Pulse_Arrow} false
+  - mythicmobtype{t=Void_Missile} false
+  Skills:
+  - damage{a=17} @EntitiesNearOrigin{r=3;limit=1;sort=NEAREST}
+  - skill{s=Singularity_Arrow_HIT_CHANCE} @EntitiesNearOrigin{r=3;limit=1;sort=NEAREST} 0.15
+  - effect:sound{s=envy_evo_sounds:cloud.envy_evo_arrow_shoot;volume=0.6;pitch=4} @self
+  
+Singularity_Arrow_HIT_CHANCE:
+  Skills:
+  - potion{type=WITHER;duration=60;level=5;hasParticles=false}
+  - summon{t=Gravitation_Bind_eff}
+  - skill{s=WITHER_FX_60}
+  
+Singularity_Arrow_END:
+  Skills:
+  - skill{s=Singularity_Arrow_HIT_FX} @origin
+  
+Singularity_Arrow_HIT_FX:
+  Skills:
+  - effect:particlesphere{particle=redstone;color=#ffffff;radius=1;amount=10} @origin
+  - effect:particlesphere{particle=redstone;color=#ffffff;radius=1.5;amount=15;delay=1} @origin
+  - effect:particlesphere{particle=redstone;color=#ffffff;radius=2;amount=20;delay=2} @origin
+  - effect:particlesphere{particle=redstone;color=#ffffff;radius=2.5;amount=25;delay=3} @origin
+
+# Dimensional_Horizon #
+
+Dimensional_Horizon:
+  Conditions:
+  - crouching false
+  - hasaurastacks{auraName=Pulse_Mode_aura} false
+  Skills:
+  - effect:sound{s=envy_evo_sounds:xenzzrpg.envy_evo_teleport;volume=1;pitch=1} @self
+  - summon{t=Dimensional_Horizon} @Forward{f=0;y=0;sideOffset=0;lockpitch=true}
+  - delay 10
+  - teleport{spreadh=0;spreadv=0} @Forward{f=15;y=0}
+  - delay 4
+  - Aura{auraName=Dimensional_Horizon_aura;interval=1;duration=20} @self
+  - effect:sound{s=envy_evo_sounds:xenzzrpg.envy_evo_teleport;volume=1;pitch=1} @self
+  - summon{t=Dimensional_Horizon} @Forward{f=0;y=0;sideOffset=0;lockpitch=true}
+  - summon{t=Gravitation_Bind_eff} @Forward{f=0;y=0;sideOffset=0;lockpitch=true}
+  
+Dimensional_Horizon_END:
+  Skills:
+  - teleport{spreadh=0;spreadv=0} @origin
+  
+# Void_Singularity_Shot #
+
+Void_Singularity_Shot:
+  Skills:
+  - effect:sound{s=envy_evo_sounds:xenzzrpg.envy_evo_arrow_shoot;volume=1;pitch=0.9} @self
+  - projectile{bulletType=MOB;mob=Void_Singularity_Shot;onEnd=Void_Singularity_Shot_HIT;onHit=Void_Singularity_Shot_HIT;v=35;i=1;hR=1;vR=1;mr=30;hnp=true;hO=0;sE=true;sB=true;hs=false;hfs=0;syo=1.5;tyo=1.5} @Forward{f=20;y=0}
+  
+Void_Singularity_Shot_HIT:
+  TargetConditions:
+  - owner{} false
+  - mythicmobtype{t=Retreat} false
+  - mythicmobtype{t=Blackhole_Shot} false
+  - mythicmobtype{t=Blackhole} false
+  - mythicmobtype{t=Void_Rain} false
+  - mythicmobtype{t=Void_Rain_Arrow} false
+  - mythicmobtype{t=Pulse_Arrow} false
+  - mythicmobtype{t=Void_Missile} false
+  Skills:
+  - summon{type=Void_Singularity;amount=1;radius=0;yRadius=0;onSurface=false} @origin
+  - effect:sound{s=envy_evo_sounds:xenzzrpg.envy_evo_blackhole;volume=1;pitch=1.5} @self ~onSpawn
+  
+Void_Singularity_Pull:
+  TargetConditions:
+  - owner{} false
+  Skills:
+  - pull{velocity=3.5}
+  - damage{a=10;pkb=false;hnp=true;hp=true} @EIR{r=8}
+  
+# Gravitation_Bind #
+
+Gravitation_Bind:
+  Skills:
+  - randomskill{skills=Gravitation_Bind_White,Gravitation_Bind_Black}
+
+Gravitation_Bind_White:
+  Skills:
+  - lunge{velocity=1;velocityY=-0.05;repeat=5;repeatinterval=1} @forward{f=12;y=-0.05;lockpitch=true}
+  - orbital{bulletType=MOB;mob=Gravitation_Bind_eff;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=30;oy=1.6;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0} @self
+  - orbital{bulletType=MOB;mob=Gravitation_Bind1;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=30;oy=1.6;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.1} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.2} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.3} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.4} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.5} @self
+  - delay 6
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.6} @self
+  - effect:sound{s=entity.allay.hurt;volume=0.5;pitch=0.3} @self
+  - effect:sound{s=entity.player.attack.sweep;volume=1.0;pitch=0.1} @self 
+  - effect:sound{s=item.trident.throw;volume=1.0;pitch=0.2} @self
+  - totem{md=2;c=1;oH=Gravitation_Bind_DAMAGE1_D;hnp=true;hp=true;hR=6;vR=6;i=1} @forward{f=2;lockpitch=true}
+  - delay 14
+  - randomskill{skills=Gravitation_Bind_Streak1,Gravitation_Bind_Streak1_Black}
+  - effect:sound{s=entity.evoker.prepare_summon;volume=1.0;pitch=1.5} @self
+
+Gravitation_Bind_Streak1:
+  Skills:
+  - orbital{bulletType=MOB;mob=Gravitation_Bind_eff;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=30;oy=1.6;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0} @self
+  - orbital{bulletType=MOB;mob=Gravitation_Bind2;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=30;oy=1.6;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.1} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.2} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.3} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.4} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.5} @self
+  - delay 6
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.6} @self
+  - effect:sound{s=entity.allay.hurt;volume=0.5;pitch=0.3} @self
+  - effect:sound{s=entity.player.attack.sweep;volume=1.0;pitch=0.1} @self 
+  - effect:sound{s=item.trident.throw;volume=1.0;pitch=0.2} @self
+  - summon{type=Gravitation_Bind_Slash;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=0;y=0;sideOffset=0;lockpitch=true}
+  - totem{md=2;c=1;oH=Gravitation_Bind_DAMAGE2_D;hnp=true;hp=true;hR=3;vR=3;i=1} @forward{f=5;lockpitch=true}
+  - delay 14
+  - randomskill{skills=Gravitation_Bind_Streak2,Gravitation_Bind_Streak2_Black}
+  - effect:sound{s=entity.evoker.prepare_summon;volume=1.0;pitch=2.0} @self
+
+Gravitation_Bind_Streak2:
+  Skills:
+  - orbital{bulletType=MOB;mob=Gravitation_Bind_eff;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=30;oy=1.6;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0} @self
+  - orbital{bulletType=MOB;mob=Gravitation_Bind3;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=30;oy=1.6;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.1} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.2} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.3} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.4} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.5} @self
+  - delay 6
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.6} @self
+  - effect:sound{s=entity.allay.hurt;volume=0.5;pitch=0.3} @self
+  - effect:sound{s=entity.player.attack.sweep;volume=1.0;pitch=0.1} @self 
+  - effect:sound{s=item.trident.throw;volume=1.0;pitch=0.2} @self
+  - totem{md=2;c=1;oH=Gravitation_Bind_DAMAGE1_D;hnp=true;hp=true;hR=6;vR=6;i=1} @forward{f=2;lockpitch=true}
+
+Gravitation_Bind_DAMAGE1_D:
+  Skills:
+  - skill{s=Gravitation_Bind_DAMAGE} @EntitiesNearOrigin{r=6}
+  
+Gravitation_Bind_DAMAGE:
+  TargetConditions:
+  - entitytype{t=ARMOR_STAND} false
+  Skills:
+  - effect:particles{p=end_rod;amount=3;speed=0.1;hS=0.1;vS=0.1}
+  - effect:sound{s=entity.warden.attack_impact;volume=0.7;pitch=1.4;repeat=3;repeatinterval=10} @self
+  - damage{a=20;pkb=true;hnp=true;hp=true;delay=1}
+  - potion{type=SLOW;duration=70;level=5;p=false}
+  - potion{type=WEAKNESS;duration=70;level=1;p=false}
+  - orbital{bulletType=MOB;mob=Gravitation_Bind_Bind;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=70;oy=1.6;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0}
+  - throw{velocity=-5;velocityY=1}
+
+Gravitation_Bind_DAMAGE2_D:
+  Skills:
+  - skill{s=Gravitation_Bind_DAMAGE2} @EntitiesNearOrigin{r=3}
+
+Gravitation_Bind_DAMAGE2:
+  TargetConditions:
+  - entitytype{t=ARMOR_STAND} false
+  Skills:
+  - effect:particles{p=end_rod;amount=3;speed=0.1;hS=0.1;vS=0.1}
+  - effect:sound{s=entity.warden.attack_impact;volume=0.7;pitch=1.4;repeat=3;repeatinterval=10} @self
+  - damage{a=20;pkb=true;hnp=true;hp=true;delay=1}
+  - throw{velocity=3;velocityY=8}
+
+Gravitation_Bind_Black:
+  Skills:
+  - lunge{velocity=1;velocityY=-0.05;repeat=5;repeatinterval=1} @forward{f=12;y=-0.05;lockpitch=true}
+  - orbital{bulletType=MOB;mob=Gravitation_Bind_eff_Black;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=30;oy=1.6;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0} @self
+  - orbital{bulletType=MOB;mob=Gravitation_Bind1_Black;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=30;oy=1.6;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.1} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.2} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.3} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.4} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.5} @self
+  - delay 6
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.6} @self
+  - effect:sound{s=entity.allay.hurt;volume=0.5;pitch=0.3} @self
+  - effect:sound{s=entity.player.attack.sweep;volume=1.0;pitch=0.1} @self 
+  - effect:sound{s=item.trident.throw;volume=1.0;pitch=0.2} @self
+  - totem{md=2;c=1;oH=Gravitation_Bind_Black_DAMAGE_D;hnp=true;hp=true;hR=6;vR=6;i=1} @forward{f=2;lockpitch=true}
+  - delay 14
+  - randomskill{skills=Gravitation_Bind_Streak1_Black,Gravitation_Bind_Streak1}
+  - effect:sound{s=entity.evoker.prepare_summon;volume=1.0;pitch=1.5} @self
+
+Gravitation_Bind_Streak1_Black:
+  Skills:
+  - orbital{bulletType=MOB;mob=Gravitation_Bind_eff_Black;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=30;oy=1.6;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0} @self
+  - orbital{bulletType=MOB;mob=Gravitation_Bind2_Black;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=30;oy=1.6;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.1} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.2} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.3} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.4} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.5} @self
+  - delay 6
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.6} @self
+  - effect:sound{s=entity.allay.hurt;volume=0.5;pitch=0.3} @self
+  - effect:sound{s=entity.player.attack.sweep;volume=1.0;pitch=0.1} @self 
+  - effect:sound{s=item.trident.throw;volume=1.0;pitch=0.2} @self
+  - summon{type=Gravitation_Bind_Slash_Black;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=0;y=0;sideOffset=0;lockpitch=true}
+  - totem{md=2;c=1;oH=Gravitation_Bind_DAMAGE2_D;hnp=true;hp=true;hR=3;vR=3;i=1} @forward{f=5;lockpitch=true}
+  - delay 14
+  - randomskill{skills=Gravitation_Bind_Streak2_Black,Gravitation_Bind_Streak2}
+  - effect:sound{s=entity.evoker.prepare_summon;volume=1.0;pitch=2.0} @self
+
+Gravitation_Bind_Streak2_Black:
+  Skills:
+  - orbital{bulletType=MOB;mob=Gravitation_Bind_eff_Black;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=30;oy=1.6;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0} @self
+  - orbital{bulletType=MOB;mob=Gravitation_Bind3_Black;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=30;oy=1.6;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.1} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.2} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.3} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.4} @self
+  - delay 2
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.5} @self
+  - delay 6
+  - effect:sound{s=block.chain.break;volume=2.0;pitch=0.6} @self
+  - effect:sound{s=entity.allay.hurt;volume=0.5;pitch=0.3} @self
+  - effect:sound{s=entity.player.attack.sweep;volume=1.0;pitch=0.1} @self 
+  - effect:sound{s=item.trident.throw;volume=1.0;pitch=0.2} @self
+  - totem{md=2;c=1;oH=Gravitation_Bind_Black_DAMAGE_D;hnp=true;hp=true;hR=6;vR=6;i=1} @forward{f=2;lockpitch=true}
+
+Gravitation_Bind_Black_DAMAGE_D:
+  Skills:
+  - skill{s=Gravitation_Bind_Black_DAMAGE} @EntitiesNearOrigin{r=6}
+  
+Gravitation_Bind_Black_DAMAGE:
+  TargetConditions:
+  - entitytype{t=ARMOR_STAND} false
+  Skills:
+  - effect:particles{p=end_rod;amount=3;speed=0.1;hS=0.1;vS=0.1}
+  - effect:sound{s=entity.warden.attack_impact;volume=0.7;pitch=1.4;repeat=3;repeatinterval=10} @self
+  - damage{a=20;pkb=true;hnp=true;hp=true;delay=1}
+  - potion{type=SLOW;duration=70;level=5;p=false}
+  - potion{type=WEAKNESS;duration=70;level=1;p=false}
+  - orbital{bulletType=MOB;mob=Gravitation_Bind_Bind_Black;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=70;oy=1.6;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0}
+  - throw{velocity=-5;velocityY=1}
+
+# Blackhole Brust
+
+Blackhole_Brust:
+  Conditions:
+  - crouching castinstead Blackhole_Brust_STACK
+  Skills:
+  - auraremove{aura=Blackhole_Brust_STACK} @self
+
+Blackhole_Brust_STACK:
+  Conditions:
+  - hasaurastacks{auraName=Blackhole_Brust_STACK;stacks=2} castinstead Blackhole_Brust_SKILL
+  Skills:
+  - Aura{auraName=Blackhole_Brust_STACK;duration=120;maxStacks=2} @self
+
+Blackhole_Brust_SKILL:
+  Cooldown: 6
+  Skills:
+  - projectile{bmd=true;bulletType=MOB;mob=Void_Singularity_Shot;onEnd=Blackhole_BrustArrow_HIT_D;v=30;i=1;hR=1;vR=1;mr=40;hnp=true;hO=0;sE=false;sB=true;hs=false;hfs=0;syo=2.0;tyo=1.0} @Forward{f=25;y=0.5}
+  - effect:sound{s=item.crossbow.shoot;volume=0.9;pitch=0.2} @self
+  - effect:sound{s=block.amethyst_block.hit;volume=0.9;pitch=1.0} @self
+  - effect:sound{s=block.amethyst_block.break;volume=0.9;pitch=1.5} @self
+  - effect:sound{s=block.respawn_anchor.deplete;volume=0.5;pitch=1.9} @self
+
+Blackhole_BrustArrow_HIT_D:
+  Skills:
+  - summon{type=Blackhole_BrustBlast;amount=1;radius=0;yRadius=0;onSurface=true}
+  - effect:particlering{particle=redstone;color=#000000;radius=1;points=140;amount=1;hS=0;vS=0;y=0.1} 
+  - effect:particlering{particle=redstone;color=#000000;radius=2;points=110;amount=1;hS=0;vS=0;y=0.1;delay=1} 
+  - effect:particlering{particle=redstone;color=#000000;radius=3;points=80;amount=1;hS=0;vS=0;y=0.1;delay=2} 
+  - effect:particlering{particle=redstone;color=#000000;radius=4;points=50;amount=1;hS=0;vS=0;y=0.1;delay=3} 
+  - effect:particlering{particle=redstone;color=#000000;radius=5;points=40;amount=1;hS=0;vS=0;y=0.1;delay=4} 
+  - effect:particlering{particle=redstone;color=#000000;radius=6;points=30;amount=1;hS=0;vS=0;y=0.1;delay=5} 
+  - effect:particlering{particle=redstone;color=#ffffff;radius=1;points=140;amount=1;hS=0;vS=0;y=0.1} 
+  - effect:particlering{particle=redstone;color=#ffffff;radius=2;points=110;amount=1;hS=0;vS=0;y=0.1;delay=1} 
+  - effect:particlering{particle=redstone;color=#ffffff;radius=3;points=80;amount=1;hS=0;vS=0;y=0.1;delay=2} 
+  - effect:particlering{particle=redstone;color=#ffffff;radius=4;points=50;amount=1;hS=0;vS=0;y=0.1;delay=3} 
+  - effect:particlering{particle=redstone;color=#ffffff;radius=5;points=40;amount=1;hS=0;vS=0;y=0.1;delay=4} 
+  - effect:particlering{particle=redstone;color=#ffffff;radius=6;points=30;amount=1;hS=0;vS=0;y=0.1;delay=5} 
+  - delay 13
+  - totem{md=2;c=1;oH=Blackhole_Brust_DAMAGE;hnp=true;hp=true;hR=4;vR=4;i=1;repeat=3;repeatinterval=2} @origin
+
+Blackhole_Brust_DAMAGE:
+  TargetConditions:
+  - owner false
+  - entitytype{t=ARMOR_STAND} false
+  Skills:
+  - effect:particles{p=end_rod;amount=3;speed=0.1;hS=0.1;vS=0.1}
+  - effect:sound{s=entity.warden.attack_impact;volume=0.7;pitch=1.4}
+  - damage{a=25;pkb=true;hnp=true;hp=true;delay=1}
+  - Aura{auraName=JohnDoe_DaggerCrit;duration=200;delay=1}
+
+# Summon_The_Abbys # 
+
+Summon_The_Abbys:
+  Conditions:
+  - hasaurastacks{auraName=Summon_The_Abbys_aura} castinstead Summon_The_Abbys_SKILL
+  Skills:
+  - Aura{auraName=Summon_The_Abbys_aura;interval=1;duration=5} @self
+
+Summon_The_Abbys_SKILL:
+  Cooldown: 45
+  Skills:
+  - projectile{bulletType=MOB;mob=Void_Singularity_Shot;onEnd=Summon_The_Abbys_HIT;onHit=Summon_The_Abbys_HIT;v=35;i=1;hR=1;vR=1;mr=30;hnp=true;hO=0;sE=true;sB=true;hs=false;hfs=0;syo=1.5;tyo=1.5} @Forward{f=20;y=0}
+  
+Summon_The_Abbys_HIT:
+  Skills:
+  - effect:sound{s=item.crossbow.shoot;volume=0.9;pitch=0.2} @self
+  - effect:sound{s=block.amethyst_block.hit;volume=0.9;pitch=1.0} @self
+  - effect:sound{s=block.amethyst_block.break;volume=0.9;pitch=1.5} @self
+  - effect:sound{s=block.respawn_anchor.deplete;volume=0.5;pitch=1.9} @self
+  - summon{type=Summon_The_Abbys_ArrowRain;amount=1;radius=0;yRadius=0;onSurface=true} @origin
+
+Summon_The_Abbys_ArrowRain_Act:
+  Skills:
+  - summon{type=Atas_Rose;amount=1;radius=0;yRadius=0;onSurface=true}
+  - particleorbital{r=6;points=30;t=120;i=1;vy=100;particle=end_rod} @self
+  - randomskill{skills=Summon_The_Abbys_ArrowRain1,Summon_The_Abbys_ArrowRain2,Summon_The_Abbys_ArrowRain3,Summon_The_Abbys_ArrowRain4,Summon_The_Abbys_ArrowRain5,Summon_The_Abbys_ArrowRain6,Summon_The_Abbys_ArrowRain7,Summon_The_Abbys_ArrowRain8;repeat=40;repeatinterval=2}
+  - summon{type=Summon_The_Abbys_Rose_Up;amount=1;radius=0;yRadius=0;onSurface=true}
+  - delay 30
+  - effect:sound{s=entity.ender_dragon.hurt;volume=1;pitch=0.8} @self
+  - summon{type=Summon_The_Abbys_ArrowRainRoseBlast;amount=1;radius=0;yRadius=0;onSurface=true}
+  - summon{type=Summon_The_Abbys_Spike1;amount=1;radius=8;yRadius=0;onSurface=true;repeat=10;repeatinterval=5}
+  - summon{type=Summon_The_Abbys_Spike2;amount=1;radius=8;yRadius=0;onSurface=true;repeat=10;repeatinterval=5}
+  - summon{type=Summon_The_Abbys_Spike3;amount=1;radius=8;yRadius=0;onSurface=true;repeat=10;repeatinterval=5}
+  - totem{md=2;c=1;oH=Summon_The_Abbys_Spike_DAMAGE_D;hnp=true;hp=true;hR=9;vR=9;i=1;repeat=10;repeatinterval=5} @origin
+  - delay 60
+  - summon{type=Summon_The_Abbys_Rose2;amount=1;radius=0;yRadius=0;onSurface=true}
+  - delay 13
+  - totem{md=2;c=1;oH=Summon_The_Abbys_Rose_DAMAGE;hnp=true;hp=true;hR=8;vR=8;i=1;repeat=3;repeatinterval=2} @origin
+
+Summon_The_Abbys_ArrowRain1:
+  Skills:
+  - projectile{bulletType=MOB;mob=Summon_The_Abbys_Arrow3;onTick=Summon_The_Abbys_Arrow3_Tick;onEnd=Summon_The_Abbys_RainArrow_HIT_D;v=20;i=1;hR=1;vR=1;mr=100;hnp=true;sE=false;sB=true;hs=false;hfs=0;syo=15;tyo=-10;sfo=3;sso=3} @Forward{f=3;y=0;sideOffset=3;lockpitch=true}
+
+Summon_The_Abbys_ArrowRain2:
+  Skills:
+  - projectile{bulletType=MOB;mob=Summon_The_Abbys_Arrow3;onTick=Summon_The_Abbys_Arrow3_Tick;onEnd=Summon_The_Abbys_RainArrow_HIT_D;v=20;i=1;hR=1;vR=1;mr=100;hnp=true;sE=false;sB=true;hs=false;hfs=0;syo=15;tyo=-10;sfo=-3;sso=3} @Forward{f=-3;y=0;sideOffset=3;lockpitch=true}
+
+Summon_The_Abbys_ArrowRain3:
+  Skills:
+  - projectile{bulletType=MOB;mob=Summon_The_Abbys_Arrow3;onTick=Summon_The_Abbys_Arrow3_Tick;onEnd=Summon_The_Abbys_RainArrow_HIT_D;v=20;i=1;hR=1;vR=1;mr=100;hnp=true;sE=false;sB=true;hs=false;hfs=0;syo=15;tyo=-10;sfo=3;sso=-3} @Forward{f=3;y=0;sideOffset=-3;lockpitch=true}
+
+Summon_The_Abbys_ArrowRain4:
+  Skills:
+  - projectile{bulletType=MOB;mob=Summon_The_Abbys_Arrow3;onTick=Summon_The_Abbys_Arrow3_Tick;onEnd=Summon_The_Abbys_RainArrow_HIT_D;v=20;i=1;hR=1;vR=1;mr=100;hnp=true;sE=false;sB=true;hs=false;hfs=0;syo=15;tyo=-10;sfo=-3;sso=-3} @Forward{f=-3;y=0;sideOffset=-3;lockpitch=true}
+
+Summon_The_Abbys_ArrowRain5:
+  Skills:
+  - projectile{bulletType=MOB;mob=Summon_The_Abbys_Arrow3;onTick=Summon_The_Abbys_Arrow3_Tick;onEnd=Summon_The_Abbys_RainArrow_HIT_D;v=20;i=1;hR=1;vR=1;mr=100;hnp=true;sE=false;sB=true;hs=false;hfs=0;syo=15;tyo=-10;sfo=-3.5;sso=0} @Forward{f=-3.5;y=0;sideOffset=0;lockpitch=true}
+
+Summon_The_Abbys_ArrowRain6:
+  Skills:
+  - projectile{bulletType=MOB;mob=Summon_The_Abbys_Arrow3;onTick=Summon_The_Abbys_Arrow3_Tick;onEnd=Summon_The_Abbys_RainArrow_HIT_D;v=20;i=1;hR=1;vR=1;mr=100;hnp=true;sE=false;sB=true;hs=false;hfs=0;syo=15;tyo=-10;sfo=3.5;sso=0} @Forward{f=3.5;y=0;sideOffset=0;lockpitch=true}
+
+Summon_The_Abbys_ArrowRain7:
+  Skills:
+  - projectile{bulletType=MOB;mob=Summon_The_Abbys_Arrow3;onTick=Summon_The_Abbys_Arrow3_Tick;onEnd=Summon_The_Abbys_RainArrow_HIT_D;v=20;i=1;hR=1;vR=1;mr=100;hnp=true;sE=false;sB=true;hs=false;hfs=0;syo=15;tyo=-10;sfo=0;sso=-3.5} @Forward{f=0;y=0;sideOffset=-3.5;lockpitch=true}
+
+Summon_The_Abbys_ArrowRain8:
+  Skills:
+  - projectile{bulletType=MOB;mob=Summon_The_Abbys_Arrow3;onTick=Summon_The_Abbys_Arrow3_Tick;onEnd=Summon_The_Abbys_RainArrow_HIT_D;v=20;i=1;hR=1;vR=1;mr=100;hnp=true;sE=false;sB=true;hs=false;hfs=0;syo=15;tyo=-10;sfo=0;sso=3.5} @Forward{f=0;y=0;sideOffset=3.5;lockpitch=true}
+
+Summon_The_Abbys_RainArrow_HIT_D:
+  Skills:
+  - summon{type=Summon_The_Abbys_ArrowRainBlast;amount=1;radius=0;yRadius=0;onSurface=true}
+  - effect:sound{s=null_sounds:samus.void_rain_arrow;volume=1.2;pitch=1} @self ~onSpawn
+  - delay 13
+  - totem{md=2;c=1;oH=Summon_The_Abbys_RainArrow_HIT;hnp=true;hp=true;hR=4;vR=4;i=1} @origin
+
+Summon_The_Abbys_RainArrow_HIT:
+  TargetConditions:
+  - owner false
+  - entitytype{t=ARMOR_STAND} false
+  Skills:
+  - effect:particles{p=end_rod;amount=3;speed=0.1;hS=0.1;vS=0.1}
+  - effect:sound{s=null_sounds:samus.void_rain_arrow;volume=1.2;pitch=1} @self ~onSpawn
+  - damage{a=10;pkb=true;hnp=true;hp=true;delay=1;ii=true}
+
+Summon_The_Abbys_Spike_DAMAGE_D:
+  TargetConditions:
+  - owner false
+  - entitytype{t=ARMOR_STAND} false
+  Skills:
+  - skill{s=Summon_The_Abbys_DAMAGE} @EntitiesNearOrigin{r=5}
+
+Summon_The_Abbys_DAMAGE:
+  Skills:
+  - effect:particles{p=end_rod;amount=3;speed=0.1;hS=0.1;vS=0.1}
+  - effect:sound{s=null_sounds:samus.void_rain_arrow;volume=1.2;pitch=1} @self ~onSpawn
+  - damage{a=9;pkb=true;hnp=true;hp=true;delay=1;ii=true}
+
+Summon_The_Abbys_Rose_SFX:
+  Skills:
+  - effect:sound{s=block.amethyst_block.hit;volume=2.0;pitch=0.1} @self
+  - effect:sound{s=block.amethyst_block.break;volume=2.0;pitch=0.5} @self
+  - effect:sound{s=block.respawn_anchor.deplete;volume=2.0;pitch=0.9} @self
+  - delay 13
+  - effect:sound{s=entity.iron_golem.damage;volume=0.7;pitch=0.9} @self
+  - effect:sound{s=block.amethyst_block.break;volume=2.0;pitch=0.5} @self
+  - delay 2
+  - effect:sound{s=entity.iron_golem.damage;volume=0.7;pitch=0.9} @self
+  - effect:sound{s=block.amethyst_block.break;volume=2.0;pitch=0.7} @self
+  - delay 2
+  - effect:sound{s=entity.iron_golem.damage;volume=0.7;pitch=0.9} @self
+  - effect:sound{s=block.amethyst_block.break;volume=2.0;pitch=0.9} @self
+  - delay 2
+  - effect:sound{s=entity.iron_golem.damage;volume=0.7;pitch=0.9} @self
+  - effect:sound{s=block.amethyst_block.break;volume=2.0;pitch=1.1} @self

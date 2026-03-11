@@ -1,0 +1,402 @@
+# extras bitch #
+
+VFX_Ground_Crack:
+  Type: block_display
+  DisplayOptions:
+    Block: AIR
+    Billboard: FIXED
+  Options:
+    Invincible: true
+    Collidable: false
+  Skills:
+  - model{usestatemachine=true;mid=ground_crack;lockpitch=true;scale=3} @self ~onSpawn
+  - brightness{b=15;s=15} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill;speed=1} @self ~onSpawn
+  - remove{delay=30} @self ~onSpawn
+  
+VFX_Tenebra_Impact:
+  Type: block_display
+  DisplayOptions:
+    Block: AIR
+    Billboard: FIXED
+  Options:
+    Invincible: true
+    Collidable: false
+  Skills:
+  - model{usestatemachine=true;mid=tenebra_impact;lockpitch=true;scale=2} @self ~onSpawn
+  - brightness{b=15;s=15} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill_1;speed=1} @self ~onSpawn
+  - remove{delay=30} @self ~onSpawn
+
+VFX_Tenebra_Ground_Impact:
+  Type: block_display
+  DisplayOptions:
+    Block: AIR
+    Billboard: FIXED
+  Options:
+    Invincible: true
+    Collidable: false
+  Skills:
+  - model{usestatemachine=true;mid=tenebra_ground_impact;lockpitch=true;scale=3} @self ~onSpawn
+  - brightness{b=15;s=15} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill_1;speed=1} @self ~onSpawn
+  - remove{delay=30} @self ~onSpawn
+
+# primordium flame #
+
+Primordium_Flame:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  ItemHead: air
+  Options:
+    Marker: true
+    Small: false
+    Collidable: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - mounttarget{delay=1} @owner ~onSpawn
+  - equip{item=Primordium_Flame:4} ~onSpawn
+  - remove{delay=99999} @self ~onSpawn
+
+# tenebra primordium #
+
+VFX_Tenebra_Primordium_1:
+  Type: block_display
+  DisplayOptions:
+    Block: AIR
+    Billboard: FIXED
+  Options:
+    Invincible: true
+    Collidable: false
+  Skills:
+  - model{usestatemachine=true;mid=tenebra_primordium_1;lockpitch=true;scale=3} @self ~onSpawn
+  - brightness{b=15;s=15} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill_1;speed=1.5} @self ~onSpawn
+  - effect:particles{p=flame;amount=3;hS=0.2;size=0.4;vS=0.04;speed=0.1;repeat=16;repeati=1} @modelpart{mid=scalpere_primordium_1;pid=p;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  - effect:particles{p=flame;amount=3;hS=0.2;size=0.4;vS=0.04;speed=0.1;repeat=16;repeati=1} @modelpart{mid=scalpere_primordium_1;pid=p2;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  - effect:particles{p=flame;amount=3;hS=0.2;size=0.4;vS=0.04;speed=0.1;repeat=16;repeati=1} @modelpart{mid=scalpere_primordium_1;pid=p3;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_2;np=slash;delay=2} @self ~onSpawn
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_3;np=slash;delay=4} @self ~onSpawn
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_4;np=slash;delay=5} @self ~onSpawn
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_5;np=slash;delay=6} @self ~onSpawn
+  - remove{delay=8} @self ~onSpawn
+  
+VFX_Tenebra_Primordium_2:
+  Type: block_display
+  DisplayOptions:
+    Block: AIR
+    Billboard: FIXED
+  Options:
+    Invincible: true
+    Collidable: false
+  Skills:
+  - model{usestatemachine=true;mid=tenebra_primordium_1;lockpitch=true;scale=3} @self ~onSpawn
+  - brightness{b=15;s=15} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill_2;speed=1.5} @self ~onSpawn
+  - effect:particles{p=flame;amount=3;hS=0.2;size=0.4;vS=0.04;speed=0.1;repeat=16;repeati=1} @modelpart{mid=scalpere_primordium_1;pid=p;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  - effect:particles{p=flame;amount=3;hS=0.2;size=0.4;vS=0.04;speed=0.1;repeat=16;repeati=1} @modelpart{mid=scalpere_primordium_1;pid=p2;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  - effect:particles{p=flame;amount=3;hS=0.2;size=0.4;vS=0.04;speed=0.1;repeat=16;repeati=1} @modelpart{mid=scalpere_primordium_1;pid=p3;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_2;np=slash;delay=2} @self ~onSpawn
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_3;np=slash;delay=4} @self ~onSpawn
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_4;np=slash;delay=5} @self ~onSpawn
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_5;np=slash;delay=6} @self ~onSpawn
+  - remove{delay=8} @self ~onSpawn
+  
+VFX_Tenebra_Primordium_3:
+  Type: block_display
+  DisplayOptions:
+    Block: AIR
+    Billboard: FIXED
+  Options:
+    Invincible: true
+    Collidable: false
+  Skills:
+  - model{usestatemachine=true;mid=tenebra_primordium_1;lockpitch=true;scale=3} @self ~onSpawn
+  - brightness{b=15;s=15} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill_3;speed=1.5} @self ~onSpawn
+  - effect:particles{p=flame;amount=3;hS=0.2;size=0.4;vS=0.04;speed=0.1;repeat=16;repeati=1} @modelpart{mid=scalpere_primordium_1;pid=p;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  - effect:particles{p=flame;amount=3;hS=0.2;size=0.4;vS=0.04;speed=0.1;repeat=16;repeati=1} @modelpart{mid=scalpere_primordium_1;pid=p2;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  - effect:particles{p=flame;amount=3;hS=0.2;size=0.4;vS=0.04;speed=0.1;repeat=16;repeati=1} @modelpart{mid=scalpere_primordium_1;pid=p3;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_2;np=slash;delay=2} @self ~onSpawn
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_3;np=slash;delay=4} @self ~onSpawn
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_4;np=slash;delay=5} @self ~onSpawn
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_5;np=slash;delay=6} @self ~onSpawn
+  - remove{delay=8} @self ~onSpawn
+  
+VFX_Tenebra_Primordium_4:
+  Type: block_display
+  DisplayOptions:
+    Block: AIR
+    Billboard: FIXED
+  Options:
+    Invincible: true
+    Collidable: false
+  Skills:
+  - model{usestatemachine=true;mid=tenebra_primordium_1;lockpitch=true;scale=3} @self ~onSpawn
+  - brightness{b=15;s=15} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill_4;speed=1.5} @self ~onSpawn
+  - effect:particles{p=flame;amount=3;hS=0.2;size=0.4;vS=0.04;speed=0.1;repeat=16;repeati=1} @modelpart{mid=scalpere_primordium_1;pid=p;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  - effect:particles{p=flame;amount=3;hS=0.2;size=0.4;vS=0.04;speed=0.1;repeat=16;repeati=1} @modelpart{mid=scalpere_primordium_1;pid=p2;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  - effect:particles{p=flame;amount=3;hS=0.2;size=0.4;vS=0.04;speed=0.1;repeat=16;repeati=1} @modelpart{mid=scalpere_primordium_1;pid=p3;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_2;np=slash;delay=2} @self ~onSpawn
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_3;np=slash;delay=4} @self ~onSpawn
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_4;np=slash;delay=5} @self ~onSpawn
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_5;np=slash;delay=6} @self ~onSpawn
+  - remove{delay=8} @self ~onSpawn
+  
+VFX_Tenebra_Primordium_5:
+  Type: block_display
+  DisplayOptions:
+    Block: AIR
+    Billboard: FIXED
+  Options:
+    Invincible: true
+    Collidable: false
+  Skills:
+  - model{usestatemachine=true;mid=tenebra_primordium_1;lockpitch=true;scale=3} @self ~onSpawn
+  - brightness{b=15;s=15} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill_5;speed=1.5} @self ~onSpawn
+  - effect:particles{p=flame;amount=3;hS=0.2;size=0.4;vS=0.04;speed=0.1;repeat=16;repeati=1} @modelpart{mid=scalpere_primordium_1;pid=p;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  - effect:particles{p=flame;amount=3;hS=0.2;size=0.4;vS=0.04;speed=0.1;repeat=16;repeati=1} @modelpart{mid=scalpere_primordium_1;pid=p2;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  - effect:particles{p=flame;amount=3;hS=0.2;size=0.4;vS=0.04;speed=0.1;repeat=16;repeati=1} @modelpart{mid=scalpere_primordium_1;pid=p3;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_2;np=slash;delay=2} @self ~onSpawn
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_3;np=slash;delay=4} @self ~onSpawn
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_4;np=slash;delay=5} @self ~onSpawn
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_5;np=slash;delay=6} @self ~onSpawn
+  - remove{delay=8} @self ~onSpawn
+  
+VFX_Tenebra_Primordium_6:
+  Type: block_display
+  DisplayOptions:
+    Block: AIR
+    Billboard: FIXED
+  Options:
+    Invincible: true
+    Collidable: false
+  Skills:
+  - model{usestatemachine=true;mid=tenebra_primordium_1;lockpitch=true;scale=3} @self ~onSpawn
+  - brightness{b=15;s=15} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skil_6;speed=1.5} @self ~onSpawn
+  - effect:particles{p=flame;amount=3;hS=0.2;size=0.4;vS=0.04;speed=0.1;repeat=16;repeati=1} @modelpart{mid=scalpere_primordium_1;pid=p;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  - effect:particles{p=flame;amount=3;hS=0.2;size=0.4;vS=0.04;speed=0.1;repeat=16;repeati=1} @modelpart{mid=scalpere_primordium_1;pid=p2;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  - effect:particles{p=flame;amount=3;hS=0.2;size=0.4;vS=0.04;speed=0.1;repeat=16;repeati=1} @modelpart{mid=scalpere_primordium_1;pid=p3;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_2;np=slash;delay=2} @self ~onSpawn
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_3;np=slash;delay=4} @self ~onSpawn
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_4;np=slash;delay=5} @self ~onSpawn
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_5;np=slash;delay=6} @self ~onSpawn
+  - remove{delay=8} @self ~onSpawn
+  
+VFX_Tenebra_Primordium_7:
+  Type: block_display
+  DisplayOptions:
+    Block: AIR
+    Billboard: FIXED
+  Options:
+    Invincible: true
+    Collidable: false
+  Skills:
+  - model{usestatemachine=true;mid=tenebra_primordium_1;lockpitch=true;scale=3} @self ~onSpawn
+  - brightness{b=15;s=15} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill_7;speed=1.5} @self ~onSpawn
+  - effect:particles{p=flame;amount=3;hS=0.2;size=0.4;vS=0.04;speed=0.1;repeat=16;repeati=1} @modelpart{mid=scalpere_primordium_1;pid=p;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  - effect:particles{p=flame;amount=3;hS=0.2;size=0.4;vS=0.04;speed=0.1;repeat=16;repeati=1} @modelpart{mid=scalpere_primordium_1;pid=p2;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  - effect:particles{p=flame;amount=3;hS=0.2;size=0.4;vS=0.04;speed=0.1;repeat=16;repeati=1} @modelpart{mid=scalpere_primordium_1;pid=p3;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_2;np=slash;delay=2} @self ~onSpawn
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_3;np=slash;delay=4} @self ~onSpawn
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_4;np=slash;delay=5} @self ~onSpawn
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_5;np=slash;delay=6} @self ~onSpawn
+  - remove{delay=8} @self ~onSpawn
+  
+VFX_Tenebra_Primordium_8:
+  Type: block_display
+  DisplayOptions:
+    Block: AIR
+    Billboard: FIXED
+  Options:
+    Invincible: true
+    Collidable: false
+  Skills:
+  - model{usestatemachine=true;mid=tenebra_primordium_1;lockpitch=true;scale=3} @self ~onSpawn
+  - brightness{b=15;s=15} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill_8;speed=1.5} @self ~onSpawn
+  - effect:particles{p=flame;amount=3;hS=0.2;size=0.4;vS=0.04;speed=0.1;repeat=16;repeati=1} @modelpart{mid=scalpere_primordium_1;pid=p;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  - effect:particles{p=flame;amount=3;hS=0.2;size=0.4;vS=0.04;speed=0.1;repeat=16;repeati=1} @modelpart{mid=scalpere_primordium_1;pid=p2;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  - effect:particles{p=flame;amount=3;hS=0.2;size=0.4;vS=0.04;speed=0.1;repeat=16;repeati=1} @modelpart{mid=scalpere_primordium_1;pid=p3;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_2;np=slash;delay=2} @self ~onSpawn
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_3;np=slash;delay=4} @self ~onSpawn
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_4;np=slash;delay=5} @self ~onSpawn
+  - changepart{m=tenebra_primordium_1;p=slash;nm=tenebra_primordium_5;np=slash;delay=6} @self ~onSpawn
+  - remove{delay=8} @self ~onSpawn
+  
+# vel oblivion momentum #
+
+VFX_Vel_Oblivion_Momentum_1:
+  Type: block_display
+  DisplayOptions:
+    Block: AIR
+    Billboard: FIXED
+  Options:
+    Invincible: true
+    Collidable: false
+  Skills:
+  - model{usestatemachine=true;mid=vel_oblivion_momentum;lockpitch=true;scale=1} @self ~onSpawn
+  - brightness{b=15;s=15} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=pose_1;speed=1} @self ~onSpawn
+  - remove{delay=50} @self ~onSpawn
+  
+VFX_Vel_Oblivion_Momentum_2:
+  Type: block_display
+  DisplayOptions:
+    Block: AIR
+    Billboard: FIXED
+  Options:
+    Invincible: true
+    Collidable: false
+  Skills:
+  - model{usestatemachine=true;mid=vel_oblivion_momentum;lockpitch=true;scale=1} @self ~onSpawn
+  - brightness{b=15;s=15} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=pose_2;speed=1} @self ~onSpawn
+  - remove{delay=50} @self ~onSpawn
+  
+# focea pyrograps #
+
+VFX_Fovea_Pyrograps:
+  Type: block_display
+  DisplayOptions:
+    Block: AIR
+    Billboard: FIXED
+  Options:
+    Invincible: true
+    Collidable: false
+  Skills:
+  - model{usestatemachine=true;mid=fovea_pyrograps;lockpitch=true;scale=1.5} @self ~onSpawn
+  - brightness{b=15;s=15} @self ~onSpawn
+  - skill{s=Fovea_Pyrograps_PULL} @EIR{r=5} ~onTimer:10
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill_1;speed=1} @self ~onSpawn
+  - effect:blockmask{m=netherrack;r=8;d=190;n=0.3} @self ~onSpawn
+  - effect:blockmask{m=magma_block;r=8;d=190;n=0.3} @self ~onSpawn
+  - effect:blockmask{m=gilded_blackstone;r=8;d=190;n=0.3} @self ~onSpawn
+  - effect:blockmask{m=basalt;r=8;d=190;n=0.3} @self ~onSpawn
+  - effect:blockmask{m=blackstone;r=8;d=190;n=0.3} @self ~onSpawn
+  - remove{delay=200} @self ~onSpawn
+  
+# hellcore amberquake #
+
+VFX_Hellcore_Amberquake_1:
+  Type: block_display
+  DisplayOptions:
+    Block: AIR
+    Billboard: FIXED
+  Options:
+    Invincible: true
+    Collidable: false
+  Skills:
+  - model{usestatemachine=true;mid=hellcore_amberquake;lockpitch=true;scale=1.5} @self ~onSpawn
+  - brightness{b=15;s=15} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill_1;speed=1} @self ~onSpawn
+  - remove{delay=50} @self ~onSpawn
+
+VFX_Hellcore_Amberquake_2:
+  Type: block_display
+  DisplayOptions:
+    Block: AIR
+    Billboard: FIXED
+  Options:
+    Invincible: true
+    Collidable: false
+  Skills:
+  - model{usestatemachine=true;mid=hellcore_amberquake;lockpitch=true;scale=2.9} @self ~onSpawn
+  - brightness{b=15;s=15} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill_1;speed=1} @self ~onSpawn
+  - remove{delay=50} @self ~onSpawn
+  
+VFX_Hellcore_Amberquake_3:
+  Type: block_display
+  DisplayOptions:
+    Block: AIR
+    Billboard: FIXED
+  Options:
+    Invincible: true
+    Collidable: false
+  Skills:
+  - model{usestatemachine=true;mid=hellcore_amberquake;lockpitch=true;scale=3.7} @self ~onSpawn
+  - brightness{b=15;s=15} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill_1;speed=1} @self ~onSpawn
+  - remove{delay=50} @self ~onSpawn
+  
+# vel darkheart duo #
+
+VFX_Vel_Darkheart_Duo:
+  Type: block_display
+  DisplayOptions:
+    Block: AIR
+    Billboard: FIXED
+  Options:
+    Invincible: true
+    Collidable: false
+  Skills:
+  - model{usestatemachine=true;mid=vel_darkheart_duo_fire;lockpitch=true} @self ~onSpawn
+  - brightness{b=15;s=15} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - remove{delay=150} @self ~onSpawn
+
+VFX_Vel_Darkheart_Duo_Zone:
+  Type: block_display
+  DisplayOptions:
+    Block: AIR
+    Billboard: FIXED
+  Options:
+    Invincible: true
+    Collidable: false
+  Skills:
+  - skill{s=Vel_Darkheart_Duo_BUFF} @PIR{r=20} ~onSpawn
+  - effect:blockmask{m=netherrack;r=15;d=150;n=0.3} @self ~onSpawn
+  - effect:blockmask{m=magma_block;r=15;d=150;n=0.3} @self ~onSpawn
+  - effect:blockmask{m=gilded_blackstone;r=15;d=150;n=0.3} @self ~onSpawn
+  - effect:blockmask{m=basalt;r=15;d=150;n=0.3} @self ~onSpawn
+  - effect:blockmask{m=blackstone;r=15;d=150;n=0.3} @self ~onSpawn
+  - remove{delay=150} @self ~onSpawn
+  - summon{type=VFX_Vey_Darkheart_Duo_Dark_Impact;amount=1;radius=0;yRadius=0;onSurface=true} @self ~onTimer:20
+  
+VFX_Vel_Darkheart_Duo_Dark_Impact:
+  Type: block_display
+  DisplayOptions:
+    Block: AIR
+    Billboard: FIXED
+  Options:
+    Invincible: true
+    Collidable: false
+  Skills:
+  - model{usestatemachine=true;mid=vel_dark_impact;lockpitch=true;scale=12} @self ~onSpawn
+  - brightness{b=15;s=15} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill_1;speed=1} @self ~onSpawn
+  - remove{delay=20} @self ~onSpawn

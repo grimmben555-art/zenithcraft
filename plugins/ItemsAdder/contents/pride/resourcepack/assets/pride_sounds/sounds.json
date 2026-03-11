@@ -1,0 +1,122 @@
+{
+  "brutal.dragon_aura": {
+    "category": "master",
+    "sounds": [
+      "pride:brutal/pride/dragon_aura"
+    ]
+  },
+  "brutal.dragon_breath": {
+    "category": "master",
+    "sounds": [
+      "pride:brutal/pride/dragon_breath"
+    ]
+  },
+  "brutal.dragon_impact": {
+    "category": "master",
+    "sounds": [
+      "pride:brutal/pride/dragon_impact"
+    ]
+  },
+  "brutal.dragon_leap_up": {
+    "category": "master",
+    "sounds": [
+      "pride:brutal/pride/dragon_leap_up"
+    ]
+  },
+  "brutal.dragon_pierce": {
+    "category": "master",
+    "sounds": [
+      "pride:brutal/pride/dragon_pierce"
+    ]
+  },
+  "brutal.dragon_pulse": {
+    "category": "master",
+    "sounds": [
+      "pride:brutal/pride/dragon_pulse"
+    ]
+  },
+  "brutal.dragon_roar_1": {
+    "category": "master",
+    "sounds": [
+      "pride:brutal/pride/dragon_roar_1"
+    ]
+  },
+  "brutal.dragon_roar_2": {
+    "category": "master",
+    "sounds": [
+      "pride:brutal/pride/dragon_roar_2"
+    ]
+  },
+  "brutal.dragon_slash": {
+    "category": "master",
+    "sounds": [
+      "pride:brutal/pride/dragon_slash"
+    ]
+  },
+  "brutal.dragon_slash_x": {
+    "category": "master",
+    "sounds": [
+      "pride:brutal/pride/dragon_slash_x"
+    ]
+  },
+  "brutal.dragon_smash_ground": {
+    "category": "master",
+    "sounds": [
+      "pride:brutal/pride/dragon_smash_ground"
+    ]
+  },
+  "brutal.dragon_spear_smash": {
+    "category": "master",
+    "sounds": [
+      "pride:brutal/pride/dragon_spear_smash"
+    ]
+  },
+  "brutal.dragon_wheel": {
+    "category": "master",
+    "sounds": [
+      "pride:brutal/pride/dragon_wheel"
+    ]
+  },
+  "brutal.dragon_wheel_aura": {
+    "category": "master",
+    "sounds": [
+      "pride:brutal/pride/dragon_wheel_aura"
+    ]
+  },
+  "brutal.dragonborn_smash": {
+    "category": "master",
+    "sounds": [
+      "pride:brutal/pride/dragonborn_smash"
+    ]
+  },
+  "brutal.summon_dragon_spear": {
+    "category": "master",
+    "sounds": [
+      "pride:brutal/pride/summon_dragon_spear"
+    ]
+  },
+  "brutal.dragon_wings_spread": {
+    "category": "master",
+    "sounds": [
+      "pride:brutal/pride/dragon_wings_spread"
+    ]
+  },
+  "brutal.magical_blades_summon": {
+    "category": "master",
+    "sounds": [
+      "pride:brutal/pride/magical_blades_summon"
+    ]
+  },
+  "brutal.magical_blades_shoot": {
+    "category": "master",
+    "sounds": [
+      "pride:brutal/pride/magical_blades_shoot"
+    ]
+  },
+  "brutal.magical_blades_shoot_single": {
+    "category": "master",
+    "sounds": [
+      "pride:brutal/pride/magical_blades_shoot_single"
+    ]
+  }
+}

@@ -1,0 +1,354 @@
+#====== Primordium Flame ======#
+
+Primordium_Flame:
+  Cooldown: 99999
+  Skills:
+  - Aura{auraName=Primordium_Flame;duration=99999} @self
+  - summon{type=Primordium_Flame;amount=1;radius=0;yRadius=0;onSurface=true} @self{y=-7}
+  
+#====== Tenebra Primordium ======#
+
+Tenebra_Primordium:
+  Cooldown: 0
+  Conditions:
+  - crouching false
+  Skills:
+  - skill{s=Tenebra_Primordium_CAST}
+ 
+Tenebra_Primordium_CAST:
+  Skills:
+  - skill{s=Tenebra_Primordium_1}
+  - skill{s=Tenebra_Primordium_2}
+  - skill{s=Tenebra_Primordium_3}
+  - skill{s=Tenebra_Primordium_4}
+  - skill{s=Tenebra_Primordium_5}
+  
+Tenebra_Primordium_1:
+  Conditions:
+  - hasaurastacks{auraName=Tenebra_Primordium_Stack;stacks=1} false
+  - hasaurastacks{auraName=Tenebra_Primordium_Stack;stacks=2} false
+  - hasaurastacks{auraName=Tenebra_Primordium_Stack;stacks=3} false
+  - hasaurastacks{auraName=Tenebra_Primordium_Stack;stacks=4} false
+  Skills:
+  - Aura{auraName=Tenebra_Primordium_Stack;duration=200;maxStacks=4;delay=1} @self
+  - effect:sound{s=gladius_primordium_sounds:brutal.tenebra_primordium;volume=1;pitch=<random.float.0.9to1.3>} @self
+  - totem{md=2;c=1;oH=Tenebra_Primordium_DAMAGE;hnp=true;hp=true;hR=3;vR=3;i=1} @forward{f=1;lockpitch=true}
+  - summon{type=VFX_Tenebra_Primordium_1;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=1;y=1;sideOffset=0;lockpitch=true}
+  - delay 10
+  - summon{type=VFX_Tenebra_Primordium_4;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=1;y=1;sideOffset=0;lockpitch=true}
+  - totem{md=2;c=1;oH=Tenebra_Primordium_DAMAGE;hnp=true;hp=true;hR=3;vR=3;i=1} @forward{f=1;lockpitch=true}
+  - effect:sound{s=gladius_primordium_sounds:brutal.tenebra_primordium;volume=1;pitch=<random.float.0.9to1.3>} @self
+  
+Tenebra_Primordium_2:
+  Conditions:
+  - hasaurastacks{auraName=Tenebra_Primordium_Stack;stacks=1} true
+  - hasaurastacks{auraName=Tenebra_Primordium_Stack;stacks=2} false
+  - hasaurastacks{auraName=Tenebra_Primordium_Stack;stacks=3} false
+  - hasaurastacks{auraName=Tenebra_Primordium_Stack;stacks=4} false
+  Skills:
+  - Aura{auraName=Tenebra_Primordium_Stack;duration=200;maxStacks=4;delay=1} @self
+  - effect:sound{s=gladius_primordium_sounds:brutal.tenebra_primordium;volume=1;pitch=<random.float.0.9to1.3>} @self
+  - totem{md=2;c=1;oH=Tenebra_Primordium_DAMAGE;hnp=true;hp=true;hR=3;vR=3;i=1} @forward{f=1;lockpitch=true}
+  - summon{type=VFX_Tenebra_Primordium_2;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=1;y=1;sideOffset=0;lockpitch=true}
+  - delay 10
+  - summon{type=VFX_Tenebra_Primordium_3;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=1;y=1;sideOffset=0;lockpitch=true}
+  - totem{md=2;c=1;oH=Tenebra_Primordium_DAMAGE;hnp=true;hp=true;hR=3;vR=3;i=1} @forward{f=1;lockpitch=true}
+  - effect:sound{s=gladius_primordium_sounds:brutal.tenebra_primordium;volume=1;pitch=<random.float.0.9to1.3>} @self
+  
+Tenebra_Primordium_3:
+  Conditions:
+  - hasaurastacks{auraName=Tenebra_Primordium_Stack;stacks=1} false
+  - hasaurastacks{auraName=Tenebra_Primordium_Stack;stacks=2} true
+  - hasaurastacks{auraName=Tenebra_Primordium_Stack;stacks=3} false
+  - hasaurastacks{auraName=Tenebra_Primordium_Stack;stacks=4} false
+  Skills:
+  - Aura{auraName=Tenebra_Primordium_Stack;duration=200;maxStacks=4;delay=1} @self
+  - effect:sound{s=gladius_primordium_sounds:brutal.tenebra_primordium_leap;volume=1;pitch=<random.float.0.9to1.3>} @self
+  - totem{md=2;c=1;oH=Tenebra_Primordium_DAMAGE;hnp=true;hp=true;hR=3;vR=3;i=1} @forward{f=1;lockpitch=true}
+  - summon{type=VFX_Tenebra_Primordium_7;amount=1;radius=0;yRadius=0;onSurface=true;delay=10} @forward{f=1;y=1;sideOffset=0;lockpitch=true}
+  - summon{type=VFX_Tenebra_Primordium_8;amount=1;radius=0;yRadius=0;onSurface=true;delay=10} @forward{f=1;y=1;sideOffset=0;lockpitch=true}
+  - lunge{velocity=0.1;velocityY=1} @forward{f=0.1;y=2}
+  - skill{s=Tenebra_Primordium_Lunge} @EIR{r=4}
+  - potion{type=SLOW;duration=110;level=2} @self
+  - potion{type=LEVITATION;duration=110;level=-1} @self
+  - potion{type=SLOW;duration=110;level=2;delay=2} @EIR{r=4}
+  - potion{type=LEVITATION;duration=110;level=-1;delay=2} @EIR{r=4}
+
+Tenebra_Primordium_4:
+  Conditions:
+  - hasaurastacks{auraName=Tenebra_Primordium_Stack;stacks=1} false
+  - hasaurastacks{auraName=Tenebra_Primordium_Stack;stacks=2} false
+  - hasaurastacks{auraName=Tenebra_Primordium_Stack;stacks=3} true
+  - hasaurastacks{auraName=Tenebra_Primordium_Stack;stacks=4} false
+  - hasaurastacks{auraName=Tenebra_Primordium_Stop} false
+  Skills:
+  - Aura{auraName=Tenebra_Primordium_Stack;duration=200;maxStacks=4;delay=105} @self
+  - Aura{auraName=Tenebra_Primordium_Stop;duration=109} @self
+  - effect:sound{s=gladius_primordium_sounds:brutal.tenebra_primordium;volume=1;pitch=<random.float.0.9to1.3>;repeat=15;repeati=5} @self
+  - totem{md=2;c=1;oH=Tenebra_Primordium_DAMAGE;hnp=true;hp=true;hR=3;vR=3;i=1;repeat=13;repeati=5} @forward{f=1;lockpitch=true}
+  - randomskill{skills=Tenebra_Combo_1,Tenebra_Combo_2,Tenebra_Combo_3,Tenebra_Combo_4,Tenebra_Combo_5,Tenebra_Combo_6;repeat=15;repeati=5}
+
+Tenebra_Primordium_5:
+  Conditions:
+  - hasaurastacks{auraName=Tenebra_Primordium_Stack;stacks=1} false
+  - hasaurastacks{auraName=Tenebra_Primordium_Stack;stacks=2} false
+  - hasaurastacks{auraName=Tenebra_Primordium_Stack;stacks=3} false
+  - hasaurastacks{auraName=Tenebra_Primordium_Stack;stacks=4} true
+  Skills:
+  - auraremove{aura=Tenebra_Primordium_Stack;delay=1} @self
+  - effect:sound{s=gladius_primordium_sounds:brutal.tenebra_primordium_final;volume=1;pitch=<random.float.0.9to1.3>} @self
+  - effect:sound{s=gladius_primordium_sounds:brutal.tenebra_primordium_final;volume=1;pitch=<random.float.0.9to1.3>;delay=4} @self
+  - summon{type=VFX_Ground_Crack;amount=1;radius=0;yRadius=0;onSurface=true;delay=10} @forward{f=0;y=0;sideOffset=0;lockpitch=true}
+  - summon{type=VFX_Tenebra_Impact;amount=1;radius=0;yRadius=0;onSurface=true;delay=10} @forward{f=0;y=0;sideOffset=0;lockpitch=true}
+  - lunge{velocity=2;velocityY=-100} @forward{f=4;y=-5}
+  - summon{type=VFX_Tenebra_Primordium_5;amount=1;radius=0;yRadius=0;onSurface=true;delay=15} @forward{f=4;y=0;sideOffset=1;lockpitch=true}
+  - summon{type=VFX_Tenebra_Primordium_6;amount=1;radius=0;yRadius=0;onSurface=true;delay=15} @forward{f=4;y=0;sideOffset=-1;lockpitch=true}
+  - summon{type=VFX_Tenebra_Primordium_5;amount=1;radius=0;yRadius=0;onSurface=true;delay=15} @forward{f=4;y=0;sideOffset=2;lockpitch=true}
+  - summon{type=VFX_Tenebra_Primordium_5;amount=1;radius=0;yRadius=0;onSurface=true;delay=20} @forward{f=6;y=0;sideOffset=1;lockpitch=true}
+  - summon{type=VFX_Tenebra_Primordium_6;amount=1;radius=0;yRadius=0;onSurface=true;delay=20} @forward{f=6;y=0;sideOffset=-1;lockpitch=true}
+  - summon{type=VFX_Tenebra_Primordium_5;amount=1;radius=0;yRadius=0;onSurface=true;delay=20} @forward{f=6;y=0;sideOffset=2;lockpitch=true}
+  - skill{s=Tenebra_Primordium_RING;delay=10} @self
+  - blockwave{duration=50;radius=4;radiusY=0.1;velocity=2.5;shape=sphere;hs=false;delay=10} @forward{f=0.1}
+  - summon{type=VFX_Tenebra_Ground_Impact;amount=1;radius=0;yRadius=0;onSurface=true;delay=10} @forward{f=0;y=0;sideOffset=0;lockpitch=true}
+
+Tenebra_Primordium_Lunge:
+  Skills:
+  - throw{velocity=0.01;velocityY=7}
+
+Tenebra_Combo_1:
+  Skills:
+  - totem{md=2;c=1;oH=Tenebra_Primordium_DAMAGE;hnp=true;hp=true;hR=3;vR=3;i=1} @forward{f=1;lockpitch=true}
+  - summon{type=VFX_Tenebra_Primordium_1;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=1;y=1;sideOffset=0;lockpitch=true}
+
+Tenebra_Combo_2:
+  Skills:
+  - totem{md=2;c=1;oH=Tenebra_Primordium_DAMAGE;hnp=true;hp=true;hR=3;vR=3;i=1} @forward{f=1;lockpitch=true}
+  - summon{type=VFX_Tenebra_Primordium_2;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=1;y=1;sideOffset=0;lockpitch=true}
+
+Tenebra_Combo_3:
+  Skills:
+  - totem{md=2;c=1;oH=Tenebra_Primordium_DAMAGE;hnp=true;hp=true;hR=3;vR=3;i=1} @forward{f=1;lockpitch=true}
+  - summon{type=VFX_Tenebra_Primordium_3;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=1;y=1;sideOffset=0;lockpitch=true}
+
+Tenebra_Combo_4:
+  Skills:
+  - totem{md=2;c=1;oH=Tenebra_Primordium_DAMAGE;hnp=true;hp=true;hR=3;vR=3;i=1} @forward{f=1;lockpitch=true}
+  - summon{type=VFX_Tenebra_Primordium_4;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=1;y=1;sideOffset=0;lockpitch=true}
+
+Tenebra_Combo_5:
+  Skills:
+  - totem{md=2;c=1;oH=Tenebra_Primordium_DAMAGE;hnp=true;hp=true;hR=3;vR=3;i=1} @forward{f=1;lockpitch=true}
+  - summon{type=VFX_Tenebra_Primordium_5;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=1;y=1;sideOffset=0;lockpitch=true}
+
+Tenebra_Combo_6:
+  Skills:
+  - totem{md=2;c=1;oH=Tenebra_Primordium_DAMAGE;hnp=true;hp=true;hR=3;vR=3;i=1} @forward{f=1;lockpitch=true}
+  - summon{type=VFX_Tenebra_Primordium_6;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=1;y=1;sideOffset=0;lockpitch=true}
+
+
+Tenebra_Primordium_DAMAGE:
+  Skills:
+  - skill{s=Tenebra_Primordium_DAMAGE_D} @EIR{r=5}
+  
+Tenebra_Primordium_DAMAGE_D:
+  TargetConditions:
+  - entitytype{t=ARMOR_STAND} false
+  Skills:
+  - damage{a=20}
+
+Tenebra_Primordium_RING:
+  Skills:
+  - effect:particlering{particle=flame;radius=2;points=50;amount=20;hS=0;vS=0;speed=0}
+  - effect:particlering{particle=flame;radius=3;points=50;amount=20;hS=0;vS=0;speed=0;delay=2}
+  - effect:particlering{particle=flame;radius=4;points=50;amount=20;hS=0;vS=0;speed=0;delay=4}
+  - effect:particlering{particle=flame;radius=5;points=50;amount=20;hS=0;vS=0;speed=0;delay=6}
+  - effect:particlering{particle=flame;radius=6;points=50;amount=20;hS=0;vS=0;speed=0;delay=8}
+  - effect:particlering{particle=flame;radius=7;points=50;amount=20;hS=0;vS=0;speed=0;delay=10}
+
+#====== Vel Oblivion Momentum ======#
+
+Vel_Oblivion_Momentum:
+  Conditions:
+  - crouching false
+  Skills:
+  - potion{type=INVISIBILITY;duration=50;level=0;hasParticles=false} @self
+  - effect:particles{p=dust_color_transition;color1=#000000;color2=#000000;amount=80;hS=0.4;size=1;vS=0.8;y=0;speed=1;repeat=35;repeati=1} @self
+  - effect:sound{s=gladius_primordium_sounds:brutal.vel_oblivion_momentum;volume=3;pitch=1} @self
+  - onDamaged{auraName=landresist;d=12;cE=true} @self
+  - lunge{velocity=2;velocityY=-0.05;repeat=5;repeati=1} @forward{f=5;y=-0.1;lockpitch=true;sideOffset=-7}
+
+  - delay 5
+  
+  - summon{type=VFX_Vel_Oblivion_Momentum_1;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=1;y=0;sideOffset=0;lockpitch=true}
+  - onDamaged{auraName=landresist;d=12;cE=true} @self
+  - lunge{velocity=2;velocityY=-0.05;repeat=5;repeati=1} @forward{f=5;y=-0.1;lockpitch=true;sideOffset=7}
+
+  - delay 5
+  
+  - summon{type=VFX_Vel_Oblivion_Momentum_2;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=1;y=0;sideOffset=0;lockpitch=true}
+  - onDamaged{auraName=landresist;d=12;cE=true} @self
+  - lunge{velocity=2;velocityY=-0.05;repeat=5;repeati=1} @forward{f=5;y=-0.1;lockpitch=true;sideOffset=-7}
+
+  - delay 5
+  
+  - summon{type=VFX_Vel_Oblivion_Momentum_1;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=1;y=0;sideOffset=0;lockpitch=true}
+  - onDamaged{auraName=landresist;d=12;cE=true} @self
+  - lunge{velocity=1;velocityY=-0.05;repeat=5;repeati=1} @forward{f=5;y=-0.1;lockpitch=true;sideOffset=7}
+
+  - delay 5
+  
+  - summon{type=VFX_Vel_Oblivion_Momentum_2;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=1;y=0;sideOffset=0;lockpitch=true}
+  - lunge{velocity=1;velocityY=-0.05;repeat=2;repeati=1} @forward{f=5;y=-0.1;lockpitch=true;sideOffset=-7}
+  
+  - delay 3
+
+  - lunge{velocity=1;velocityY=-0.05;repeat=7;repeati=1} @forward{f=5;y=-0.1;lockpitch=true;sideOffset=0}
+  
+#====== Fovea Pyrograps ======#
+
+Fovea_Pyrograps:
+  Conditions:
+  - crouching true
+  Skills:
+  - lunge{velocity=-1;velocityY=-0.05} @forward{f=-5;y=-0.1;lockpitch=true}
+  - totem{md=2;c=1;oH=Fovea_Pyrograps_HIT;hnp=true;hp=true;hR=5;vR=5;i=1;delay=15} @forward{f=4;lockpitch=true}
+  - summon{type=VFX_Fovea_Pyrograps;amount=1;radius=0;yRadius=0;onSurface=true;delay=4} @forward{f=4;y=0;sideOffset=0;lockpitch=true}
+
+Fovea_Pyrograps_HIT:
+  Skills:
+  - skill{s=Fovea_Pyrograps_HIT_D}
+  
+Fovea_Pyrograps_HIT_D:
+  TargetConditions:
+  - entitytype{t=ARMOR_STAND} false
+  - mmoCanTarget{interaction=OFFENSE_ACTION} true
+  Skills:
+  - damage{a=20}
+  - potion{type=SLOW;duration=200;level=4;hasParticles=false}
+  - orbital{r=0.5;onTick=Flame_Chain_TICK;points=16;interval=1;duration=150;oy=0.7}
+  - orbital{r=0.5;onTick=Flame_Chain_TICK;points=16;interval=1;duration=150;oy=1.4}
+
+Flame_Chain_TICK:
+  Skills:
+  - effect:particles{p=flame;amount=2;speed=0;hS=0;vS=0} @origin
+
+Fovea_Pyrograps_PULL:
+  TargetConditions:
+  - owner{} false
+  - entitytype{t=ARMOR_STAND} false
+  Skills:
+  - pull{velocity=3}
+  
+#====== Hellcore Amberquake ======#
+
+Hellcore_Amberquake:
+  Conditions:
+  - crouching true
+  Skills:
+  - summon{type=VFX_Hellcore_Amberquake_1;amount=1;radius=0;yRadius=0;onSurface=true;repeat=5;repeati=30} @forward{f=0;y=0;sideOffset=0;lockpitch=true}
+  - summon{type=VFX_Hellcore_Amberquake_2;amount=1;radius=0;yRadius=0;onSurface=true;delay=8;repeat=5;repeati=30} @forward{f=0;y=0;sideOffset=0;lockpitch=true}
+  - potion{type=SLOW;duration=200;level=10;hasParticles=false} @self
+  - skill{s=Hellcore_Amberquake_RING;repeat=5;repeati=28} @selflocation
+  - skill{s=Hellcore_Amberquake_Lava_RING;repeat=5;repeati=28;delay=10} @selflocation
+  - skill{s=Hellcore_Amberquake_RING;repeat=5;repeati=28} @selflocation{y=0.3}
+  - skill{s=Hellcore_Amberquake_RING;repeat=5;repeati=28} @selflocation{y=0.9}
+  - skill{s=Hellcore_Amberquake_Comply;repeat=5;repeati=28} @EIR{r=7}
+  
+Hellcore_Amberquake_Comply:
+  Skills:
+  - stun{d=30}
+  - recoil{r=-20;yaw=-2to-2;pitch=-20to-20;sneaking=1;sprinting=1}
+  - effect:bloodyScreen{d=10}
+  
+Hellcore_Amberquake_RING:
+  Skills:
+  - effect:particlering{particle=flame;radius=2;points=50;amount=5;hS=0;vS=0;speed=0}
+  - effect:particlering{particle=flame;radius=3;points=50;amount=5;hS=0;vS=0;speed=0;delay=2}
+  - effect:particlering{particle=flame;radius=4;points=50;amount=5;hS=0;vS=0;speed=0;delay=4}
+  - effect:particlering{particle=flame;radius=5;points=50;amount=5;hS=0;vS=0;speed=0;delay=6}
+  - effect:particlering{particle=flame;radius=6;points=50;amount=5;hS=0;vS=0;speed=0;delay=8}
+  - effect:particlering{particle=flame;radius=7;points=50;amount=5;hS=0;vS=0;speed=0;delay=10}
+  
+Hellcore_Amberquake_Lava_RING:
+  Skills:
+  - effect:particlering{particle=lava;radius=2;points=50;amount=1;hS=0;vS=0;speed=0}
+  - effect:particlering{particle=lava;radius=3;points=50;amount=2;hS=0;vS=0;speed=0}
+  - effect:particlering{particle=lava;radius=4;points=50;amount=3;hS=0;vS=0;speed=0}
+  - effect:particlering{particle=lava;radius=5;points=50;amount=4;hS=0;vS=0;speed=0}
+  - effect:particlering{particle=lava;radius=6;points=50;amount=5;hS=0;vS=0;speed=0}
+  - effect:particlering{particle=lava;radius=7;points=50;amount=6;hS=0;vS=0;speed=0}
+  
+#====== Vel Darkheart Duo ======#
+
+Vel_Darkheart_Duo:
+  Conditions:
+  - crouching castinstead Vel_Darkheart_Duo_Cast
+  Skills:
+  - auraremove{aura=Vel_Darkheart_Duo_Aura} @self
+  
+Vel_Darkheart_Duo_Cast:
+  Conditions:
+  - hasaurastacks{auraName=Vel_Darkheart_Duo_Aura;stacks=4} castinstead Vel_Darkheart_Duo_Skill
+  Skills:
+  - Aura{auraName=Vel_Darkheart_Duo_Aura;duratio=100;maxStacks=4} @self
+
+Vel_Darkheart_Duo_Skill:
+  Cooldown: 2
+  Skills:
+  - orbital{bulletType=MOB;mob=VFX_Vel_Darkheart_Duo;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=150;oy=1;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0} @self
+  - skill{s=Vel_Darkheart_Duo_RING} @self
+  - summon{type=VFX_Vel_Darkheart_Duo_Zone;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=0;y=0;sideOffset=0;lockpitch=true}
+  #- summon{type=VFX_Vel_Darkheart_Duo;amount=1;radius=0;yRadius=0;onSurface=true;delay=5} @forward{f=0;y=0;sideOffset=0;lockpitch=true}
+  
+
+Vel_Darkheart_Duo_RING:
+  Skills:
+  - effect:particlering{particle=flame;radius=2;points=50;amount=20;hS=0;vS=0;speed=0}
+  - effect:particlering{particle=flame;radius=3;points=50;amount=20;hS=0;vS=0;speed=0;delay=1}
+  - effect:particlering{particle=flame;radius=4;points=50;amount=20;hS=0;vS=0;speed=0;delay=2}
+  - effect:particlering{particle=flame;radius=5;points=50;amount=20;hS=0;vS=0;speed=0;delay=3}
+  - effect:particlering{particle=flame;radius=6;points=50;amount=20;hS=0;vS=0;speed=0;delay=4}
+  - effect:particlering{particle=flame;radius=7;points=50;amount=20;hS=0;vS=0;speed=0;delay=5}
+  - effect:particlering{particle=flame;radius=8;points=50;amount=20;hS=0;vS=0;speed=0;delay=6}
+  - effect:particlering{particle=flame;radius=9;points=50;amount=20;hS=0;vS=0;speed=0;delay=7}
+  - effect:particlering{particle=flame;radius=10;points=50;amount=20;hS=0;vS=0;speed=0;delay=8}
+  - effect:particlering{particle=flame;radius=11;points=50;amount=20;hS=0;vS=0;speed=0;delay=9}
+  - effect:particlering{particle=flame;radius=12;points=50;amount=20;hS=0;vS=0;speed=0;delay=10}
+  - effect:particlering{particle=flame;radius=13;points=50;amount=20;hS=0;vS=0;speed=0;delay=11}
+  - effect:particlering{particle=flame;radius=2;points=50;amount=20;hS=0;vS=0;speed=0} @origin{y=0.5}
+  - effect:particlering{particle=flame;radius=3;points=50;amount=20;hS=0;vS=0;speed=0;delay=1} @origin{y=0.5}
+  - effect:particlering{particle=flame;radius=4;points=50;amount=20;hS=0;vS=0;speed=0;delay=2} @origin{y=0.5}
+  - effect:particlering{particle=flame;radius=5;points=50;amount=20;hS=0;vS=0;speed=0;delay=3} @origin{y=0.5}
+  - effect:particlering{particle=flame;radius=6;points=50;amount=20;hS=0;vS=0;speed=0;delay=4} @origin{y=0.5}
+  - effect:particlering{particle=flame;radius=7;points=50;amount=20;hS=0;vS=0;speed=0;delay=5} @origin{y=0.5}
+  - effect:particlering{particle=flame;radius=8;points=50;amount=20;hS=0;vS=0;speed=0;delay=6} @origin{y=0.5}
+  - effect:particlering{particle=flame;radius=9;points=50;amount=20;hS=0;vS=0;speed=0;delay=7} @origin{y=0.5}
+  - effect:particlering{particle=flame;radius=10;points=50;amount=20;hS=0;vS=0;speed=0;delay=8} @origin{y=0.5}
+  - effect:particlering{particle=flame;radius=11;points=50;amount=20;hS=0;vS=0;speed=0;delay=9} @origin{y=0.5}
+  - effect:particlering{particle=flame;radius=12;points=50;amount=20;hS=0;vS=0;speed=0;delay=10} @origin{y=0.5}
+  - effect:particlering{particle=flame;radius=13;points=50;amount=20;hS=0;vS=0;speed=0;delay=11} @origin{y=0.5}
+  
+Vel_Darkheart_Duo_BUFF:
+  TargetConditions:
+  - owner{} true
+  Skills:
+  #- potion{type=STRENGTH;duration=20;level=0;hasParticles=false}
+  - potion{type=DAMAGE_RESISTANCE;duration=150;level=1;hasParticles=false}
+  - potion{type=SPEED;duration=150;level=1;hasParticles=false} @self
+  - potion{type=DAMAGE_RESISTANCE;duration=150;level=1;hasParticles=false} @self
+  
+#====== Vel Veil Nightfade ======#
+
+Vel_Veil_Nightfade:
+  Conditions:
+  - hasaurastacks{auraName=Vel_Veil_Nightfade_aura;stacks=2} castinstead Vel_Veil_Nightfade_SKILL
+  Skills:
+  - Aura{auraName=Vel_Veil_Nightfade_aura;duration=5;maxStacks=2} @self
+  
+Vel_Veil_Nightfade:
+  Cooldown: 2
+  Skills:
+  - auraremove{aura=Vel_Veil_Nightfade} @self
+  - potion{type=INVISIBILITY;duration=70;level=1;hasParticles=false} @self
+  - hidefromplayers{d=70} @PIR{r=100}
+  - summon{type=VFX_Tenebra_Ground_Impact;amount=1;radius=0;yRadius=0;onSurface=true;delay=10} @forward{f=0;y=0;sideOffset=0;lockpitch=true}

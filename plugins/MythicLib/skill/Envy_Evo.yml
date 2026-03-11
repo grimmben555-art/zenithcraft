@@ -1,0 +1,29 @@
+SINGUALIRITY_ARROW:
+    mythicmobs-skill-id: Singularity_Arrow
+    modifiers:
+    - damage
+
+DIMENSIONAL_HORIZON:
+    mythicmobs-skill-id: Dimensional_Horizon
+    modifiers:
+    - damage
+
+VOID_SINGUALIRITY_SHOT:
+    mythicmobs-skill-id: Void_Singularity_Shot
+    modifiers:
+    - damage
+
+SUMMON_THE_ABBYS:
+    mythicmobs-skill-id: Summon_The_Abbys
+    modifiers:
+    - damage
+
+GRAVITATION_BIND:
+    mythicmobs-skill-id: Gravitation_Bind
+    modifiers:
+    - damage
+
+BLACKHOLE_BRUST:
+    mythicmobs-skill-id: Blackhole_Brust
+    modifiers:
+    - damage

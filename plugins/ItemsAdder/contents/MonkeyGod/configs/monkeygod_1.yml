@@ -1,0 +1,11 @@
+info:
+  namespace: monkeygod
+items:
+  monkeygod:
+    display_name: "monkeygod"
+    permission: monkeygod
+    resource:
+      material: netherite_sword
+      model_id: 73003
+      generate: false
+      model_path: monkeygod_ruyi/ruyi

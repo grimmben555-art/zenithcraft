@@ -1,0 +1,91 @@
+info:
+  namespace: archmage_evo
+items:
+  archmage_staff_evo:
+    display_name: "archmage_staff_evo"
+    permission: archmage_staff_evo
+    resource:
+      material: STICK
+      model_id: 9000
+      generate: false
+      model_path: archmage_evo_model/archmage_staff_evo
+  blizzard_evo:
+    display_name: "blizzard_evo"
+    permission: blizzard_evo
+    resource:
+      material: PAPER
+      model_id: 9001
+      generate: false
+      model_path: archmage_evo_model/blizzard_evo
+  arcane_thunder_brown_1:
+    display_name: "arcane_thunder_brown_1"
+    permission: arcane_thunder_brown_1
+    resource:
+      material: PAPER
+      model_id: 9002
+      generate: false
+      model_path: archmage_evo_model/arcane_thunder_brown_1
+  arcane_thunder_brown_2:
+    display_name: "arcane_thunder_brown_2"
+    permission: arcane_thunder_brown_2
+    resource:
+      material: PAPER
+      model_id: 9003
+      generate: false
+      model_path: archmage_evo_model/arcane_thunder_brown_2
+  arcane_thunder_brown_3:
+    display_name: "arcane_thunder_brown_3"
+    permission: arcane_thunder_brown_3
+    resource:
+      material: PAPER
+      model_id: 9004
+      generate: false
+      model_path: archmage_evo_model/arcane_thunder_brown_3
+  arcane_thunder_brown_4:
+    display_name: "arcane_thunder_brown_4"
+    permission: arcane_thunder_brown_4
+    resource:
+      material: PAPER
+      model_id: 9005
+      generate: false
+      model_path: archmage_evo_model/arcane_thunder_brown_4
+  arcane_thunder_brown_5:
+    display_name: "arcane_thunder_brown_5"
+    permission: arcane_thunder_brown_5
+    resource:
+      material: PAPER
+      model_id: 9006
+      generate: false
+      model_path: archmage_evo_model/arcane_thunder_brown_5
+  arcane_thunder_brown_6:
+    display_name: "arcane_thunder_brown_6"
+    permission: arcane_thunder_brown_6
+    resource:
+      material: PAPER
+      model_id: 9007
+      generate: false
+      model_path: archmage_evo_model/arcane_thunder_brown_6
+  arcane_thunder_brown_7:
+    display_name: "arcane_thunder_brown_7"
+    permission: arcane_thunder_brown_7
+    resource:
+      material: PAPER
+      model_id: 9008
+      generate: false
+      model_path: archmage_evo_model/arcane_thunder_brown_7
+  arcane_thunder_brown_8:
+    display_name: "arcane_thunder_brown_8"
+    permission: arcane_thunder_brown_8
+    resource:
+      material: PAPER
+      model_id: 9009
+      generate: false
+      model_path: archmage_evo_model/arcane_thunder_brown_8
+  arcane_thunder_brown_9:
+    display_name: "arcane_thunder_brown_9"
+    permission: arcane_thunder_brown_9
+    resource:
+      material: PAPER
+      model_id: 9010
+      generate: false
+      model_path: archmage_evo_model/arcane_thunder_brown_9

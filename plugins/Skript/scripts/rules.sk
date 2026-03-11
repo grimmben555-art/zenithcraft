@@ -1,0 +1,37 @@
+# ==========================================
+# ZENITHCRAFT - RULES GUI (NO ADDON)
+# Material: Book & Black Glass Pane
+# Style: Center & Clean
+# ==========================================
+
+options:
+    p: &b&lZENITH&f&lCRAFT &8» 
+
+command /rules:
+    aliases: /peraturan, /rule
+    trigger:
+        set {_gui} to a new chest inventory with 3 rows named "&8Server Rules"
+        
+        # Bingkai Hitam (Full Frame)
+        set slot (0,1,2,3,4,5,6,7,8,9,11,13,15,17,18,19,20,21,23,24,25,26) of {_gui} to black stained glass pane named "&7"
+        
+        # Item Utama (Book) - POSISI CENTER
+        set slot 10 of {_gui} to book named "&b&lɢᴇɴᴇʀᴀʟ" with lore "&7Peraturan umum server:" and "&fDilarang Toxic, SARA, & Chat Spam."
+        set slot 12 of {_gui} to book named "&b&lɢᴀᴍᴇᴘʟᴀʏ" with lore "&7Peraturan saat bermain:" and "&fDilarang Cheat, Bug Abuse, & Griefing."
+        set slot 14 of {_gui} to book named "&b&lᴛʀᴀᴅɪɴɢ" with lore "&7Peraturan transaksi:" and "&fDilarang melakukan Real Money Trading (RMT)."
+        set slot 16 of {_gui} to book named "&b&lꜱᴏᴄɪᴀʟ" with lore "&7Peraturan komunitas:" and "&fHargai sesama player & Staff ZenithCraft."
+        
+        # Tombol Close
+        set slot 22 of {_gui} to barrier named "&c&lᴄʟᴏsᴇ"
+        
+        open {_gui} to player
+
+on inventory click:
+    if name of event-inventory is "&8Server Rules":
+        cancel event
+        
+        # Efek suara saat klik
+        play sound "ui.button.click" with volume 0.5 to player
+        
+        if index of event-slot is 22:
+            close player's inventory

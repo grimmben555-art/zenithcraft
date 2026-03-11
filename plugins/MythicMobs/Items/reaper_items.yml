@@ -1,0 +1,752 @@
+# Downloaded from https://nullforums.net/resources/samus2002-rpg-class-series-reaper.5258
+######## created by samus2002 #########
+  
+scythe_reaper:
+  Id: stone_sword
+  Display: "<gradient:#10141e:#afe4a4:#10141e>&lScythe of Reaper"
+  Model: 2049
+  Lore:
+  - '<gradient:#10141e:#afe4a4:#10141e>The scythe of the Reaper'
+  Unbreakable: true
+  NBT:
+    Unbreakable: int/1 
+  Hide:
+  - ATTRIBUTES
+  Skills:
+  - skill{s=Soul_Collector} @self ~onTimer:20
+  - skill{s=Soul_Slice} @self ~onSwing
+  - skill{s=Soul_Slice} @self ~onAttack
+  - skill{s=Death_Spin} @self ~onUse
+  - skill{s=Reaping_Claw} @self ~onCrouch
+  - skill{s=Surge} @self ~onUse
+  - skill{s=Soul_Scythe} @self ~onTimer:10
+  - skill{s=God_Of_Death} @self ~onSwing
+  
+scythe_reaper_shiny:
+  Id: stone_sword
+  Display: "<gradient:#fff09f:#afe4a4:#fff09f>&lShiny Scythe of Reaper"
+  Model: 2050
+  Lore:
+  - '<gradient:#fff09f:#afe4a4:#fff09f>The scythe of the Reaper'
+  Hide:
+  - ATTRIBUTES
+  Unbreakable: true
+  NBT:
+    Unbreakable: int/1 
+  Skills:
+  - skill{s=Soul_Collector} @self ~onTimer:20
+  - skill{s=Soul_Slice} @self ~onSwing
+  - skill{s=Soul_Slice} @self ~onAttack
+  - skill{s=Death_Spin} @self ~onUse
+  - skill{s=Reaping_Claw} @self ~onCrouch
+  - skill{s=Surge} @self ~onUse
+  - skill{s=Soul_Scythe} @self ~onTimer:10
+  - skill{s=God_Of_Death} @self ~onSwing
+  
+death_slice_1:
+  Id: paper
+  Display: "&6"
+  Model: 2840
+  Hide:
+  - ATTRIBUTES
+ 
+death_slice_2:
+  Id: paper
+  Display: "&6"
+  Model: 2841
+  Hide:
+  - ATTRIBUTES
+
+death_slice_3:
+  Id: paper
+  Display: "&6"
+  Model: 2842
+  Hide:
+  - ATTRIBUTES
+  
+death_slice_4:
+  Id: paper
+  Display: "&6"
+  Model: 2843
+  Hide:
+  - ATTRIBUTES
+  
+death_slice_5:
+  Id: paper
+  Display: "&6"
+  Model: 2844
+  Hide:
+  - ATTRIBUTES
+  
+death_slice_6:
+  Id: paper
+  Display: "&6"
+  Model: 2845
+  Hide:
+  - ATTRIBUTES
+  
+death_slice_7:
+  Id: paper
+  Display: "&6"
+  Model: 2846
+  Hide:
+  - ATTRIBUTES
+  
+death_slice_8:
+  Id: paper
+  Display: "&6"
+  Model: 2847
+  Hide:
+  - ATTRIBUTES
+  
+death_spin:
+  Id: paper
+  Display: "&6"
+  Model: 2848
+  Hide:
+  - ATTRIBUTES
+  
+soul_cross_1:
+  Id: paper
+  Display: "&6"
+  Model: 2849
+  Hide:
+  - ATTRIBUTES
+  
+soul_cross_2:
+  Id: paper
+  Display: "&6"
+  Model: 2850
+  Hide:
+  - ATTRIBUTES
+  
+soul_cross_3:
+  Id: paper
+  Display: "&6"
+  Model: 2851
+  Hide:
+  - ATTRIBUTES
+  
+soul_cross_4:
+  Id: paper
+  Display: "&6"
+  Model: 2852
+  Hide:
+  - ATTRIBUTES
+  
+soul_cross_5:
+  Id: paper
+  Display: "&6"
+  Model: 2853
+  Hide:
+  - ATTRIBUTES
+ 
+soul_cross_6:
+  Id: paper
+  Display: "&6"
+  Model: 2854
+  Hide:
+  - ATTRIBUTES
+
+soul_cross_7:
+  Id: paper
+  Display: "&6"
+  Model: 2855
+  Hide:
+  - ATTRIBUTES
+  
+soul_cross_8:
+  Id: paper
+  Display: "&6"
+  Model: 2856
+  Hide:
+  - ATTRIBUTES
+  
+soul_slice_1:
+  Id: paper
+  Display: "&6"
+  Model: 2857
+  Hide:
+  - ATTRIBUTES
+  
+soul_slice_2:
+  Id: paper
+  Display: "&6"
+  Model: 2858
+  Hide:
+  - ATTRIBUTES
+  
+soul_slice_3:
+  Id: paper
+  Display: "&6"
+  Model: 2859
+  Hide:
+  - ATTRIBUTES
+  
+soul_slice_4:
+  Id: paper
+  Display: "&6"
+  Model: 2860
+  Hide:
+  - ATTRIBUTES
+  
+soul_slice_5:
+  Id: paper
+  Display: "&6"
+  Model: 2861
+  Hide:
+  - ATTRIBUTES
+ 
+soul_slice_6:
+  Id: paper
+  Display: "&6"
+  Model: 2862
+  Hide:
+  - ATTRIBUTES
+
+soul_slice_7:
+  Id: paper
+  Display: "&6"
+  Model: 2863
+  Hide:
+  - ATTRIBUTES
+  
+soul_slice_8:
+  Id: paper
+  Display: "&6"
+  Model: 2864
+  Hide:
+  - ATTRIBUTES
+  
+soul_spin:
+  Id: paper
+  Display: "&6"
+  Model: 2865
+  Hide:
+  - ATTRIBUTES
+  
+soul_wave_1:
+  Id: paper
+  Display: "&6"
+  Model: 2866
+  Hide:
+  - ATTRIBUTES
+  
+soul_wave_2:
+  Id: paper
+  Display: "&6"
+  Model: 2867
+  Hide:
+  - ATTRIBUTES
+  
+soul_wave_3:
+  Id: paper
+  Display: "&6"
+  Model: 2868
+  Hide:
+  - ATTRIBUTES
+  
+soul_wave_4:
+  Id: paper
+  Display: "&6"
+  Model: 2869
+  Hide:
+  - ATTRIBUTES
+  
+soul_wave_5:
+  Id: paper
+  Display: "&6"
+  Model: 2870
+  Hide:
+  - ATTRIBUTES
+  
+soul_wave_6:
+  Id: paper
+  Display: "&6"
+  Model: 2871
+  Hide:
+  - ATTRIBUTES
+  
+soul_wave_7:
+  Id: paper
+  Display: "&6"
+  Model: 2872
+  Hide:
+  - ATTRIBUTES
+
+reaper_blood_cut_1:
+  Id: paper
+  Display: "&6"
+  Model: 2873
+  Hide:
+  - ATTRIBUTES
+ 
+reaper_blood_cut_2:
+  Id: paper
+  Display: "&6"
+  Model: 2874
+  Hide:
+  - ATTRIBUTES
+
+reaper_blood_cut_3:
+  Id: paper
+  Display: "&6"
+  Model: 2875
+  Hide:
+  - ATTRIBUTES
+  
+reaper_blood_cut_4:
+  Id: paper
+  Display: "&6"
+  Model: 2876
+  Hide:
+  - ATTRIBUTES
+  
+reaper_blood_cut_5:
+  Id: paper
+  Display: "&6"
+  Model: 2877
+  Hide:
+  - ATTRIBUTES
+  
+reaper_blood_cut_6:
+  Id: paper
+  Display: "&6"
+  Model: 2878
+  Hide:
+  - ATTRIBUTES
+  
+reaper_blood_cut_7:
+  Id: paper
+  Display: "&6"
+  Model: 2879
+  Hide:
+  - ATTRIBUTES
+  
+reaper_blood_cut_8:
+  Id: paper
+  Display: "&6"
+  Model: 2880
+  Hide:
+  - ATTRIBUTES
+
+reaper_death_mark_1:
+  Id: paper
+  Display: "&6"
+  Model: 2881
+  Hide:
+  - ATTRIBUTES
+ 
+reaper_death_mark_2:
+  Id: paper
+  Display: "&6"
+  Model: 2882
+  Hide:
+  - ATTRIBUTES
+
+reaper_death_mark_3:
+  Id: paper
+  Display: "&6"
+  Model: 2883
+  Hide:
+  - ATTRIBUTES
+  
+reaper_death_mark_4:
+  Id: paper
+  Display: "&6"
+  Model: 2884
+  Hide:
+  - ATTRIBUTES
+  
+reaper_death_mark_5:
+  Id: paper
+  Display: "&6"
+  Model: 2885
+  Hide:
+  - ATTRIBUTES
+
+reaper_ground_pound_1:
+  Id: paper
+  Display: "&6"
+  Model: 2886
+  Hide:
+  - ATTRIBUTES
+  
+reaper_ground_pound_2:
+  Id: paper
+  Display: "&6"
+  Model: 2887
+  Hide:
+  - ATTRIBUTES
+  
+reaper_ground_pound_3:
+  Id: paper
+  Display: "&6"
+  Model: 2888
+  Hide:
+  - ATTRIBUTES
+  
+reaper_ground_pound_4:
+  Id: paper
+  Display: "&6"
+  Model: 2889
+  Hide:
+  - ATTRIBUTES
+  
+reaper_ground_pound_5:
+  Id: paper
+  Display: "&6"
+  Model: 2890
+  Hide:
+  - ATTRIBUTES
+  
+reaper_ground_pound_6:
+  Id: paper
+  Display: "&6"
+  Model: 2891
+  Hide:
+  - ATTRIBUTES
+ 
+reaper_ground_pound_7:
+  Id: paper
+  Display: "&6"
+  Model: 2892
+  Hide:
+  - ATTRIBUTES
+
+reaper_laceration_dash_1:
+  Id: paper
+  Display: "&6"
+  Model: 2893
+  Hide:
+  - ATTRIBUTES
+  
+reaper_laceration_dash_2:
+  Id: paper
+  Display: "&6"
+  Model: 2894
+  Hide:
+  - ATTRIBUTES
+  
+reaper_laceration_dash_3:
+  Id: paper
+  Display: "&6"
+  Model: 2895
+  Hide:
+  - ATTRIBUTES
+  
+reaper_laceration_dash_4:
+  Id: paper
+  Display: "&6"
+  Model: 2896
+  Hide:
+  - ATTRIBUTES
+  
+reaper_laceration_dash_5:
+  Id: paper
+  Display: "&6"
+  Model: 2897
+  Hide:
+  - ATTRIBUTES
+  
+reaper_laceration_dash_6:
+  Id: paper
+  Display: "&6"
+  Model: 2898
+  Hide:
+  - ATTRIBUTES
+ 
+reaper_laceration_slash_1:
+  Id: paper
+  Display: "&6"
+  Model: 2899
+  Hide:
+  - ATTRIBUTES
+
+reaper_laceration_slash_2:
+  Id: paper
+  Display: "&6"
+  Model: 2900
+  Hide:
+  - ATTRIBUTES
+  
+reaper_laceration_slash_3:
+  Id: paper
+  Display: "&6"
+  Model: 2901
+  Hide:
+  - ATTRIBUTES
+  
+reaper_laceration_slash_4:
+  Id: paper
+  Display: "&6"
+  Model: 2902
+  Hide:
+  - ATTRIBUTES
+  
+reaper_laceration_slash_5:
+  Id: paper
+  Display: "&6"
+  Model: 2903
+  Hide:
+  - ATTRIBUTES
+
+reaper_ninja_shadow_1_1:
+  Id: paper
+  Display: "&6"
+  Model: 2939
+  Hide:
+  - ATTRIBUTES
+  
+reaper_ninja_shadow_1_2:
+  Id: paper
+  Display: "&6"
+  Model: 2940
+  Hide:
+  - ATTRIBUTES
+  
+reaper_ninja_shadow_1_3:
+  Id: paper
+  Display: "&6"
+  Model: 2904
+  Hide:
+  - ATTRIBUTES
+  
+reaper_ninja_shadow_1_4:
+  Id: paper
+  Display: "&6"
+  Model: 2905
+  Hide:
+  - ATTRIBUTES
+  
+reaper_ninja_shadow_2_1:
+  Id: paper
+  Display: "&6"
+  Model: 2906
+  Hide:
+  - ATTRIBUTES
+  
+reaper_ninja_shadow_2_2:
+  Id: paper
+  Display: "&6"
+  Model: 2907
+  Hide:
+  - ATTRIBUTES
+  
+reaper_ninja_shadow_2_3:
+  Id: paper
+  Display: "&6"
+  Model: 2908
+  Hide:
+  - ATTRIBUTES
+  
+reaper_ninja_shadow_2_4:
+  Id: paper
+  Display: "&6"
+  Model: 2909
+  Hide:
+  - ATTRIBUTES
+ 
+reaper_ninja_shadow_3_1:
+  Id: paper
+  Display: "&6"
+  Model: 2910
+  Hide:
+  - ATTRIBUTES
+
+reaper_ninja_shadow_3_2:
+  Id: paper
+  Display: "&6"
+  Model: 2911
+  Hide:
+  - ATTRIBUTES
+  
+reaper_ninja_shadow_3_3:
+  Id: paper
+  Display: "&6"
+  Model: 2912
+  Hide:
+  - ATTRIBUTES
+  
+reaper_ninja_shadow_3_4:
+  Id: paper
+  Display: "&6"
+  Model: 2913
+  Hide:
+  - ATTRIBUTES
+  
+reaper_ninja_shadow_4_1:
+  Id: paper
+  Display: "&6"
+  Model: 2914
+  Hide:
+  - ATTRIBUTES
+  
+reaper_ninja_shadow_4_2:
+  Id: paper
+  Display: "&6"
+  Model: 2915
+  Hide:
+  - ATTRIBUTES
+  
+reaper_ninja_shadow_4_3:
+  Id: paper
+  Display: "&6"
+  Model: 2916
+  Hide:
+  - ATTRIBUTES
+ 
+reaper_ninja_shadow_4_4:
+  Id: paper
+  Display: "&6"
+  Model: 2917
+  Hide:
+  - ATTRIBUTES
+
+reaper_shadow_cut_1:
+  Id: paper
+  Display: "&6"
+  Model: 2918
+  Hide:
+  - ATTRIBUTES
+  
+reaper_shadow_cut_2:
+  Id: paper
+  Display: "&6"
+  Model: 2919
+  Hide:
+  - ATTRIBUTES
+  
+reaper_shadow_cut_3:
+  Id: paper
+  Display: "&6"
+  Model: 2920
+  Hide:
+  - ATTRIBUTES
+  
+reaper_shadow_cut_4:
+  Id: paper
+  Display: "&6"
+  Model: 2921
+  Hide:
+  - ATTRIBUTES
+  
+reaper_shadow_cut_5:
+  Id: paper
+  Display: "&6"
+  Model: 2922
+  Hide:
+  - ATTRIBUTES
+  
+reaper_shadow_cut_6:
+  Id: paper
+  Display: "&6"
+  Model: 2923
+  Hide:
+  - ATTRIBUTES
+  
+reaper_shadow_cut_7:
+  Id: paper
+  Display: "&6"
+  Model: 2924
+  Hide:
+  - ATTRIBUTES
+  
+reaper_shadow_cut_8:
+  Id: paper
+  Display: "&6"
+  Model: 2925
+  Hide:
+  - ATTRIBUTES
+
+reaper_shadow_slash_1:
+  Id: paper
+  Display: "&6"
+  Model: 2926
+  Hide:
+  - ATTRIBUTES
+  
+reaper_shadow_slash_2:
+  Id: paper
+  Display: "&6"
+  Model: 2927
+  Hide:
+  - ATTRIBUTES
+  
+reaper_shadow_slash_3:
+  Id: paper
+  Display: "&6"
+  Model: 2928
+  Hide:
+  - ATTRIBUTES
+  
+reaper_shadow_slash_4:
+  Id: paper
+  Display: "&6"
+  Model: 2929
+  Hide:
+  - ATTRIBUTES
+  
+reaper_shadow_slash_5:
+  Id: paper
+  Display: "&6"
+  Model: 2930
+  Hide:
+  - ATTRIBUTES
+  
+reaper_shadow_slash_6:
+  Id: paper
+  Display: "&6"
+  Model: 2931
+  Hide:
+  - ATTRIBUTES
+ 
+reaper_shadow_slash_7:
+  Id: paper
+  Display: "&6"
+  Model: 2932
+  Hide:
+  - ATTRIBUTES
+
+reaper_shadow_spin:
+  Id: paper
+  Display: "&6"
+  Model: 2933
+  Hide:
+  - ATTRIBUTES
+
+reaper_shadow_pierce_1:
+  Id: paper
+  Display: "&6"
+  Model: 2934
+  Hide:
+  - ATTRIBUTES
+  
+reaper_shadow_pierce_2:
+  Id: paper
+  Display: "&6"
+  Model: 2935
+  Hide:
+  - ATTRIBUTES
+  
+reaper_shadow_pierce_3:
+  Id: paper
+  Display: "&6"
+  Model: 2936
+  Hide:
+  - ATTRIBUTES
+  
+reaper_shadow_pierce_4:
+  Id: paper
+  Display: "&6"
+  Model: 2937
+  Hide:
+  - ATTRIBUTES
+ 
+reaper_shadow_pierce_5:
+  Id: paper
+  Display: "&6"
+  Model: 2938
+  Hide:
+  - ATTRIBUTES
+# d6c5c201226340603acb09a02073aa9b92df8fe9 # 44687

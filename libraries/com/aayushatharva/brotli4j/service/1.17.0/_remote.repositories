@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Mar 10 05:31:54 UTC 2026
+service-1.17.0.jar>repo2=
+service-1.17.0.jar>repo3=
+service-1.17.0.pom>repo2=
+service-1.17.0.pom>repo3=

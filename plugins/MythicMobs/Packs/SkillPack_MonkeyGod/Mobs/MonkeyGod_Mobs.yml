@@ -1,0 +1,360 @@
+#Made By ._.Um._.
+
+VFX_Ruyi_Strike_1:
+  Type: ARMOR_STAND
+  Pose:
+    Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - setowner @trigger ~onSpawn
+  - model{usestatemachine=true;mid=vfx_ruyijingubang_1;lockpitch=true} @self ~onSpawn
+  - skill{s=Ruyi_Effect_1} @self ~onTimer:1
+  - state{s=skill1} @self ~onSpawn
+  - remove{delay=10} @self ~onSpawn
+
+VFX_Ruyi_Strike_2:
+  Type: ARMOR_STAND
+  Pose:
+    Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - setowner @trigger ~onSpawn
+  - model{usestatemachine=true;mid=vfx_ruyijingubang_1;lockpitch=true} @self ~onSpawn
+  - skill{s=Ruyi_Effect_1} @self ~onTimer:1
+  - state{s=skill2} @self ~onSpawn
+  - remove{delay=10} @self ~onSpawn
+
+#Ruyi_Uppercut
+
+VFX_Ruyi_Uppercut_1:
+  Type: ARMOR_STAND
+  Pose:
+    Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - setowner @trigger ~onSpawn
+  - model{usestatemachine=true;mid=vfx_ruyijingubang_1;lockpitch=true} @self ~onSpawn
+  - skill{s=Ruyi_Effect_1} @self ~onTimer:1
+  - state{s=skill5} @self ~onSpawn
+  - remove{delay=20} @self ~onSpawn
+
+#Ruyi_Smash
+
+VFX_Ruyi_Smash_1:
+  Type: ARMOR_STAND
+  Pose:
+    Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - setowner @trigger ~onSpawn
+  - model{usestatemachine=true;mid=vfx_ruyijingubang_1;lockpitch=true} @self ~onSpawn
+  - skill{s=Ruyi_Smash_Spawn} @self ~onSpawn
+  - skill{s=Ruyi_Effect_1} @self ~onTimer:1
+  - state{s=skill6} @self ~onSpawn
+  - remove{delay=22} @self ~onSpawn
+
+VFX_Ruyi_Smash_Effect_1:
+  Type: ARMOR_STAND
+  Pose:
+    Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - setowner @trigger ~onSpawn
+  - model{usestatemachine=true;mid=vfx_ryui_strike_1;lockpitch=true} @self ~onSpawn
+  - state{s=skill1} @self ~onSpawn
+  - remove{delay=35} @self ~onSpawn
+
+#Ruyi_Spin
+
+VFX_Ruyi_Spin_1:
+  Type: ARMOR_STAND
+  Pose:
+    Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - setowner @trigger ~onSpawn
+  - model{usestatemachine=true;mid=vfx_ruyijingubang_1;lockpitch=true} @self ~onSpawn
+  - skill{s=Ruyi_Effect_1} @self ~onTimer:1
+  - state{s=skill4} @self ~onSpawn
+  - remove{delay=34} @self ~onSpawn
+
+#Golden_Ruyi_Smash
+
+VFX_Golden_Shadow_Ruyi_Smash_1:
+  Type: ARMOR_STAND
+  Pose:
+    Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - setowner @trigger ~onSpawn
+  - model{usestatemachine=true;mid=vfx_clone_1;lockpitch=true} @self ~onSpawn
+  - skill{s=Golden_Ruyi_Smash_Spawn} @self ~onSpawn
+  - skill{s=Ruyi_Effect_1} @self ~onTimer:1
+  - skill{s=Golden_Ruyi_Smash_Summon;delay=17} @self ~onSpawn
+  - state{s=smash1} @self ~onSpawn
+  - remove{delay=30} @self ~onSpawn
+
+VFX_Golden_Shadow_Ruyi_Smash_2:
+  Type: ARMOR_STAND
+  Pose:
+    Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - setowner @trigger ~onSpawn
+  - model{usestatemachine=true;mid=vfx_clone_1;lockpitch=true} @self ~onSpawn
+  - skill{s=Golden_Ruyi_Smash_Spawn} @self ~onSpawn
+  - skill{s=Ruyi_Effect_1} @self ~onTimer:1
+  - state{s=smash2} @self ~onSpawn
+  - remove{delay=30} @self ~onSpawn
+
+VFX_Golden_Shadow_Ruyi_Smash_3:
+  Type: ARMOR_STAND
+  Pose:
+    Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - setowner @trigger ~onSpawn
+  - model{usestatemachine=true;mid=vfx_clone_1;lockpitch=true} @self ~onSpawn
+  - skill{s=Golden_Ruyi_Smash_Spawn} @self ~onSpawn
+  - skill{s=Ruyi_Effect_1} @self ~onTimer:1
+  - state{s=smash3} @self ~onSpawn
+  - remove{delay=30} @self ~onSpawn
+
+VFX_Golden_Shadow_Ruyi_Smash_4:
+  Type: ARMOR_STAND
+  Pose:
+    Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - setowner @trigger ~onSpawn
+  - model{usestatemachine=true;mid=vfx_clone_1;lockpitch=true} @self ~onSpawn
+  - skill{s=Golden_Ruyi_Smash_Spawn} @self ~onSpawn
+  - skill{s=Ruyi_Effect_1} @self ~onTimer:1
+  - state{s=smash4} @self ~onSpawn
+  - remove{delay=30} @self ~onSpawn
+
+VFX_Golden_Shadow_Ruyi_Smash_5:
+  Type: ARMOR_STAND
+  Pose:
+    Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - setowner @trigger ~onSpawn
+  - model{usestatemachine=true;mid=vfx_clone_1;lockpitch=true} @self ~onSpawn
+  - skill{s=Golden_Ruyi_Smash_Spawn} @self ~onSpawn
+  - skill{s=Ruyi_Effect_1} @self ~onTimer:1
+  - state{s=smash5} @self ~onSpawn
+  - remove{delay=30} @self ~onSpawn
+
+VFX_Golden_Shadow_Ruyi_Smash_6:
+  Type: ARMOR_STAND
+  Pose:
+    Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - setowner @trigger ~onSpawn
+  - model{usestatemachine=true;mid=vfx_clone_1;lockpitch=true} @self ~onSpawn
+  - skill{s=Golden_Ruyi_Smash_Spawn} @self ~onSpawn
+  - skill{s=Ruyi_Effect_1} @self ~onTimer:1
+  - state{s=smash6} @self ~onSpawn
+  - remove{delay=30} @self ~onSpawn
+
+VFX_Golden_Shadow_Ruyi_Smash_7:
+  Type: ARMOR_STAND
+  Pose:
+    Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - setowner @trigger ~onSpawn
+  - model{usestatemachine=true;mid=vfx_clone_1;lockpitch=true} @self ~onSpawn
+  - skill{s=Golden_Ruyi_Smash_Spawn} @self ~onSpawn
+  - skill{s=Ruyi_Effect_1} @self ~onTimer:1
+  - state{s=smash7} @self ~onSpawn
+  - remove{delay=30} @self ~onSpawn
+
+VFX_Golden_Shadow_Ruyi_Smash_7:
+  Type: ARMOR_STAND
+  Pose:
+    Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - setowner @trigger ~onSpawn
+  - model{usestatemachine=true;mid=vfx_clone_1;lockpitch=true} @self ~onSpawn
+  - skill{s=Golden_Ruyi_Smash_Spawn} @self ~onSpawn
+  - skill{s=Ruyi_Effect_1} @self ~onTimer:1
+  - state{s=smash7} @self ~onSpawn
+  - remove{delay=30} @self ~onSpawn
+ 
+VFX_Golden_Shadow_Ruyi_Smash_8:
+  Type: ARMOR_STAND
+  Pose:
+    Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - setowner @trigger ~onSpawn
+  - model{usestatemachine=true;mid=vfx_clone_1;lockpitch=true} @self ~onSpawn
+  - skill{s=Golden_Ruyi_Smash_Spawn} @self ~onSpawn
+  - skill{s=Ruyi_Effect_1} @self ~onTimer:1
+  - state{s=smash8} @self ~onSpawn
+  - remove{delay=30} @self ~onSpawn
+ 
+VFX_Golden_Ruyi_Smash_Effect_1:
+  Type: ARMOR_STAND
+  Pose:
+    Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - setowner @trigger ~onSpawn
+  - model{usestatemachine=true;mid=vfx_golden_ruyi_smash_1;lockpitch=true} @self ~onSpawn
+  - state{s=skill1} @self ~onSpawn
+  - remove{delay=20} @self ~onSpawn
+
+VFX_Golden_Ruyi_Smash_Effect_2:
+  Type: ARMOR_STAND
+  Pose:
+    Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - setowner @trigger ~onSpawn
+  - model{usestatemachine=true;mid=vfx_ryui_strike_1;lockpitch=true} @self ~onSpawn
+  - state{s=skill2} @self ~onSpawn
+  - remove{delay=20} @self ~onSpawn
+
+#Clone_Nymbus
+
+VFX_Clone_Nymbus_1:
+  Type: ARMOR_STAND
+  Pose:
+    Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - setowner @trigger ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - model{usestatemachine=true;mid=vfx_clone_2;lockpitch=true} @self ~onSpawn
+  - skill{s=Clone_Nymbus_Spawn} @self ~onSpawn
+  - state{s=summon} @self ~onSpawn
+
+VFX_Clone_Nymbus_2:
+  Type: ARMOR_STAND
+  Pose:
+    Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - setowner @trigger ~onSpawn
+  - model{usestatemachine=true;mid=vfx_clone_1;lockpitch=true} @self ~onSpawn
+  - skill{s=Clone_Nymbus_Smash;delay=17} @self ~onSpawn
+  - skill{s=Clone_Nymbus_Spawn} @self ~onSpawn
+  - skill{s=Ruyi_Effect_1} @self ~onTimer:1
+  - state{s=skill2} @self ~onSpawn
+  - remove{delay=30} @self ~onSpawn
+
+VFX_Clone_Nymbus_Smash_1:
+  Type: ARMOR_STAND
+  Pose:
+    Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - setowner @trigger ~onSpawn
+  - model{usestatemachine=true;mid=vfx_golden_ruyi_smash_1;lockpitch=true} @self ~onSpawn
+  - state{s=skill2} @self ~onSpawn
+  - remove{delay=20} @self ~onSpawn

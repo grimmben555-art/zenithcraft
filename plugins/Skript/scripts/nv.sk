@@ -1,0 +1,44 @@
+# ==========================================
+# ZENITHCRAFT - NIGHT VISION (ON/OFF)
+# Command: /nv <on/off>
+# ==========================================
+
+options:
+    p: &b&lZENITH&f&lCRAFT &8» 
+
+# --- TAB COMPLETER ---
+on tab complete of "/nv":
+    set tab completions for position 1 to "on" and "off"
+
+# --- COMMAND ---
+command /nv [<text>]:
+    description: Mengaktifkan atau menonaktifkan Night Vision.
+    trigger:
+        if arg 1 is "on":
+            apply potion of night vision 1 to player for 999 days
+            set {nv::%player's uuid%} to true
+            send "{@p} &fNight Vision: &a&lON"
+            play sound "block.note_block.bit" with volume 0.5 and pitch 2 to player
+            
+        else if arg 1 is "off":
+            remove night vision from player
+            delete {nv::%player's uuid%}
+            send "{@p} &fNight Vision: &c&lOFF"
+            play sound "block.note_block.bass" with volume 0.5 and pitch 1 to player
+            
+        else:
+            # Jika hanya mengetik /nv tanpa argumen, maka toggle otomatis
+            if {nv::%player's uuid%} is set:
+                make player execute command "/nv off"
+            else:
+                make player execute command "/nv on"
+
+# --- CLEANUP ---
+on respawn:
+    if {nv::%player's uuid%} is set:
+        wait 5 ticks
+        apply potion of night vision 1 to player for 999 days
+
+on quit:
+    # Opsional: Hapus variabel jika ingin reset setiap login
+    # delete {nv::%player's uuid%}

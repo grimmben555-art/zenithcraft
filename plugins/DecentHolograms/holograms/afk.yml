@@ -1,0 +1,22 @@
+location: lobby:18.466:82.000:-74.429
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&b&lZENITH&f&lCRAFT'
+    height: 0.3
+  - content: hallo, &a%player_name%
+    height: 0.3
+  - content: maju kedapan sana
+    height: 0.3
+  - content: untuk ke arena afk zone
+    height: 0.3
+  - content: kalian afk di sana akan mendapatkan money
+    height: 0.3
+  - content: kalian afk 1 menit / &a100 money
+    height: 0.3
+  actions: {}

@@ -1,0 +1,1 @@
+{"textures":{"0":"modelengine:entity/soulpiercer_stand1"},"elements":[{"from":[-14.924999,9.0,-14.924999],"to":[30.925,9.0,30.925],"faces":{"up":{"uv":[4.71875,4.71875,0.0,0.0],"tintindex":0,"rotation":0,"texture":"#0"},"down":{"uv":[4.71875,4.75,0.0,9.46875],"tintindex":0,"rotation":0,"texture":"#0"}}}],"display":{"gui":{"rotation":[30,225,0]}}}

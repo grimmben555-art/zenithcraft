@@ -1,0 +1,76 @@
+info:
+  namespace: lustevo
+items:
+  lustevo:
+    display_name: "lustevo"
+    permission: lustevo
+    resource:
+      material: STICK
+      model_id: 900811
+      generate: false
+      model_path: lustevo_model/lustevo
+  solar_beam_1:
+    display_name: "solar_beam_1"
+    permission: solar_beam_1
+    resource:
+      material: PAPER
+      model_id: 2165
+      generate: false
+      model_path: lustevo_model/solar_beam_1
+  solar_beam_2:
+    display_name: "solar_beam_2"
+    permission: solar_beam_2
+    resource:
+      material: PAPER
+      model_id: 2166
+      generate: false
+      model_path: lustevo_model/solar_beam_2
+  solar_beam_3:
+    display_name: "solar_beam_3"
+    permission: solar_beam_3
+    resource:
+      material: PAPER
+      model_id: 2167
+      generate: false
+      model_path: lustevo_model/solar_beam_3
+  solar_beam_4:
+    display_name: "solar_beam_4"
+    permission: solar_beam_4
+    resource:
+      material: PAPER
+      model_id: 2168
+      generate: false
+      model_path: lustevo_model/solar_beam_4
+  solar_beam_5:
+    display_name: "solar_beam_5"
+    permission: solar_beam_5
+    resource:
+      material: PAPER
+      model_id: 2169
+      generate: false
+      model_path: lustevo_model/solar_beam_5
+  solar_beam_6:
+    display_name: "solar_beam_6"
+    permission: solar_beam_6
+    resource:
+      material: PAPER
+      model_id: 2170
+      generate: false
+      model_path: lustevo_model/solar_beam_6
+  solar_beam_7:
+    display_name: "solar_beam_7"
+    permission: solar_beam_7
+    resource:
+      material: PAPER
+      model_id: 2171
+      generate: false
+      model_path: lustevo_model/solar_beam_7
+  solar_beam_8:
+    display_name: "solar_beam_8"
+    permission: solar_beam_8
+    resource:
+      material: PAPER
+      model_id: 2172
+      generate: false
+      model_path: lustevo_model/solar_beam_8
+

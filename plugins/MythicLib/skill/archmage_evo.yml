@@ -1,0 +1,27 @@
+CHAOS_METEOR:
+  mythicmobs-skill-id: Chaos_Meteor
+  modifiers:
+  - damage
+  - duration
+  
+FROZEN_FIELD:
+  mythicmobs-skill-id: Frozen_Field
+  modifiers:
+  - damage
+  - duration
+  
+TORNADO:
+  mythicmobs-skill-id: Tornado
+  modifiers:
+  - damage
+  
+DEAFENING_BLAST:
+  mythicmobs-skill-id: Deafening_Blast
+  modifiers:
+  - damage
+  
+MAJESTIC_THUNDER_STRIKE:
+  mythicmobs-skill-id: Majestic_Thunder_Strike
+  modifiers:
+  - damage
+  - duration

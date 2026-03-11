@@ -1,0 +1,23 @@
+{
+  "brutal.wrath_of_satan": {
+    "category": "master",
+    "sounds": [
+      "wrath:brutal/wrath/wrath_of_satan"
+    ]
+  },
+  "brutal.wrath_dashes": {
+    "category": "master",
+    "sounds": [
+      "wrath:brutal/wrath/wrath_dashes"
+    ]
+  },
+  "brutal.satan_strike": {
+    "category": "master",
+    "sounds": [
+      "wrath:brutal/wrath/slash1",
+	  "wrath:brutal/wrath/slash2"
+    ]
+  }
+}
+    
+  

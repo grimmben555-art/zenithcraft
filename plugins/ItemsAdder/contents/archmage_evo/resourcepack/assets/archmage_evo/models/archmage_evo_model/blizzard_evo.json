@@ -1,0 +1,34 @@
+{
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+	"textures": {
+		"0": "archmage_evo:archmage_evo_texture/frozen_field_snow",
+		"particle": "archmage_evo:archmage_evo_texture/frozen_field_snow"
+	},
+	"elements": [
+		{
+			"from": [0, 0.5, 8],
+			"to": [16, 16.5, 8],
+			"rotation": {"angle": 0, "axis": "x", "origin": [8, 7.75, 6]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#0"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#0"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#0"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#0"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#0"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [101, 0, 0],
+			"translation": [-6, -2.5, 2.75],
+			"scale": [1.2, 1.2, 1.2]
+		},
+		"head": {
+			"translation": [0, -14.5, 0],
+			"scale": [1.07227, 1.00586, 2]
+		}
+	}
+}

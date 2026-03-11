@@ -1,0 +1,267 @@
+Antares_Graph_Slash_Evo_1:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=vfx_antares_evo_graph_slash_evo_1;lockpitch=true} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=left-right-diag;speed=0.6} @self ~onSpawn
+  - changepart{m=vfx_antares_evo_graph_slash_evo_1;p=body;nm=vfx_antarea_evo_graph_slash_evo_2;np=body;delay=2} @self ~onSpawn
+  - changepart{m=vfx_antares_evo_graph_slash_evo_1;p=body;nm=vfx_antares_evo_graph_slash_evo_3;np=body;delay=3} @self ~onSpawn
+  - changepart{m=vfx_antares_evo_graph_slash_evo_1;p=body;nm=vfx_antares_evo_graph_slash_evo_4;np=body;delay=4} @self ~onSpawn
+  - changepart{m=vfx_antares_evo_graph_slash_evo_1;p=body;nm=vfx_antares_evo_graph_slash_evo_5;np=body;delay=6} @self ~onSpawn
+  - remove{delay=7} @self ~onSpawn
+  
+Antares_Graph_Slash_Evo_2:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=vfx_antares_evo_graph_slash_evo_1;lockpitch=true} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=right-left-diag;speed=0.6} @self ~onSpawn
+  - changepart{m=vfx_antares_evo_graph_slash_evo_1;p=body;nm=vfx_antarea_evo_graph_slash_evo_2;np=body;delay=2} @self ~onSpawn
+  - changepart{m=vfx_antares_evo_graph_slash_evo_1;p=body;nm=vfx_antares_evo_graph_slash_evo_3;np=body;delay=3} @self ~onSpawn
+  - changepart{m=vfx_antares_evo_graph_slash_evo_1;p=body;nm=vfx_antares_evo_graph_slash_evo_4;np=body;delay=4} @self ~onSpawn
+  - changepart{m=vfx_antares_evo_graph_slash_evo_1;p=body;nm=vfx_antares_evo_graph_slash_evo_5;np=body;delay=6} @self ~onSpawn
+  - remove{delay=7} @self ~onSpawn
+  
+  
+Antares_Light_Flame_Antares:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=vfx_antares_evo_light_flame_antares;lockpitch=true} @self ~onSpawn
+  - effect:particles{p=dust_color_transition;color1=#cbfee9;color2=#0eaf9b;amount=3;hS=0.2;size=0.45;vS=0.04;speed=0;repeat=15;repeati=1} @modelpart{mid=vfx_gale_spin;pid=point;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  - effect:particles{p=dust_color_transition;color1=#cbfee9;color2=#0eaf9b;amount=3;hS=0.2;size=0.45;vS=0.04;speed=0;repeat=15;repeati=1} @modelpart{mid=vfx_gale_spin;pid=point2;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  - effect:particles{p=dust_color_transition;color1=#cbfee9;color2=#0eaf9b;amount=3;hS=0.2;size=0.45;vS=0.04;speed=0;repeat=15;repeati=1} @modelpart{mid=vfx_gale_spin;pid=point3;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  - skill{s=LightFlame_Spiral_PULL} @EIR{r=7} ~onTimer:20
+  - BodyRotation{playermode=true;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill} @self ~onSpawn
+  
+Antares_Aether_Strike_Evo_Pro:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=vfx_antares_evo_aether_strike_evo;lockpitch=true} @self ~onSpawn
+  - state{s=pro} @self ~onSpawn
+  - partvis{m=vfx_antares_evo_aether_strike_evo;p=group;v=false;delay=49} @self ~onSpawn
+  - partvis{m=vfx_antares_evo_aether_strike_evo;p=group;v=true} @self ~onSpawn
+ 
+  - effect:particles{p=dust_color_transition;color1=#cbfee9;color2=#0eaf9b;amount=10;hS=0.2;size=0.45;vS=0.04;speed=0;;speed=0;forwardOffset=0;sideOffset=0;delay=49} @modelpart{mid=vfx_antares_evo_aether_strike_evo;pid=p;em=false} ~onSpawn
+
+  - remove{delay=50} @self ~onSpawn
+
+
+Antares_Aether_Strike_Evo_2:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    HasArms: false
+    Interactable: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{mid=vfx_antares_evo_aether_strike_evo;n=false} @self ~onSpawn
+  - state{s=pro} @self ~onSpawn
+  - remove{delay=50} @self ~onSpawn
+
+Antares_Aether_Strike_Evo_3:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    HasArms: false
+    Interactable: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{mid=vfx_antares_evo_aether_strike_evo;n=false} @self ~onSpawn
+  - state{s=skill2;speed=1} @self ~onSpawn
+  - remove{delay=50} @self ~onSpawn
+
+Antares_Heaven_Judgement_Skill:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    HasArms: false
+    Interactable: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - skill{s=Aether_Ultimate_Evo_Projectile} ~onSpawn
+  - remove{delay=80} @self ~onSpawn
+
+Antares_Aether_Strike_Evo_1:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    HasArms: false
+    Interactable: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{mid=vfx_antares_evo_aether_strike_evo;n=false} @self ~onSpawn
+  - state{s=skill1} @self ~onSpawn
+  - remove{delay=25} @self ~onSpawn
+  
+Antares_Celestial_Explosion_Big:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=vfx_antares_evo_celestial_impact_1;lockpitch=true;scale=2.5} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill;speed=1} @self ~onSpawn
+  - changepart{m=vfx_antares_evo_celestial_impact_1;p=bone;nm=vfx_antares_evo_celestial_impact_2;np=bone;delay=2} @self ~onSpawn
+  - changepart{m=vfx_antares_evo_celestial_impact_1;p=bone;nm=vfx_antares_evo_celestial_impact_3;np=bone;delay=5} @self ~onSpawn
+  - changepart{m=vfx_antares_evo_celestial_impact_1;p=bone;nm=vfx_antares_evo_celestial_impact_4;np=bone;delay=8} @self ~onSpawn
+  - changepart{m=vfx_antares_evo_celestial_impact_1;p=bone;nm=vfx_antares_evo_celestial_impact_5;np=bone;delay=12} @self ~onSpawn
+  - changepart{m=vfx_antares_evo_celestial_impact_1;p=bone;nm=vfx_antares_evo_celestial_impact_5;np=bone;delay=15} @self ~onSpawn
+  - remove{delay=18} @self ~onSpawn
+
+Antares_Celestial_Explosion_Small:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=antares_explosion_evo_small_1;lockpitch=true;scale=2.5} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill;speed=1} @self ~onSpawn
+  - changepart{m=antares_explosion_evo_small_1;p=bone;nm=antares_explosion_evo_small_2;np=bone;delay=2} @self ~onSpawn
+  - changepart{m=antares_explosion_evo_small_1;p=bone;nm=antares_explosion_evo_small_3;np=bone;delay=5} @self ~onSpawn
+  - changepart{m=antares_explosion_evo_small_1;p=bone;nm=antares_explosion_evo_small_4;np=bone;delay=8} @self ~onSpawn
+  - changepart{m=antares_explosion_evo_small_1;p=bone;nm=antares_explosion_evo_small_5;np=bone;delay=11} @self ~onSpawn
+  - remove{delay=14} @self ~onSpawn
+
+Antares_Celestial_Impact:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=fx_blue_rupture_1;lockpitch=true;scale=2.5} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill;speed=1} @self ~onSpawn
+  - changepart{m=fx_blue_rupture_1;p=bone;nm=fx_blue_rupture_2;np=bone;delay=2} @self ~onSpawn
+  - changepart{m=fx_blue_rupture_1;p=bone;nm=fx_blue_rupture_3;np=bone;delay=4} @self ~onSpawn
+  - remove{delay=6} @self ~onSpawn
+
+Antares_Heaven_Judgement_Evo:
+  Type: ITEM_DISPLAY
+  Skills:
+  - model{usestatemachine=true;mid=vfx_antares_evo_heaven_judgement_evo;lockpitch=true;scale=0.3} @self ~onSpawn
+  - state{s=skill} @self ~onSpawn
+  - state{s=skill2;delay=35} @self ~onSpawn
+  - remove{delay=125} @self ~onSpawn
+
+Antares_Blue_Ground_Crack:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=fx_ground_crack_antares;lockpitch=true;scale=0.3} @self ~onSpawn
+  - state{s=big} @self ~onSpawn
+  - state{s=big_death;delay=40} @self ~onSpawn
+  - remove{delay=60} @self ~onSpawn
+
+Antares_Blue_Ground_Crack_Small:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=fx_ground_crack_antares;lockpitch=true;scale=0.3} @self ~onSpawn
+  - state{s=skill} @self ~onSpawn
+  - state{s=death;delay=40} @self ~onSpawn
+  - remove{delay=60} @self ~onSpawn
+
+Esoteric_Dash_Evo:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=esoteric_dash_evo_1;lockpitch=true;scale=2.5} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill;speed=1} @self ~onSpawn
+  - changepart{m=esoteric_dash_evo_1;p=bone;nm=esoteric_dash_evo_2;np=bone;delay=2} @self ~onSpawn
+  - changepart{m=esoteric_dash_evo_1;p=bone;nm=esoteric_dash_evo_3;np=bone;delay=4} @self ~onSpawn
+  - changepart{m=esoteric_dash_evo_1;p=bone;nm=esoteric_dash_evo_4;np=bone;delay=6} @self ~onSpawn
+  - remove{delay=8} @self ~onSpawn
+
+Antares_Tornado:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=vfx_antares_tornado;lockpitch=true;scale=1.2} @self ~onSpawn
+  - state{s=spawn} @self ~onSpawn
+  - state{s=despawn;delay=30}
+  - remove{delay=45} @self ~onSpawn

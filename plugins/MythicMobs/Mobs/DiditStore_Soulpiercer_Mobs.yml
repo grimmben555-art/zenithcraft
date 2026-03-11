@@ -1,0 +1,347 @@
+Soulpiercer_Slash_Right:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=soulpiercer_slash1_new;lockpitch=true;scale=1} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill} @self ~onSpawn
+  - changepart{m=soulpiercer_slash1_new;p=bone;nm=soulpiercer_slash2_new;np=bone;delay=5} @self ~onSpawn
+  - changepart{m=soulpiercer_slash1_new;p=bone;nm=soulpiercer_slash3_new;np=bone;delay=8} @self ~onSpawn
+  - changepart{m=soulpiercer_slash1_new;p=bone;nm=soulpiercer_slash4_new;np=bone;delay=9} @self ~onSpawn
+  - changepart{m=soulpiercer_slash1_new;p=bone;nm=soulpiercer_slash5_new;np=bone;delay=10} @self ~onSpawn
+  - changepart{m=soulpiercer_slash1_new;p=bone;nm=soulpiercer_slash6_new;np=bone;delay=11} @self ~onSpawn
+  - changepart{m=soulpiercer_slash1_new;p=bone;nm=soulpiercer_slash7_new;np=bone;delay=12} @self ~onSpawn
+  - remove{delay=15} @self ~onSpawn
+
+Soulpiercer_Slash_Left:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=soulpiercer_slash1_new;lockpitch=true;scale=1} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill2} @self ~onSpawn
+  - changepart{m=soulpiercer_slash1_new;p=bone;nm=soulpiercer_slash2_new;np=bone;delay=5} @self ~onSpawn
+  - changepart{m=soulpiercer_slash1_new;p=bone;nm=soulpiercer_slash3_new;np=bone;delay=8} @self ~onSpawn
+  - changepart{m=soulpiercer_slash1_new;p=bone;nm=soulpiercer_slash4_new;np=bone;delay=9} @self ~onSpawn
+  - changepart{m=soulpiercer_slash1_new;p=bone;nm=soulpiercer_slash5_new;np=bone;delay=10} @self ~onSpawn
+  - changepart{m=soulpiercer_slash1_new;p=bone;nm=soulpiercer_slash6_new;np=bone;delay=11} @self ~onSpawn
+  - changepart{m=soulpiercer_slash1_new;p=bone;nm=soulpiercer_slash7_new;np=bone;delay=12} @self ~onSpawn
+  - remove{delay=15} @self ~onSpawn
+
+Soulpiercer_Slash_Right_Diagonal:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=soulpiercer_slash1_new;lockpitch=true;scale=1} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill3} @self ~onSpawn
+  - changepart{m=soulpiercer_slash1_new;p=bone;nm=soulpiercer_slash2_new;np=bone;delay=5} @self ~onSpawn
+  - changepart{m=soulpiercer_slash1_new;p=bone;nm=soulpiercer_slash3_new;np=bone;delay=8} @self ~onSpawn
+  - changepart{m=soulpiercer_slash1_new;p=bone;nm=soulpiercer_slash4_new;np=bone;delay=9} @self ~onSpawn
+  - changepart{m=soulpiercer_slash1_new;p=bone;nm=soulpiercer_slash5_new;np=bone;delay=10} @self ~onSpawn
+  - changepart{m=soulpiercer_slash1_new;p=bone;nm=soulpiercer_slash6_new;np=bone;delay=11} @self ~onSpawn
+  - changepart{m=soulpiercer_slash1_new;p=bone;nm=soulpiercer_slash7_new;np=bone;delay=12} @self ~onSpawn
+  - remove{delay=15} @self ~onSpawn
+
+Soulpiercer_Slash_Left_Diagonal:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=soulpiercer_slash1_new;lockpitch=true;scale=1} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill4} @self ~onSpawn
+  - changepart{m=soulpiercer_slash1_new;p=bone;nm=soulpiercer_slash2_new;np=bone;delay=5} @self ~onSpawn
+  - changepart{m=soulpiercer_slash1_new;p=bone;nm=soulpiercer_slash3_new;np=bone;delay=8} @self ~onSpawn
+  - changepart{m=soulpiercer_slash1_new;p=bone;nm=soulpiercer_slash4_new;np=bone;delay=9} @self ~onSpawn
+  - changepart{m=soulpiercer_slash1_new;p=bone;nm=soulpiercer_slash5_new;np=bone;delay=10} @self ~onSpawn
+  - changepart{m=soulpiercer_slash1_new;p=bone;nm=soulpiercer_slash6_new;np=bone;delay=11} @self ~onSpawn
+  - changepart{m=soulpiercer_slash1_new;p=bone;nm=soulpiercer_slash7_new;np=bone;delay=12} @self ~onSpawn
+  - remove{delay=15} @self ~onSpawn
+
+Soulpiercer_Buff:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=soulpiercer_buff1;lockpitch=true;scale=1} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - changepart{m=soulpiercer_buff1;p=bone;nm=soulpiercer_buff2;np=bone;delay=2} @self ~onSpawn
+  - changepart{m=soulpiercer_buff1;p=bone;nm=soulpiercer_buff3;np=bone;delay=4} @self ~onSpawn
+  - changepart{m=soulpiercer_buff1;p=bone;nm=soulpiercer_buff4;np=bone;delay=6} @self ~onSpawn
+  - changepart{m=soulpiercer_buff1;p=bone;nm=soulpiercer_buff5;np=bone;delay=8} @self ~onSpawn
+  - changepart{m=soulpiercer_buff1;p=bone;nm=soulpiercer_buff6;np=bone;delay=10} @self ~onSpawn
+  - changepart{m=soulpiercer_buff1;p=bone;nm=soulpiercer_buff7;np=bone;delay=12} @self ~onSpawn
+  - changepart{m=soulpiercer_buff1;p=bone;nm=soulpiercer_buff8;np=bone;delay=14} @self ~onSpawn
+  - remove{delay=15} @self ~onSpawn
+
+Soulpiercer_Thrust:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=soulpiercer_thrust1;lockpitch=true;scale=1} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill} @self ~onSpawn
+  - changepart{m=soulpiercer_thrust1;p=bone;nm=soulpiercer_thrust2;np=bone;delay=2} @self ~onSpawn
+  - changepart{m=soulpiercer_thrust1;p=bone;nm=soulpiercer_thrust3;np=bone;delay=3} @self ~onSpawn
+  - changepart{m=soulpiercer_thrust1;p=bone;nm=soulpiercer_thrust4;np=bone;delay=4} @self ~onSpawn
+  - changepart{m=soulpiercer_thrust1;p=bone;nm=soulpiercer_thrust5;np=bone;delay=5} @self ~onSpawn
+  - changepart{m=soulpiercer_thrust1;p=bone;nm=soulpiercer_thrust6;np=bone;delay=6} @self ~onSpawn
+  - changepart{m=soulpiercer_thrust1;p=bone;nm=soulpiercer_thrust7;np=bone;delay=7} @self ~onSpawn
+  - changepart{m=soulpiercer_thrust1;p=bone;nm=soulpiercer_thrust8;np=bone;delay=8} @self ~onSpawn
+  - remove{delay=10} @self ~onSpawn
+
+Soulpiercer_Trail:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=soulpiercer_trail1;lockpitch=true;scale=1} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill} @self ~onSpawn
+  - changepart{m=soulpiercer_trail1;p=bone;nm=soulpiercer_trail2;np=bone;delay=1} @self ~onSpawn
+  - changepart{m=soulpiercer_trail1;p=bone;nm=soulpiercer_trail3;np=bone;delay=3} @self ~onSpawn
+  - changepart{m=soulpiercer_trail1;p=bone;nm=soulpiercer_trail4;np=bone;delay=4} @self ~onSpawn
+  - changepart{m=soulpiercer_trail1;p=bone;nm=soulpiercer_trail5;np=bone;delay=5} @self ~onSpawn
+  - changepart{m=soulpiercer_trail1;p=bone;nm=soulpiercer_trail6;np=bone;delay=6} @self ~onSpawn
+  - changepart{m=soulpiercer_trail1;p=bone;nm=soulpiercer_trail7;np=bone;delay=7} @self ~onSpawn
+  - changepart{m=soulpiercer_trail1;p=bone;nm=soulpiercer_trail8;np=bone;delay=8} @self ~onSpawn
+  - remove{delay=10} @self ~onSpawn
+
+Soulpiercer_Spear:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=soulpiercer_spear;lockpitch=true;scale=1} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill} @self ~onSpawn
+  - skill{s=Soulpiercer_Spear_HIT} @EIR{r=10} ~onSpawn
+  - skill{s=Soulpiercer_Spear_EFFECT;delay=50} @self ~onSpawn
+  - remove{delay=220} @self ~onSpawn
+  - effect:particles{p=redstone;color=#6111bd;amount=2;y=1} @Ring{r=12;p=50} ~onSpawn
+  - effect:particles{p=redstone;color=#000000;amount=2;y=1} @Ring{r=12;p=50} ~onSpawn
+  - effect:particles{p=redstone;color=#6111bd;amount=2;y=5;delay=2} @Ring{r=12;p=50} ~onSpawn
+  - effect:particles{p=redstone;color=#000000;amount=2;y=5;delay=2} @Ring{r=12;p=50} ~onSpawn
+  - effect:particles{p=redstone;color=#6111bd;amount=2;y=12;delay=4} @Ring{r=12;p=50} ~onSpawn
+  - effect:particles{p=redstone;color=#000000;amount=2;y=12;delay=4} @Ring{r=12;p=50} ~onSpawn
+  - effect:particles{p=redstone;color=#6111bd;amount=2;y=12;delay=6} @Ring{r=12;p=50} ~onSpawn
+  - effect:particles{p=redstone;color=#000000;amount=2;y=12;delay=6} @Ring{r=12;p=50} ~onSpawn
+  - effect:particles{p=redstone;color=#6111bd;amount=2;y=20;delay=8} @Ring{r=12;p=50} ~onSpawn
+  - effect:particles{p=redstone;color=#000000;amount=2;y=20;delay=8} @Ring{r=12;p=50} ~onSpawn
+  - effect:particles{p=redstone;color=#6111bd;amount=2;y=25;delay=12} @Ring{r=12;p=50} ~onSpawn
+  - effect:particles{p=redstone;color=#000000;amount=2;y=25;delay=12} @Ring{r=12;p=50} ~onSpawn
+  - effect:particles{p=redstone;color=#6111bd;amount=2;y=30;delay=12} @Ring{r=12;p=50} ~onSpawn
+  - effect:particles{p=redstone;color=#000000;amount=2;y=30;delay=12} @Ring{r=12;p=50} ~onSpawn
+  - effect:particles{p=redstone;color=#6111bd;amount=2;y=35;delay=14} @Ring{r=12;p=50} ~onSpawn
+  - effect:particles{p=redstone;color=#000000;amount=2;y=35;delay=14} @Ring{r=12;p=50} ~onSpawn
+  - effect:particles{p=redstone;color=#6111bd;amount=2;y=40;delay=16} @Ring{r=12;p=50} ~onSpawn
+  - effect:particles{p=redstone;color=#000000;amount=2;y=40;delay=16} @Ring{r=12;p=50} ~onSpawn
+  - effect:particles{p=redstone;color=#6111bd;amount=2;y=45;delay=18} @Ring{r=12;p=50} ~onSpawn
+  - effect:particles{p=redstone;color=#000000;amount=2;y=45;delay=18} @Ring{r=12;p=50} ~onSpawn
+  - effect:particles{p=redstone;color=#6111bd;amount=2;y=50;delay=20} @Ring{r=12;p=50} ~onSpawn
+  - effect:particles{p=redstone;color=#000000;amount=2;y=50;delay=20} @Ring{r=12;p=50} ~onSpawn
+  - effect:sound{s=block.beacon.activate;volume=2;sc=master;repeat=10;repeatinterval=2} @self ~onSpawn
+  - effect:sound{s=block.beacon.activate;volume=2;sc=master;repeat=10;repeatinterval=2} @self ~onSpawn
+  - effect:sound{s=block.beacon.activate;volume=2;sc=master;repeat=10;repeatinterval=2} @self ~onSpawn
+  - effect:sound{s=sounds_soulpiercer:soulpiercer_spear;volume=5;sc=master} @self ~onSpawn
+  - effect:sound{s=sounds_soulpiercer:soulpiercer_spear;volume=5;sc=master} @self ~onSpawn
+  - effect:sound{s=sounds_soulpiercer:soulpiercer_spear;volume=5;sc=master} @self ~onSpawn
+
+Soulpiercer_Ultrail:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=soulpiercer_ultrail1;lockpitch=true;scale=1} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill} @self ~onSpawn
+  - changepart{m=soulpiercer_ultrail1;p=bone;nm=soulpiercer_ultrail2;np=bone;delay=2} @self ~onSpawn
+  - changepart{m=soulpiercer_ultrail1;p=bone;nm=soulpiercer_ultrail3;np=bone;delay=4} @self ~onSpawn
+  - changepart{m=soulpiercer_ultrail1;p=bone;nm=soulpiercer_ultrail4;np=bone;delay=6} @self ~onSpawn
+  - changepart{m=soulpiercer_ultrail1;p=bone;nm=soulpiercer_ultrail5;np=bone;delay=58} @self ~onSpawn
+  - changepart{m=soulpiercer_ultrail1;p=bone;nm=soulpiercer_ultrail6;np=bone;delay=60} @self ~onSpawn
+  - remove{delay=62} @self ~onSpawn
+
+Soulpiercer_Pull:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=soulpiercer_pull;lockpitch=true;scale=1} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill} @self ~onSpawn
+  - remove{delay=128} @self ~onSpawn
+
+Soulpiercer_Jumps:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=soulpiercer_jumps1;lockpitch=true;scale=1} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill} @self ~onSpawn
+  - changepart{m=soulpiercer_jumps1;p=bone;nm=soulpiercer_jumps2;np=bone;delay=1} @self ~onSpawn
+  - changepart{m=soulpiercer_jumps1;p=bone;nm=soulpiercer_jumps3;np=bone;delay=3} @self ~onSpawn
+  - changepart{m=soulpiercer_jumps1;p=bone;nm=soulpiercer_jumps4;np=bone;delay=4} @self ~onSpawn
+  - changepart{m=soulpiercer_jumps1;p=bone;nm=soulpiercer_jumps5;np=bone;delay=5} @self ~onSpawn
+  - changepart{m=soulpiercer_jumps1;p=bone;nm=soulpiercer_jumps6;np=bone;delay=6} @self ~onSpawn
+  - changepart{m=soulpiercer_jumps1;p=bone;nm=soulpiercer_jumps7;np=bone;delay=7} @self ~onSpawn
+  - changepart{m=soulpiercer_jumps1;p=bone;nm=soulpiercer_jumps8;np=bone;delay=8} @self ~onSpawn
+  - remove{delay=10} @self ~onSpawn
+
+Soulpiercer_Jumps2:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=soulpiercer_jumps1;lockpitch=true;scale=1} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill2} @self ~onSpawn
+  - changepart{m=soulpiercer_jumps1;p=bone;nm=soulpiercer_jumps2;np=bone;delay=1} @self ~onSpawn
+  - changepart{m=soulpiercer_jumps1;p=bone;nm=soulpiercer_jumps3;np=bone;delay=3} @self ~onSpawn
+  - changepart{m=soulpiercer_jumps1;p=bone;nm=soulpiercer_jumps4;np=bone;delay=4} @self ~onSpawn
+  - changepart{m=soulpiercer_jumps1;p=bone;nm=soulpiercer_jumps5;np=bone;delay=5} @self ~onSpawn
+  - changepart{m=soulpiercer_jumps1;p=bone;nm=soulpiercer_jumps6;np=bone;delay=6} @self ~onSpawn
+  - changepart{m=soulpiercer_jumps1;p=bone;nm=soulpiercer_jumps7;np=bone;delay=7} @self ~onSpawn
+  - changepart{m=soulpiercer_jumps1;p=bone;nm=soulpiercer_jumps8;np=bone;delay=8} @self ~onSpawn
+  - remove{delay=10} @self ~onSpawn
+
+Soulpiercer_Fly:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=soulpiercer_fly;lockpitch=true;scale=1} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill3} @self ~onSpawn
+  - state{s=skill;delay=5} @self ~onSpawn
+  - state{s=skill2;delay=50} @self ~onSpawn
+  - state{s=skill2} @self ~onSignal:SoulpiercerCancelFly
+  - remove{delay=7} @self ~onSignal:SoulpiercerCancelFly
+  - remove{delay=60} @self ~onSpawn
+  - effect:particles{p=redstone;color=#6111bd;amount=1;hS=0.5;vS=0.5;y=1} @Sphere{r=5;points=25} ~onTimer:20
+  - effect:particles{p=redstone;color=#000000;amount=1;hS=0.5;vS=0.5;y=1} @Sphere{r=5;points=25} ~onTimer:20
+  - effect:sound{s=sounds_soulpiercer:soulpiercer_fly;volume=1;pitch=0.5;sc=master} @self ~onTimer:5
+
+Soulpiercer_Groundcrack:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=soulpiercer_groundcrack;lockpitch=true;scale=1} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill} @self ~onSpawn
+  - state{s=skill2;delay=90} @self ~onSpawn
+  - remove{delay=100} @self ~onSpawn
+
+Soulpiercer_Cancelled:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=soulpiercer_cancelled1;lockpitch=true;scale=1} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill} @self ~onSpawn
+  - changepart{m=soulpiercer_cancelled1;p=bone;nm=soulpiercer_cancelled2;np=bone;delay=2} @self ~onSpawn
+  - changepart{m=soulpiercer_cancelled1;p=bone;nm=soulpiercer_cancelled3;np=bone;delay=3} @self ~onSpawn
+  - changepart{m=soulpiercer_cancelled1;p=bone;nm=soulpiercer_cancelled4;np=bone;delay=4} @self ~onSpawn
+  - changepart{m=soulpiercer_cancelled1;p=bone;nm=soulpiercer_cancelled5;np=bone;delay=5} @self ~onSpawn
+  - changepart{m=soulpiercer_cancelled1;p=bone;nm=soulpiercer_cancelled6;np=bone;delay=6} @self ~onSpawn
+  - changepart{m=soulpiercer_cancelled1;p=bone;nm=soulpiercer_cancelled7;np=bone;delay=7} @self ~onSpawn
+  - changepart{m=soulpiercer_cancelled1;p=bone;nm=soulpiercer_cancelled8;np=bone;delay=8} @self ~onSpawn
+  - remove{delay=9} @self ~onSpawn

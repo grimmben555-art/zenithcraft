@@ -1,0 +1,148 @@
+# ==========================================
+# ZENITHCRAFT - WARP & SMART RTP (FIXED)
+# Features: Anti-Spam, Rank-based CD, Bypass
+# ==========================================
+
+options:
+    p: &b&lZENITH&f&lCRAFT &8» 
+    cd_tp: 5 # Waktu tunggu teleport (detik)
+
+# --- TAB COMPLETER ---
+on tab complete of "/warpadmin":
+    set tab completions for position 1 to "set"
+    if tab arg 1 is "set":
+        set tab completions for position 2 to "spawn", "pvp", "afk", and "survival_world"
+
+# --- PERINTAH ADMIN ---
+command /warpadmin [<text>] [<text>]:
+    permission: admin.zenith
+    permission message: {@p} &cKamu tidak punya izin!
+    trigger:
+        if arg 1 is "set":
+            if arg 2 is "spawn" or "pvp" or "afk" or "survival_world":
+                set {warp::%arg 2%} to player's location
+                send "{@p} &fLokasi &b%arg 2% &fberhasil di-set ke posisi kamu!"
+                play sound "block.anvil.use" to player
+            else:
+                send "{@p} &cGunakan: /warpadmin set <spawn/pvp/afk/survival_world>"
+
+# --- MENU UTAMA ---
+command /warp:
+    aliases: /warps, /teleport, /warpgui
+    trigger:
+        if {is_teleporting::%player's uuid%} is set:
+            send "{@p} &cKamu sedang dalam proses teleportasi!"
+            stop
+            
+        set {_gui} to a new chest inventory with 3 rows named "&8Zenith Navigation"
+        set slot (all integers from 0 to 26) of {_gui} to black stained glass pane named "&7"
+        
+        set slot 10 of {_gui} to white bed named "&b&lꜱᴘᴀᴡɴ" with lore "&7Kembali ke pusat kota" and "&fKlik untuk teleport."
+        set slot 12 of {_gui} to grass block named "&b&lꜱᴜʀᴠɪᴠᴀʟ" with lore "&7Dunia Hardcore & Petualangan" and "&e• &fRTP Default: &78k x 8k" and "&e• &fRTP Premium: &715k x 15k" and "" and "&bKlik untuk Random Teleport."
+        set slot 14 of {_gui} to diamond sword named "&b&lᴀʀᴇɴᴀ ᴘᴠᴘ" with lore "&7Adu Mekanik & Skill" and "&e• &aKeep Inventory: ON" and "&e• &cNo Rewards" and "" and "&bKlik untuk teleport."
+        set slot 16 of {_gui} to clock named "&b&lᴀꜰᴋ ᴢᴏɴᴇ" with lore "&7Santai sejenak dapat hadiah" and "&e• &fBonus: &a$100 / menit" and "" and "&bKlik untuk teleport."
+        
+        set slot 22 of {_gui} to barrier named "&c&lᴄʟᴏsᴇ"
+        open {_gui} to player
+
+on inventory click:
+    if name of event-inventory is "&8Zenith Navigation":
+        cancel event
+        if {is_teleporting::%player's uuid%} is set:
+            close player's inventory
+            send "{@p} &cHarap tunggu proses sebelumnya selesai!"
+            stop
+
+        if index of event-slot is 10, 12, 14 or 16:
+            set {_loc_name} to ""
+            set {_display} to ""
+            
+            if index of event-slot is 10:
+                set {_loc_name} to "spawn"
+                set {_display} to "Spawn"
+            else if index of event-slot is 12:
+                set {_loc_name} to "survival"
+                set {_display} to "Survival"
+            else if index of event-slot is 14:
+                set {_loc_name} to "pvp"
+                set {_display} to "Arena PvP"
+            else if index of event-slot is 16:
+                set {_loc_name} to "afk"
+                set {_display} to "AFK Zone"
+            
+            # --- VALIDASI LOKASI ---
+            if {_loc_name} is "survival":
+                if {warp::survival_world} is not set:
+                    send "{@p} &cAdmin belum set world survival!"
+                    close player's inventory
+                    stop
+                
+                # Cooldown Check
+                if player does not have permission "zenith.rtp.bypass":
+                    set {_waited} to difference between {rtp_cooldown::%player's uuid%} and now
+                    if player has permission "zenith.rtp.premium":
+                        if {_waited} is less than 1 minute:
+                            set {_remaining} to 60 - (unix timestamp of {_waited})
+                            send "{@p} &cTunggu &l%{_remaining}% detik &clagi!"
+                            close player's inventory
+                            stop
+                    else:
+                        if {_waited} is less than 5 minutes:
+                            set {_remaining} to 300 - (unix timestamp of {_waited})
+                            send "{@p} &cTunggu &l%floor({_remaining}/60)% menit &clagi!"
+                            close player's inventory
+                            stop
+            else:
+                if {warp::%{_loc_name}%} is not set:
+                    send "{@p} &cLokasi &l%{_loc_name}% &cbelum di-set!"
+                    close player's inventory
+                    stop
+
+            close player's inventory
+            
+            # --- START TELEPORT PROCESS ---
+            set {is_teleporting::%player's uuid%} to true
+            set {_count} to {@cd_tp}
+            
+            loop {@cd_tp} times:
+                if player is not online:
+                    delete {is_teleporting::%player's uuid%}
+                    stop
+                send action bar "&eTeleportasi ke &b%{_display}% &edalam &6%{_count}% detik..." to player
+                play sound "block.note_block.bit" with volume 0.5 and pitch 1 to player
+                remove 1 from {_count}
+                wait 1 second
+            
+            # --- EXECUTE ---
+            if {_loc_name} is "survival":
+                set {_radius} to 4000
+                if player has permission "zenith.rtp.premium":
+                    set {_radius} to 7500
+                
+                set {_x} to random integer between ({_radius} * -1) and {_radius}
+                set {_z} to random integer between ({_radius} * -1) and {_radius}
+                set {_world} to world of {warp::survival_world}
+                set {_target} to location at {_x}, 200, {_z} in world {_world}
+                
+                loop 200 times:
+                    if block at {_target} is air:
+                        remove 1 from y-coord of {_target}
+                    else:
+                        add 1.5 to y-coord of {_target}
+                        teleport player to {_target}
+                        set {rtp_cooldown::%player's uuid%} to now
+                        stop loop
+            else:
+                teleport player to {warp::%{_loc_name}%}
+            
+            delete {is_teleporting::%player's uuid%} # Selesai, hapus status teleporting
+            send title "&b&l%{_display}%" with subtitle "&fSelamat datang!" to player for 2 seconds
+            play sound "entity.enderman.teleport" with volume 0.8 to player
+            send "{@p} &fBerhasil sampai di &b%{_display}%&f."
+            
+        else if index of event-slot is 22:
+            close player's inventory
+
+# Backup: Jika player disconnect saat teleporting, status dihapus
+on quit:
+    delete {is_teleporting::%player's uuid%}

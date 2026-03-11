@@ -1,0 +1,180 @@
+Chaos_Meteor_Circle:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    HasArms: false
+    Interactable: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{mid=fx_meteor_magic_circle;n=false} @self ~onSpawn
+  
+Tornado_Mob:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    HasArms: false
+    Interactable: false
+    Invisible: true
+    Invicible: true
+  Skills:
+  - model{mid=fx_tornado;n=false} @self ~onSpawn
+  - state{s=skill} @self ~onSpawn
+  - effect:particles{p=redstone;color=#5D0079;amount=3;hS=0.2;size=0.45;vS=0.04;speed=0;repeat=16;repeati=1} @modelpart{mid=fx_tornado;pid=point;location=0,0,0;em=true;offset=LOCAL} ~onSpawn
+  
+Meteor_Impact:
+  Type: ITEM_DISPLAY
+  Skills:
+  - model{usestatemachine=true;mid=fx_meteor_impact} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill} @self ~onSpawn
+  - remove{delay=20} @self ~onSpawn
+  
+Frozen_Impact_1:
+  Type: ITEM_DISPLAY
+  Skills:
+  - model{usestatemachine=true;mid=fx_frozen_field_impact} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill} @self ~onSpawn
+  - remove{delay=20} @self ~onSpawn
+  
+Frozen_Impact_2:
+  Type: ITEM_DISPLAY
+  Skills:
+  - model{usestatemachine=true;mid=fx_frozen_field_impact} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill2} @self ~onSpawn
+  - remove{delay=20} @self ~onSpawn
+  
+Frozen_Impact_3:
+  Type: ITEM_DISPLAY
+  Skills:
+  - model{usestatemachine=true;mid=fx_frozen_field_impact} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill3} @self ~onSpawn
+  - remove{delay=20} @self ~onSpawn
+  
+Frozen_Rock:
+  Type: ITEM_DISPLAY
+  Skills:
+  - model{usestatemachine=true;mid=fx_frozen_field_rock} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill} @self ~onSpawn
+  - remove{delay=45} @self ~onSpawn
+  
+Frozen_Snow:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  ItemHead: frozen_snow
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=frozen_snow:4;delay=1} ~onSpawn
+  - skill{s=frozen_fx} @self ~onSpawn
+  
+Evo_Arcane_Circle:
+  Type: ITEM_DISPLAY
+  Skills:
+  - model{usestatemachine=true;mid=fx_arcane_magic_circle} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - remove{delay=250} @self ~onSpawn
+  
+Evo_Arcane_Circle_2:
+  Type: ITEM_DISPLAY
+  Skills:
+  - model{usestatemachine=true;mid=fx_arcane_magic_circle} @self ~onSpawn
+  - remove{delay=120} @self ~onSpawn
+  
+Deafening_Blast_Mob:
+  Type: ITEM_DISPLAY
+  Skills:
+  - model{usestatemachine=true;mid=fx_deafening_blast} @self ~onSpawn
+  
+Deafening_Blast_Mob2:
+  Type: ITEM_DISPLAY
+  Skills:
+  - model{usestatemachine=true;mid=fx_deafening_blast} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill2} @self ~onSpawn
+  
+Deafening_Blast_Mob3:
+  Type: ITEM_DISPLAY
+  Skills:
+  - model{usestatemachine=true;mid=fx_deafening_blast} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill3} @self ~onSpawn
+  
+Deafening_Blast_Mob4:
+  Type: ITEM_DISPLAY
+  Skills:
+  - model{usestatemachine=true;mid=fx_deafening_blast} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill4} @self ~onSpawn
+  
+Deafening_Blast_Mob5:
+  Type: ITEM_DISPLAY
+  Skills:
+  - model{usestatemachine=true;mid=fx_deafening_blast} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill5} @self ~onSpawn
+  
+Deafening_Blast_Mob6:
+  Type: ITEM_DISPLAY
+  Skills:
+  - model{usestatemachine=true;mid=fx_deafening_blast} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill6} @self ~onSpawn
+  
+Arcane_Thunder_Brown:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=arcane_thunder_brown_1:0;delay=2} ~onSpawn
+  - equip{item=arcane_thunder_brown_2:0;delay=3} ~onSpawn
+  - equip{item=arcane_thunder_brown_3:0;delay=4} ~onSpawn
+  - equip{item=arcane_thunder_brown_4:0;delay=5} ~onSpawn
+  - equip{item=arcane_thunder_brown_5:0;delay=6} ~onSpawn
+  - equip{item=arcane_thunder_brown_6:0;delay=7} ~onSpawn
+  
+  - equip{item=arcane_thunder_brown_2:0;delay=8} ~onSpawn
+  - equip{item=arcane_thunder_brown_3:0;delay=9} ~onSpawn
+  - equip{item=arcane_thunder_brown_4:0;delay=10} ~onSpawn
+  - equip{item=arcane_thunder_brown_5:0;delay=11} ~onSpawn
+  - equip{item=arcane_thunder_brown_6:0;delay=12} ~onSpawn
+  
+  - equip{item=arcane_thunder_brown_2:0;delay=13} ~onSpawn
+  - equip{item=arcane_thunder_brown_3:0;delay=14} ~onSpawn
+  - equip{item=arcane_thunder_brown_4:0;delay=15} ~onSpawn
+  - equip{item=arcane_thunder_brown_5:0;delay=16} ~onSpawn
+  - equip{item=arcane_thunder_brown_6:0;delay=17} ~onSpawn
+  
+  - equip{item=arcane_thunder_brown_2:0;delay=18} ~onSpawn
+  - equip{item=arcane_thunder_brown_3:0;delay=19} ~onSpawn
+  - equip{item=arcane_thunder_brown_4:0;delay=20} ~onSpawn
+  - equip{item=arcane_thunder_brown_5:0;delay=21} ~onSpawn
+  - equip{item=arcane_thunder_brown_6:0;delay=22} ~onSpawn
+  
+  - equip{item=arcane_thunder_brown_2:0;delay=23} ~onSpawn
+  - equip{item=arcane_thunder_brown_3:0;delay=24} ~onSpawn
+  - equip{item=arcane_thunder_brown_4:0;delay=25} ~onSpawn
+  - equip{item=arcane_thunder_brown_5:0;delay=26} ~onSpawn
+  - equip{item=arcane_thunder_brown_6:0;delay=27} ~onSpawn
+  
+  - equip{item=arcane_thunder_brown_7:0;delay=28} ~onSpawn
+  - equip{item=arcane_thunder_brown_8:0;delay=29} ~onSpawn
+  - equip{item=arcane_thunder_brown_9:0;delay=30} ~onSpawn
+  - remove{delay=31} @self ~onSpawn

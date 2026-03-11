@@ -1,0 +1,1 @@
+{"textures":{"0":"modelengine:entity/soulpiercer_pull"},"elements":[{"from":[-8.875,8.5,-8.875],"to":[24.875,8.5,24.875],"faces":{"up":{"uv":[4.21875,4.21875,0.0,0.0],"tintindex":0,"rotation":0,"texture":"#0"},"down":{"uv":[4.21875,0.0,0.0,4.21875],"tintindex":0,"rotation":0,"texture":"#0"}}}],"display":{"gui":{"rotation":[30,225,0]}}}

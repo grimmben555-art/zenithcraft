@@ -1,0 +1,57 @@
+
+
+solar_beam_1:
+  Id: paper
+  Display: "&6"
+  Model: 2165
+  Hide:
+  - ATTRIBUTES
+  
+solar_beam_2:
+  Id: paper
+  Display: "&6"
+  Model: 2166
+  Hide:
+  - ATTRIBUTES
+  
+solar_beam_3:
+  Id: paper
+  Display: "&6"
+  Model: 2167
+  Hide:
+  - ATTRIBUTES
+  
+solar_beam_4:
+  Id: paper
+  Display: "&6"
+  Model: 2168
+  Hide:
+  - ATTRIBUTES
+  
+solar_beam_5:
+  Id: paper
+  Display: "&6"
+  Model: 2169
+  Hide:
+  - ATTRIBUTES
+  
+solar_beam_6:
+  Id: paper
+  Display: "&6"
+  Model: 2170
+  Hide:
+  - ATTRIBUTES
+  
+solar_beam_7:
+  Id: paper
+  Display: "&6"
+  Model: 2171
+  Hide:
+  - ATTRIBUTES
+  
+solar_beam_8:
+  Id: paper
+  Display: "&6"
+  Model: 2175
+  Hide:
+  - ATTRIBUTES

@@ -1,0 +1,309 @@
+######## created by Awan #########
+
+# Singularity_Arrow #
+
+Singularity_Arrow:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=envy_evo_arrow} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill1} @self ~onSpawn
+  - effect:particles{particle=redstone;color=#ffffff;amount=2;hS=0.1;vS=0.1;y=1;speed=0;forwardOffset=-1;sideOffset=0} @self ~onTimer:1
+  
+# Dimensional_Horizon #
+
+Dimensional_Horizon:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=envy_evo_portal} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=teleport_spawn} @self ~onSpawn
+  - effect:particles{particle=portal;amount=10;hS=0.5;vS=1;y=0.5;speed=0;forwardOffset=0;sideOffset=0} @self ~onSpawn
+  - effect:particles{particle=redstone;color=#ffffff;amount=10;hS=0.5;vS=1;y=0.5;speed=0;forwardOffset=0;sideOffset=0} @self ~onTimer:5
+  - effect:particles{particle=portal;amount=10;hS=0.5;vS=1;y=0.5;speed=0;forwardOffset=0;sideOffset=0;delay=40} @self ~onSpawn
+  - remove{delay=50} @self ~onSpawn
+  
+# Void_Singularity_Shot #
+
+Void_Singularity_Shot:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=envy_evo_arrow} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill2} @self ~onSpawn
+  - effect:particles{particle=redstone;color=#000000;amount=10;hS=0.1;vS=0.1;y=1;speed=0;forwardOffset=-1;sideOffset=0} @self ~onTimer:1
+  
+Void_Singularity:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    Invisible: true
+    Invincible: true
+  KillMessages:
+  - '<target.name> got sucked into the void'
+  Skills:
+  - model{usestatemachine=true;mid=envy_evo_blackhole} @self ~onSpawn
+  - effect:sound{s=envy_evo_sounds:cloud.envy_evo_blackhole_summonn;volume=2;pitch=1} @self ~onSpawn
+  - effect:sound{s=envy_evo_sounds:cloud.envy_evo_blackhole;volume=2;pitch=1;delay=20} @self ~onSpawn
+  - leap{v=1;delay=1} @Forward{f=1} ~onSpawn
+  - effect:particles{particle=redstone;color=#000000;amount=10;hS=0.1;vS=0.1;y=1;speed=0;forwardOffset=0;sideOffset=0} @self ~onSpawn
+  - effect:particles{particle=redstone;color=#000000;amount=15;hS=0.5;vS=0.5;y=1;speed=0;forwardOffset=0;sideOffset=0;delay=2} @self ~onSpawn
+  - effect:particles{particle=redstone;color=#000000;amount=20;hS=1;vS=1;y=1;speed=0;forwardOffset=0;sideOffset=0;delay=4} @self ~onSpawn
+  - effect:sound{s=null_sounds:samus.void_blackhole;volume=1;pitch=1.5;delay=20} @self ~onSpawn
+  - effect:particles{particle=redstone;color=#000000;amount=25;hS=1.5;vS=1.5;y=1;speed=0;forwardOffset=0;sideOffset=0;delay=6} @self ~onTimer:2
+  - effect:particles{particle=redstone;color=#ffffff;amount=10;hS=0.1;vS=0.1;y=1;speed=0;forwardOffset=0;sideOffset=0} @self ~onSpawn
+  - effect:particles{particle=redstone;color=#ffffff;amount=15;hS=0.5;vS=0.5;y=1;speed=0;forwardOffset=0;sideOffset=0;delay=2} @self ~onSpawn
+  - effect:particles{particle=redstone;color=#ffffff;amount=20;hS=1;vS=1;y=1;speed=0;forwardOffset=0;sideOffset=0;delay=4} @self ~onSpawn
+  - effect:particles{particle=redstone;color=#ffffff;amount=25;hS=1.5;vS=1.5;y=1;speed=0;forwardOffset=0;sideOffset=0;delay=6} @self ~onTimer:2
+  - skill{s=Void_Singularity_Pull} @EIR{r=15} ~onTimer:2
+  - skill{s=Void_Singularity_Damage} @EIR{r=15} ~onTimer:20
+  - skill{s=Void_Singularity_Shot_FX} @self ~onTimer:30
+  - effect:sound{s=null_sounds:samus.void_blackhole;volume=1;pitch=1.5;delay=20} @self ~onSpawn
+  - remove{delay=135} @self ~onSpawn
+  - effect:particles{particle=portal;amount=10;hS=1.75;vS=1.75;repeat=30;repeatInterval=1} @forward{f=-2;yOffset=0} ~onSpawn
+  - effect:particles{particle=ash;amount=20;hS=1.75;vS=1.75;repeat=30;repeatInterval=1} @forward{f=-2;yOffset=0} ~onSpawn
+  
+# Summon_The_Abbys
+
+Summon_The_Abbys_eff:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=envy_evo_blast} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill5} @self ~onSpawn
+  - remove{delay=30} @self ~onSpawn
+
+Summon_The_Abbys1:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=envy_evo_chain} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill1} @self ~onSpawn
+  - remove{delay=30} @self ~onSpawn
+
+Summon_The_Abbys2:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=envy_evo_chain} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill2} @self ~onSpawn
+  - remove{delay=30} @self ~onSpawn
+
+Summon_The_AbbysSlash:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=envy_evo_chainslash} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill1} @self ~onSpawn
+  - remove{delay=20} @self ~onSpawn
+
+Summon_The_Abbys3:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=envy_evo_chain} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill3} @self ~onSpawn
+  - remove{delay=30} @self ~onSpawn
+
+Summon_The_AbbysBind:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=envy_evo_chainbind} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill1} @self ~onSpawn
+  - remove{delay=110} @self ~onSpawn
+
+# Blackhole Brust
+
+Blackhole_BrustBlast:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=envy_evo_blast} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill4} @self ~onSpawn
+  - remove{delay=20} @self ~onSpawn
+
+# Gravitation_Bind
+
+Gravitation_Bind_Rose2:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=envy_evo_rose} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill3} @self ~onSpawn
+  - remove{delay=60} @self ~onSpawn
+  - skill{s=Gravitation_Bind_Rose_SFX} @self ~onSpawn
+
+Gravitation_Bind_Rose_Up:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=envy_evo_rose} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=atas} @self ~onSpawn
+  - remove{delay=100} @self ~onSpawn
+  - skill{s=Gravitation_Bind_Rose_SFX} @self ~onSpawn
+
+Gravitation_Bind_Arrow3:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=envy_evo_arrowrain} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill3} @self ~onSpawn
+
+Gravitation_Bind_ArrowRain:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - effect:sound{s=null_sounds:samus.void_rain_arrow;volume=1.2;pitch=1} @self ~onSpawn
+  - skill{s=Gravitation_Bind_ArrowRain_Act} @self ~onSpawn
+  - remove{delay=200} @self ~onSpawn
+
+Gravitation_Bind_ArrowRainBlast:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=envy_evo_blast} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill5} @self ~onSpawn
+  - remove{delay=10} @self ~onSpawn
+
+Gravitation_Bind_ArrowRainRoseBlast:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=envy_evo_blast} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill6} @self ~onSpawn
+  - remove{delay=10} @self ~onSpawn
+
+Gravitation_Bind_Spike1:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=envy_evo_rose} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=spike1} @self ~onSpawn
+  - remove{delay=50} @self ~onSpawn
+
+Gravitation_Bind_Spike2:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=envy_evo_rose} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=spike2} @self ~onSpawn
+  - remove{delay=50} @self ~onSpawn
+
+Gravitation_Bind_Spike3:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=envy_evo_rose} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=spike3} @self ~onSpawn
+  - remove{delay=50} @self ~onSpawn

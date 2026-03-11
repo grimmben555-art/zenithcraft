@@ -1,0 +1,63 @@
+{
+  "brutal.basic": {
+    "category": "master",
+    "sounds": [
+      "lustevo:brutal/lustevo/basic"
+    ]
+  },
+  "brutal.wips1": {
+    "category": "master",
+    "sounds": [
+      "lustevo:brutal/lustevo/wips_idle"
+    ]
+  },
+  "brutal.wips2": {
+    "category": "master",
+    "sounds": [
+      "lustevo:brutal/lustevo/wips_explode"
+    ]
+  },
+  "brutal.wips3": {
+    "category": "master",
+    "sounds": [
+      "lustevo:brutal/lustevo/summon_wips"
+    ]
+  },
+  "samus.skeletal_minion_attack": {
+    "category": "master",
+    "sounds": [
+      "necromancer:samus/necromancer/skeletal_minion_attack1",
+	  "necromancer:samus/necromancer/skeletal_minion_attack2"
+    ]
+  },
+  "samus.skeletal_minion_idle": {
+    "category": "master",
+    "sounds": [
+      "necromancer:samus/necromancer/skeletal_minion_idle"
+    ]
+  },
+  "samus.summon_minions": {
+    "category": "master",
+    "sounds": [
+      "necromancer:samus/necromancer/summon_minions"
+    ]
+  },
+  "samus.summon_wisps": {
+    "category": "master",
+    "sounds": [
+      "necromancer:samus/necromancer/summon_wisps"
+    ]
+  },
+  "samus.wisp_explode": {
+    "category": "master",
+    "sounds": [
+      "necromancer:samus/necromancer/wisp_explode"
+    ]
+  },
+  "samus.wisp_idle": {
+    "category": "master",
+    "sounds": [
+      "necromancer:samus/necromancer/wisp_idle"
+    ]
+  }
+}

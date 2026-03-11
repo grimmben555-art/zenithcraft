@@ -1,0 +1,52 @@
+# ==========================================
+# ZENITHCRAFT - SOCIAL MEDIA GUI (NO ADDON)
+# Fixed Typo "index of"
+# ==========================================
+
+options:
+    p: &b&lZENITH&f&lCRAFT &8» 
+    link_discord: https://discord.gg/zenithcraft
+    link_wa: https://wa.me/628123456789
+    link_tiktok: https://tiktok.com/@zenithcraft
+    link_web: https://zenithcraft.fun
+
+command /sosmed:
+    aliases: /discord, /wa, /whatsapp, /tiktok, /web, /website
+    trigger:
+        set {_gui} to a new chest inventory with 3 rows named "&8Social Media"
+        
+        # Bingkai Hitam (Semua slot kecuali slot item utama)
+        set slot (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 13, 15, 17, 18, 19, 20, 21, 23, 24, 25, 26) of {_gui} to black stained glass pane named "&7"
+        
+        # Item Utama (Book)
+        set slot 10 of {_gui} to book named "&b&lᴅɪsᴄᴏʀᴅ" with lore "&7Klik untuk membuka link:" and "&f{@link_discord}"
+        set slot 12 of {_gui} to book named "&b&lᴡʜᴀᴛsᴀᴘᴘ" with lore "&7Klik untuk membuka link:" and "&f{@link_wa}"
+        set slot 14 of {_gui} to book named "&b&lᴛɪᴋᴛᴏᴋ" with lore "&7Klik untuk membuka link:" and "&f{@link_tiktok}"
+        set slot 16 of {_gui} to book named "&b&lᴡᴇʙsɪᴛᴇ" with lore "&7Klik untuk membuka link:" and "&f{@link_web}"
+        
+        # Tombol Close
+        set slot 22 of {_gui} to barrier named "&c&lᴄʟᴏsᴇ" with lore "&7Klik untuk menutup menu"
+        
+        open {_gui} to player
+
+on inventory click:
+    if name of event-inventory is "&8Social Media":
+        cancel event
+        
+        # Efek suara saat klik
+        play sound "ui.button.click" with volume 0.5 to player
+        
+        if index of event-slot is 10:
+            send "{@p} &fᴅɪsᴄᴏʀᴅ: <link:{@link_discord}>&b&nKLIK DI SINI<reset>"
+            close player's inventory
+        else if index of event-slot is 12:
+            send "{@p} &fᴡʜᴀᴛsᴀᴘᴘ: <link:{@link_wa}>&b&nKLIK DI SINI<reset>"
+            close player's inventory
+        else if index of event-slot is 14:
+            send "{@p} &fᴛɪᴋᴛᴏᴋ: <link:{@link_tiktok}>&b&nKLIK DI SINI<reset>"
+            close player's inventory
+        else if index of event-slot is 16:
+            send "{@p} &fᴡᴇʙsɪᴛᴇ: <link:{@link_web}>&b&nKLIK DI SINI<reset>"
+            close player's inventory
+        else if index of event-slot is 22:
+            close player's inventory

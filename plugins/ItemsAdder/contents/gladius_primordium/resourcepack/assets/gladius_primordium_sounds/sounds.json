@@ -1,0 +1,26 @@
+{
+  "brutal.tenebra_primordium": {
+    "category": "master",
+    "sounds": [
+      "gladius_primordium:brutal/gladius_primordium/tenebra_primordium"
+    ]
+  },
+  "brutal.vel_oblivion_momentum": {
+    "category": "master",
+    "sounds": [
+      "gladius_primordium:brutal/gladius_primordium/vel_oblivion_momentum"
+    ]
+  },
+  "brutal.tenebra_primordium_final": {
+    "category": "master",
+    "sounds": [
+      "gladius_primordium:brutal/gladius_primordium/tenebra_primordium_final"
+    ]
+  },
+  "brutal.tenebra_primordium_leap": {
+    "category": "master",
+    "sounds": [
+      "gladius_primordium:brutal/gladius_primordium/tenebra_primordium_leap"
+    ]
+  }
+}

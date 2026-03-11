@@ -1,0 +1,69 @@
+frozen_snow:
+  Id: paper
+  Display: "&6"
+  Model: 9001
+  Hide:
+  - ATTRIBUTES
+  
+arcane_thunder_brown_1:
+  Id: paper
+  Display: "&6"
+  Model: 9002
+  Hide:
+  - ATTRIBUTES
+ 
+arcane_thunder_brown_2:
+  Id: paper
+  Display: "&6"
+  Model: 9003
+  Hide:
+  - ATTRIBUTES
+  
+arcane_thunder_brown_3:
+  Id: paper
+  Display: "&6"
+  Model: 9004
+  Hide:
+  - ATTRIBUTES
+  
+arcane_thunder_brown_4:
+  Id: paper
+  Display: "&6"
+  Model: 9005
+  Hide:
+  - ATTRIBUTES
+  
+arcane_thunder_brown_5:
+  Id: paper
+  Display: "&6"
+  Model: 9006
+  Hide:
+  - ATTRIBUTES
+
+arcane_thunder_brown_6:
+  Id: paper
+  Display: "&6"
+  Model: 9007
+  Hide:
+  - ATTRIBUTES
+ 
+arcane_thunder_brown_7:
+  Id: paper
+  Display: "&6"
+  Model: 9008
+  Hide:
+  - ATTRIBUTES
+  
+arcane_thunder_brown_8:
+  Id: paper
+  Display: "&6"
+  Model: 9009
+  Hide:
+  - ATTRIBUTES
+  
+arcane_thunder_brown_9:
+  Id: paper
+  Display: "&6"
+  Model: 9010
+  Hide:
+  - ATTRIBUTES

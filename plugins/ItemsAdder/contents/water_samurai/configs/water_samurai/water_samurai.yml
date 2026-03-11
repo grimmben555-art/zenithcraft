@@ -1,0 +1,67 @@
+info:
+  namespace: water_samurai
+items:
+  icon_constant_flux:
+    display_name: "icon_constant_flux"
+    permission: icon_constant_flux
+    resource:
+      material: COAL
+      model_id: 2273
+      generate: false
+      model_path: water_samurai_model/icon_constant_flux
+  icon_flowing_dance:
+    display_name: "icon_flowing_dance"
+    permission: icon_flowing_dance
+    resource:
+      material: COAL
+      model_id: 2274
+      generate: false
+      model_path: water_samurai_model/icon_flowing_dance
+  icon_splashing_water_flow:
+    display_name: "icon_splashing_water_flow"
+    permission: icon_splashing_water_flow
+    resource:
+      material: COAL
+      model_id: 2275
+      generate: false
+      model_path: water_samurai_model/icon_splashing_water_flow
+  icon_striking_tide:
+    display_name: "icon_striking_tide"
+    permission: icon_striking_tide
+    resource:
+      material: COAL
+      model_id: 2276
+      generate: false
+      model_path: water_samurai_model/icon_striking_tide
+  icon_water_surface_slash:
+    display_name: "icon_water_surface_slash"
+    permission: icon_water_surface_slash
+    resource:
+      material: COAL
+      model_id: 2277
+      generate: false
+      model_path: water_samurai_model/icon_water_surface_slash
+  icon_water_wheel:
+    display_name: "icon_water_wheel"
+    permission: icon_water_wheel
+    resource:
+      material: COAL
+      model_id: 2278
+      generate: false
+      model_path: water_samurai_model/icon_water_wheel
+  icon_whirlpool:
+    display_name: "icon_whirlpool"
+    permission: icon_whirlpool
+    resource:
+      material: COAL
+      model_id: 2279
+      generate: false
+      model_path: water_samurai_model/icon_whirlpool
+  water_samurai_katana:
+    display_name: "water_samurai_katana"
+    permission: water_samurai_katana
+    resource:
+      material: STONE_SWORD
+      model_id: 2084
+      generate: false
+      model_path: water_samurai_model/water_samurai_katana

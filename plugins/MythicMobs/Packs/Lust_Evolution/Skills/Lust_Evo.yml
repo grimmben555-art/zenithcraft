@@ -1,0 +1,500 @@
+#-------Lightning_Strike-------#
+
+Lightning_Strike:
+  Conditions:
+  - crouching false
+  - hasaurastacks{auraName=Healing_Totem_SS_aura} castinstead Solar_Beam
+  - hasaurastacks{auraName=Arcane_Mecha_Aura} castinstead Arcane_Blast
+  Cooldown: 0.5
+  Skills:
+  - effect:sound{s=shaman_sounds:samus.light_beam;volume=2;pitch=1} @self
+  - projectile{onStart=Light_Beam_SUMMON;onTick=Light_Beam_FX;onHit=Light_Beam_DAMAGE;v=40;i=1;hR=1;vR=1;mr=7;hnp=true;hO=0;sE=false;sB=false;hs=false;hfs=0;syo=0.5;tyo=0.5} @Forward{f=10;y=0}
+  
+Light_Beam_SUMMON:
+  Skills:
+  - summon{type=Lighning_Strike;amount=1;radius=0;yRadius=0;onSurface=false} @Forward{f=5;y=0}
+  
+Light_Beam_FX:
+  Skills:
+  - effect:particles{particle=redstone;color=#7400e1;amount=3;hS=0.35;y=0.5;forwardOffset=0;vS=0.35;speed=0} @origin
+  
+Light_Beam_DAMAGE:
+  TargetConditions:
+  - mmoCanTarget{interaction=OFFENSE_ACTION} true
+  - entitytype{t=armorstands} false
+  Skills:
+  - damage{a="30";pkb=false;hnp=true;hp=true} @EntitiesNearOrigin{r=2}
+  
+Solar_Beam:
+  Cooldown: 3
+  Skills:
+  - effect:sound{s=shaman_sounds:samus.fire_form;volume=1;pitch=1} @self
+  - leap{velocity=100} @forward{f=0.5;y=2}
+  - delay 10
+  - stun{d=60;f=true;CancelOnTakeDamage=false;CancelOnDeath=true} @self
+  - effect:sound{s=shaman_sounds:samus.solar_beam;volume=1.1;pitch=1} @self
+  - orbital{bulletType=MOB;mob=Solar_Beam;r=0;points=1;i=1;duration=2000;oy=1.5;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0} @forward{f=3;y=0}
+  - skill{s=Solar_Beam_PRO} @Forward{f=20;y=0}
+  - delay 60
+  - potion{type=SLOW_FALLING;duration=80;level=1;hasParticles=false} @self
+
+Solar_Beam_PRO:
+  Skills:
+  - projectile{onTick=Solar_Beam_FX;onHit=Solar_Beam_DAMAGE;onEnd=Solar_Beam_EXPLODE_D;v=40;i=1;hR=1;vR=1;mr=7;hnp=true;hO=0;sE=false;sB=false;hs=false;hfs=0;syo=0.5;tyo=0.5;repeat=19;repeatinterval=2}
+  
+Solar_Beam_EXPLODE_D:
+  Skills:
+  - effect:particles{particle=explosion_huge;amount=1;hS=0;y=0;forwardOffset=0;vS=0;speed=0} @origin
+  - effect:sound{s=entity.generic.explode;volume=1;pitch=1} @origin
+  - skill{s=Solar_Beam_EXPLODE} @EntitiesNearOrigin{r=3}
+  
+Solar_Beam_EXPLODE:
+  TargetConditions:
+  - mmoCanTarget{interaction=OFFENSE_ACTION} true
+  - entitytype{t=armorstands} false
+  Skills:
+  - damage{a="30";pkb=false;hnp=true;hp=true}
+
+Solar_Beam_FX:
+  Skills:
+  - effect:particles{particle=flame;amount=7;hS=0.4;y=0.5;forwardOffset=0;vS=0.4;speed=0} @origin
+  
+Solar_Beam_DAMAGE:
+  TargetConditions:
+  - mmoCanTarget{interaction=OFFENSE_ACTION} true
+  - entitytype{t=armorstands} false
+  Skills:
+  - damage{a="40";pkb=false;hnp=true;hp=true}
+
+Solar_Beam_LOOP:
+  Skills:
+  - equip{item=solar_beam_2:4}
+  - delay 1
+  - equip{item=solar_beam_8:4}
+
+Arcane_Blast:
+  Skills:
+  - skill{s=Arcane_Blast_FIRE}
+  - skill{s=Arcane_Repulsor_FIRE}
+  
+Arcane_Blast_FIRE:
+  Conditions:
+  - hasaura{n=Arcane_Mecha_Aura} false
+  Skills:
+  - effect:sound{s=entity.wither.shoot;volume=0.7;pitch=1.5} @self
+  - effect:sound{s=entity.firework_rocket.large_blast;volume=0.7;pitch=0.6} @self
+  - effect:sound{s=item.trident.throw;volume=0.7;pitch=0.6} @self
+  - effect:sound{s=entity.wither.hurt;volume=0.7;pitch=0.6} @self
+  - projectile{bulletType=MOB;mob=VFX_Arcane_Blast;onHit=Arcane_Blast_DAMAGE_D;onEnd=Arcane_Blast_DAMAGE_D;oT=Arcane_Blast_TRAIL;v=18;i=1;hR=1;vR=1;mr=20;hnp=true;hO=0;sE=true;sB=true;hs=false;hfs=0;sfo=0.1;syo=1.5;tyo=1.5;sso=0;hitConditions=[- entitytype{t=ARMOR_STAND} false]} @Forward{f=25;y=0}
+  
+Arcane_Blast_TRAIL:
+  Cooldown: 0.1
+  Skills:
+  - summon{type=VFX_Arcane_Blast_Trail;amount=1;radius=0;yRadius=0;onSurface=false} @origin
+  
+Arcane_Blast_DAMAGE_D:
+  Skills:
+  - skill{s=Arcane_Blast_DAMAGE} @EntitiesNearOrigin{r=4}
+  #- summon{type=VFX_Arcane_Explosion;amount=1;radius=0;yRadius=0;onSurface=false} @origin
+  - effect:particles{particle=sonic_boom;amount=3;hS=0.7;vS=0.7;y=0;speed=0;forwardOffset=0;sideOffset=0} @origin
+  - effect:sound{s=entity.generic.explode;volume=1;pitch=0.8} @origin
+  - effect:sound{s=entity.generic.explode;volume=1;pitch=0.5;delay=3} @origin
+  
+Arcane_Blast_DAMAGE:
+  TargetConditions:
+  - entitytype{t=ARMOR_STAND} false
+  - mmoCanTarget{interaction=OFFENSE_ACTION} true
+  Skills:
+  - effect:sound{s=item.trident.return;volume=0.9;pitch=1.5}
+  - summon{type=VFX_Arcane_Hit;amount=1;radius=0;yRadius=0;onSurface=true}
+  - damage{a="<modifier.damage>";pkb=true;hnp=true;hp=true}
+
+
+
+
+Arcane_Repulsor_SCAN:
+  Cooldown: 3
+  TargetConditions:
+  - hasaura{n=RepulsorAURA} true
+  Skills:
+  - SudoSkill{s=Arcane_Repulsor_MOTION;cat=true}
+Arcane_Repulsor_MOTION:
+  Skills:
+  - signal{s=REPULSOR} @trigger{target=armorstands}
+  
+Arcane_Repulsor_FIRE:
+  Conditions:
+  - hasaura{n=Arcane_Mecha_Aura} true
+  Skills:
+  #- skill{s=Arcane_Repulsor_MOTION} @Child{target=armorstands}
+  - Aura{auraName=RepulsorAURA;duration=40} @self
+  
+  - delay 15
+  
+  - effect:sound{s=block.beacon.activate;volume=1.5;pitch=1.2} @self
+  - effect:sound{s=block.beacon.activate;volume=1.5;pitch=1.5;delay=10} @self
+  - summon{type=VFX_Arcane_Repulsor;amount=1;radius=0;yRadius=0;onSurface=false} @forward{f=1.25;y=0}
+  - projectile{oS=Arcane_Repulsor_START;onHit=Arcane_Repulsor_HIT_D;onEnd=Arcane_Repulsor_END_D;v=1;i=1;hR=1;vR=1;mr=14;hnp=true;hO=0;sE=false;sB=true;hs=false;hfs=0;sfo=0.1;syo=1.5;tyo=1.5;sso=0;hitConditions=[- entitytype{t=ARMOR_STAND} false]} @Forward{f=25;y=0}
+  - delay 8
+  - effect:sound{s=entity.warden.sonic_boom;volume=0.4;pitch=1.4} @self
+  - effect:sound{s=entity.ender_dragon.growl;volume=0.3;pitch=1.65} @self
+  - effect:sound{s=entity.firework_rocket.large_blast;volume=1.1;pitch=0.6} @self
+  - effect:sound{s=entity.ender_dragon.hurt;volume=0.4;pitch=0.4} @self
+  - effect:sound{s=entity.wither.hurt;volume=0.5;pitch=0.6} @self
+  - effect:sound{s=entity.generic.explode;volume=1;pitch=0.8} @self
+  - effect:sound{s=entity.generic.explode;volume=1;pitch=0.5;delay=3} @self
+
+
+  
+  
+  
+Arcane_Repulsor_START:
+  Skills:
+  - delay 4
+  - modifyProjectile{trait=VELOCITY;action=SET;value=50}
+  
+  
+Arcane_Repulsor_HIT_D:
+  Skills:
+  - skill{s=Arcane_Repulsor_DAMAGE} @EntitiesNearOrigin{r=3}
+  
+Arcane_Repulsor_END_D:
+  Skills:
+  - skill{s=Arcane_Repulsor_EXPLOSION_DAMAGE} @EntitiesNearOrigin{r=5}
+  #- summon{type=VFX_Arcane_Repulsor_Explosion;amount=1;radius=0;yRadius=0;onSurface=false} @origin
+  - effect:particles{particle=sonic_boom;amount=6;hS=1.4;vS=1.4;y=0;speed=0;forwardOffset=0;sideOffset=0} @origin
+  
+Arcane_Repulsor_DAMAGE:
+  TargetConditions:
+  - entitytype{t=ARMOR_STAND} false
+  - mmoCanTarget{interaction=OFFENSE_ACTION} true
+  Skills:
+  - effect:sound{s=item.trident.return;volume=0.9;pitch=1.5}
+  - summon{type=VFX_Arcane_Hit;amount=1;radius=0;yRadius=0;onSurface=true}
+  - effect:particles{particle=sonic_boom;size=1;amount=1;hS=0;vS=0;y=0.7;speed=0;forwardOffset=0;sideOffset=0}
+  - damage{a="80";pkb=true;hnp=true;hp=true}
+  
+Arcane_Repulsor_EXPLOSION_DAMAGE:
+  TargetConditions:
+  - entitytype{t=ARMOR_STAND} false
+  - mmoCanTarget{interaction=OFFENSE_ACTION} true
+  Skills:
+  - effect:sound{s=item.trident.return;volume=0.9;pitch=1.5}
+  - summon{type=VFX_Arcane_Hit;amount=1;radius=0;yRadius=0;onSurface=true}
+  - effect:particles{particle=sonic_boom;size=1;amount=1;hS=0;vS=0;y=0.7;speed=0;forwardOffset=0;sideOffset=0}
+  - damage{a="40";pkb=true;hnp=true;hp=true}
+  - throw{velocity=4;velocityY=5}
+
+#-------Garden_Of_Avalon-------#
+
+Garden_Of_Avalon:
+  Conditions:
+  - hasaurastacks{auraName=Healing_Totem_aura} castinstead Healing_Totem_Skill
+  Skills:
+  - Aura{auraName=Healing_Totem_aura;interval=1;duration=5} @self
+  
+Healing_Totem_Skill:
+  Cooldown: 5
+  Skills:
+  - effect:sound{s=shaman_sounds:samus.healing_totem_summon;volume=1;pitch=1} @self
+  - projectile{onEnd=Healing_Totem_SUMMON;v=40;i=1;hR=1;vR=1;mr=2;hnp=false;hO=0;sE=false;sB=false;hs=true;hfs=0;syo=1;tyo=1} @Forward{f=20;y=0}
+  - setvariable{var=caster.form;value=1;type=INTEGER} @self
+  - Aura{auraName=Healing_Totem_SS_aura;interval=1;duration=40} @self
+  - Aura{auraName=Heal_Mode;duration=200} @self
+  - auraremove{aura=Heal_Mode;delay=200} @self
+  - auraremove{aura=Fire_Mode;delay=200} @self
+  - auraremove{aura=Wind_Mode;delay=200} @self
+
+Garden_Summon:
+  Skills:
+  - summon{type=Avalon;amount=1;radius=0;yRadius=0;onSurface=true} @Forward{f=0;y=0}
+
+Healing_Totem_SUMMON:
+  Skills:
+  - summon{type=Healing_Totem;amount=1;radius=0;yRadius=0;onSurface=true} @origin
+  - skill{s=Healing_Totem_SUMMON_TOTEM}
+  
+Healing_Totem_SUMMON_TOTEM:
+  TargetConditions:
+  - isChild{} true
+  Skills:
+  - totem{md=200;oT=Healing_Totem_SKILL1_H;hnp=false;hp=true;hR=1;vR=1;i=15;delay=1} @MIR{r=30;t=Healing_Totem;target=armorstands}
+  
+Healing_Totem_SKILL1_H:
+  Conditions:
+  - hasaurastacks{auraName=Heal_Mode} true
+  Skills:
+  - skill{s=Healing_Totem_SKILL1_HP} @PlayersNearOrigin{r=4}
+  - skill{s=Healing_Totem_SKILL1_HP2} @self
+  
+Healing_Totem_SKILL1_HP2:
+  Conditions:
+  - hasaurastacks{auraName=Healing_Totem_SKILL1_HP2} true
+  Skills:
+  - heal{a="<modifier.heal>"}
+  - effect:particles{particle=villager_happy;amount=10;hS=0.3;y=0.5;forwardOffset=0;vS=0.7;speed=0}
+  
+Healing_Totem_SKILL1_HP2_AURA:
+  TargetConditions:
+  - Owner{} true
+  Skills:
+  - Aura{auraName=Healing_Totem_SKILL1_HP2;interval=1;duration=20}
+  
+Healing_Totem_SKILL1_HP:
+  TargetConditions:
+  - mmoCanTarget{interaction=SUPPORT_ACTION} true
+  Skills:
+  - heal{a="<modifier.heal>"}
+  - effect:particles{particle=villager_happy;amount=10;hS=0.3;y=0.5;forwardOffset=0;vS=0.7;speed=0}
+  
+Healing_Totem_SKILL3:
+  Conditions:
+  - lastsignal{s=HEAL} true
+  Skills:
+  - effect:sound{s=shaman_sounds:samus.healing_aura;volume=1;pitch=1} @self
+  
+Healing_Totem_SKILL4:
+  Conditions:
+  - lastsignal{s=HEAL} true
+  Skills:
+  - effect:particlering{particle=redstone;color=#bbff82;radius=4;points=50;amount=1;hS=0;vS=0;y=0.2} @self
+  
+Healing_Totem_SKILL5:
+  #TargetConditions:
+  #- owner{} true
+  Skills:
+  - equip{item=totem_healing:4;delay=1}
+  - effect:sound{s=shaman_sounds:samus.healing_form;volume=1;pitch=1} @self
+  
+# Fire Totem #
+
+Fire_Totem_ACTIVATE:
+  TargetConditions:
+  - isChild{} true
+  Skills:
+  - totem{md=200;oT=Fire_Totem_PRO;hnp=true;hp=true;hR=1;vR=1;i=30;delay=1}
+  
+Fire_Totem_SKILL1:
+  Conditions:
+  - lastsignal{s=FIRE} true
+  Skills:
+  - effect:particles{particle=lava;amount=10;hS=0.3;y=0.4;forwardOffset=0;vS=0.4;speed=0} @self
+  
+Fire_Totem_PRO:
+  Conditions:
+  - hasaurastacks{auraName=Fire_Mode} true
+  Skills:
+  - skill{s=Fire_Totem_SKILL2;targetisorigin=true} @EIR{r=25;limit=1;sort=RANDOM;ignore=armorstands}
+  
+Fire_Totem_SKILL2:
+  TargetConditions:
+  - mmoCanTarget{interaction=OFFENSE_ACTION} true
+  - entitytype{t=armorstands} false
+  Skills:
+  - projectile{fromorigin=true;onTick=Fire_Totem_SKILL2_TICK;onHit=Fire_Totem_SKILL2_HIT;v=1;i=1;hR=1;vR=1;mr=25;hnp=true;hO=0;sE=true;sB=true;sfo=0;hs=false;hfs=0;syo=0.7;tyo=0}
+  - effect:sound{s=shaman_sounds:samus.fire_shoot;volume=1;pitch=1;delay=10} @self
+  
+Fire_Totem_SKILL2_HIT:
+  Skills:
+  - skill{s=Fire_Totem_SKILL2_HIT_D} @EntitiesNearOrigin{r=2;limit=1;sort=NEAREST}
+  - effect:particles{particle=explosion_large;amount=1;hS=0;y=0;forwardOffset=0;vS=0;speed=0} @origin
+  - effect:sound{s=entity.generic.explode;volume=1;pitch=1} @origin
+  
+Fire_Totem_SKILL2_HIT_D:
+  TargetConditions:
+  - mmoCanTarget{interaction=OFFENSE_ACTION} true
+  - entitytype{t=armorstands} false
+  Skills:
+  - damage{a="<modifier.damage>"}
+  - ignite{ticks=60}
+  
+Fire_Totem_SKILL2_TICK:
+  Skills:
+  - modifyProjectile{trait=VELOCITY;action=MULTIPLY;value=1.2}
+  - effect:particles{particle=flame;amount=15;hS=0.1;vS=0.1;y=0.5;speed=0;forwardOffset=0;sideOffset=0} @origin
+
+Fire_Totem_SKILL5:
+  #TargetConditions:
+  #- owner{} true
+  Skills:
+  - equip{item=totem_fire:4;delay=1}
+  - effect:sound{s=shaman_sounds:samus.fire_form;volume=1;pitch=1} @self
+  
+# Wind Totem #
+
+Wind_Totem_SKILL5:
+  #TargetConditions:
+  #- owner{} true
+  Skills:
+  - equip{item=totem_wind:4;delay=1}
+  - effect:sound{s=shaman_sounds:samus.wind_form;volume=1;pitch=1} @self
+  
+
+Wind_Totem_ACTIVATE:
+  TargetConditions:
+  - isChild{} true
+  Skills:
+  - totem{md=200;oT=Wind_Totem_SKILL1;hnp=true;hp=true;hR=1;vR=1;i=40;delay=1}
+  
+Wind_Totem_SKILL1:
+  Conditions:
+  - hasaurastacks{auraName=Wind_Mode} true
+  Skills:
+  - effect:particlering{particle=redstone;color=#e5fffc;radius=1;points=10;amount=1;hS=0.1;vS=0.3;y=0.15} @origin
+  - effect:particlering{particle=redstone;color=#e5fffc;radius=2;points=20;amount=1;hS=0.1;vS=0.3;y=0.15;delay=1} @origin
+  - effect:particlering{particle=redstone;color=#e5fffc;radius=3;points=30;amount=1;hS=0.1;vS=0.3;y=0.15;delay=2} @origin
+  - effect:particlering{particle=redstone;color=#e5fffc;radius=4;points=40;amount=1;hS=0.1;vS=0.3;y=0.15;delay=3} @origin
+  - effect:particlering{particle=redstone;color=#e5fffc;radius=6;points=50;amount=1;hS=0.1;vS=0.3;y=0.15;delay=4} @origin
+  - effect:particlering{particle=redstone;color=#e5fffc;radius=8;points=60;amount=1;hS=0.1;vS=0.3;y=0.15;delay=5} @origin
+  - effect:particlering{particle=redstone;color=#e5fffc;radius=10;points=80;amount=1;hS=0.1;vS=0.3;y=0.15;delay=6} @origin
+  - effect:particlering{particle=redstone;color=#e5fffc;radius=13;points=100;amount=1;hS=0.1;vS=0.3;y=0.15;delay=7} @origin
+  - effect:sound{s=shaman_sounds:samus.wind_blow;volume=1;pitch=1} @origin
+  - skill{s=Wind_Totem_SKILL1_D} @EIR{r=10}
+  
+Wind_Totem_SKILL1_D:
+  TargetConditions:
+  - mmoCanTarget{interaction=OFFENSE_ACTION} true
+  - entitytype{t=armorstands} false
+  Skills:
+  - throw{velocity=12;velocityY=3}
+
+#-------Tower_From-------#
+
+Tower_Form:
+  Skills:
+  - skill{s=Fire_Form_SUDO}
+  - skill{s=Wind_Form_SUDO}
+  - skill{s=Heal_Form_SUDO}
+  - skill{s=Totem_Form_stacks}
+
+Totem_Form_stacks:
+  Conditions:
+  - varEquals{var=caster.form;value=3} castinstead Totem_Form_stacks_reset
+  Skills:
+  - variableadd{var=caster.form;amount=1} @self
+
+Totem_Form_stacks_reset:
+  Skills:
+  - setvariable{var=caster.form;value=1;type=INTEGER} @self
+
+Tower_Form:
+  Skills:
+  - skill{s=Fire_Form_SUDO}
+  - skill{s=Wind_Form_SUDO}
+  - skill{s=Heal_Form_SUDO}
+  - skill{s=Totem_Form_stacks}
+  
+Fire_Form:
+  TriggerConditions:
+  - owner{} true
+  Skills:
+  - signal{s=FIRE} @self
+  
+Fire_Form_SUDO:
+  Conditions:
+  - varEquals{var=caster.form;value=1} true
+  Skills:
+  - Aura{auraName=Fire_Mode;duration=200} @self
+  - auraremove{aura=Heal_Mode} @self
+  - auraremove{aura=Wind_Mode} @self
+  - SudoSkill{s=Fire_Form;setcasterastrigger=true} @MIR{r=30;t=Healing_Totem;target=armorstands}
+  #- SudoSkill{s=Fire_Totem_PRO;setcasterastrigger=true;repeat=15;repeatinterval=20} @MIR{r=30;t=Healing_Totem}
+  - skill{s=Fire_Totem_ACTIVATE} @MIR{r=30;t=Healing_Totem;target=armorstands}
+  
+Wind_Form:
+  TriggerConditions:
+  - owner{} true
+  Skills:
+  - signal{s=WIND} @self
+  
+Wind_Form_SUDO:
+  Conditions:
+  - varEquals{var=caster.form;value=2} true
+  Skills:
+  - auraremove{aura=Heal_Mode} @self
+  - auraremove{aura=Fire_Mode} @self
+  - Aura{auraName=Wind_Mode;duration=200} @self
+  - SudoSkill{s=Wind_Form;setcasterastrigger=true} @MIR{r=30;t=Healing_Totem;target=armorstands}
+  - skill{s=Wind_Totem_ACTIVATE} @MIR{r=30;t=Healing_Totem;target=armorstands}
+  
+Heal_Form:
+  TriggerConditions:
+  - owner{} true
+  Skills:
+  - signal{s=HEAL} @self
+  #- skill{s=Heal_Totem_ACTIVATE}
+  
+Heal_Form_SUDO:
+  Conditions:
+  - varEquals{var=caster.form;value=3} true
+  Skills:
+  - auraremove{aura=Wind_Mode} @self
+  - auraremove{aura=Fire_Mode} @self
+  - Aura{auraName=Heal_Mode;duration=200} @self
+  - SudoSkill{s=Heal_Form;setcasterastrigger=true} @MIR{r=30;t=Healing_Totem;target=armorstands}
+  - skill{s=Healing_Totem_SUMMON_TOTEM} @MIR{r=30;t=Healing_Totem;target=armorstands}
+
+#-------Face_Of_Desire-------#
+
+Face_Of_Desire:
+  Cooldown: 0
+  Conditions:
+  - crouching true
+  Skills:
+  - effect:sound{s=lustevo_sounds:brutal.wips3;volume=1;pitch=1} @self
+  - summon{t=Will_O_Wisp_P;amount=1;radius=0;yRadius=0;delay=10} @Forward{f=0;y=1;sideOffset=3}
+  - summon{t=Will_O_Wisp_P;amount=1;radius=0;yRadius=0} @Forward{f=2;y=1;sideOffset=0}
+  - summon{t=Will_O_Wisp_P;amount=1;radius=0;yRadius=0;delay=20} @Forward{f=0;y=1;sideOffset=-3}
+  - skill{s=Will_O_Wisps_EXPLODE_SUDO_SKILL;delay=199} @MIR{r=70;t=Will_O_Wisp_P}
+  - skill{s=Will_O_Wisps_DAMAGE_SUDO_SKILL;delay=25} @MIR{r=70;t=Will_O_Wisp_P}
+  
+Will_O_Wisps_EXPLODE_SUDO_SKILL:
+  TargetConditions:
+  - isChild{} true
+  Skills:
+  - skill{s=Will_O_Wisps_EXPLODE_SUDO}
+  
+Will_O_Wisps_EXPLODE_SUDO:
+  Skills:
+  - sudoskill{s=Will_O_Wisps_EXPLODE_DAMAGE;setcasterastrigger=true}
+  
+Will_O_Wisps_EXPLODE_DAMAGE:
+  Skills:
+  - damage{a="30"} @EIR{r=4}
+  - effect:sound{s=lustevo_sounds:brutal.wips2;volume=1;pitch=1} @self
+  - effect:particles{particle=explosion_huge;amount=1;hS=0;vS=0;y=1;speed=0;forwardOffset=0;sideOffset=0} @self
+  - effect:particles{particle=soul_fire_flame;amount=20;hS=0.8;vS=0.8;y=1;speed=0;forwardOffset=0;sideOffset=0} @self
+  
+Will_O_Wisps_DAMAGE_SUDO_SKILL:
+  TargetConditions:
+  - isChild{} true
+  Skills:
+  - skill{s=Will_O_Wisps_DAMAGE_SUDO;repeat=39;repeatinterval=5}
+  
+Will_O_Wisps_DAMAGE_SUDO:
+  Skills:
+  - sudoskill{s=Will_O_Wisps_DAMAGE_DAMAGE;setcasterastrigger=true}
+  
+Will_O_Wisps_DAMAGE_DAMAGE:
+  TargetConditions:
+  - owner{} false
+  Skills:
+  - damage{a="<modifier.damage>";pkb=true} @EIR{r=2}
+
+#-------Demon_Ascension-------#
+
+Demon_Ascension:
+  Skills:
+  - Aura{auraName=Arcane_Mecha_Aura;duration="<modifier.duration> * 20"} @self
+  - Aura{auraName=Arcane_Mecha_Aura_READY;duration=15} @self
+  
+  - orbital{bulletType=MOB;mob=VFX_Arcane_Mecha;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration="<modifier.duration> * 20";oy=1.3;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0} @self
+  - effect:sound{s=item.trident.return;volume=1.4;pitch=0.5} @self
+  - effect:particles{particle=flash;amount=1;hS=0;vS=0;y=0.5;speed=0;forwardOffset=0;sideOffset=0} @self
+  - effect:particles{particle=flash;amount=1;hS=0;vS=0;y=0.5;speed=0;forwardOffset=0;sideOffset=0;delay=5} @self
+  
+  - onDamaged{auraName=landresist;d="(<modifier.duration> * 20) + 40";cE=true;damageMods="FALL 0"} @self
+  - hidefromplayers{d="<modifier.duration> * 20"} @PIR{r=100}
+  - potion{type=INVISIBILITY;duration="<modifier.duration> * 20";level=50;hasParticles=false} @self
+  - potion{type=SLOW_FALLING;duration="(<modifier.duration> * 20) + 40";level=2;hasParticles=false} @self
+  - potion{type=LEVITATION;duration="<modifier.duration> * 20";level=-1;hasParticles=false} @self

@@ -1,0 +1,381 @@
+#-------Sword_Slash--------#
+
+Sword_Slash_1:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,160
+  ItemHand: AIR
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=lostassets_1:4;delay=2} ~onSpawn
+  - equip{item=lostassets_2:4;delay=3} ~onSpawn
+  - equip{item=lostassets_3:4;delay=4} ~onSpawn
+  - equip{item=lostassets_4:4;delay=5} ~onSpawn
+  - equip{item=lostassets_5:4;delay=6} ~onSpawn
+  - equip{item=lostassets_6:4;delay=7} ~onSpawn
+  - remove{delay=8} @self ~onSpawn
+
+Sword_Slash_2:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,30
+  ItemHand: AIR
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=lostassets_1:4;delay=2} ~onSpawn
+  - equip{item=lostassets_2:4;delay=3} ~onSpawn
+  - equip{item=lostassets_3:4;delay=4} ~onSpawn
+  - equip{item=lostassets_4:4;delay=5} ~onSpawn
+  - equip{item=lostassets_5:4;delay=6} ~onSpawn
+  - equip{item=lostassets_6:4;delay=7} ~onSpawn
+  - remove{delay=8} @self ~onSpawn
+
+Sword_Slash_3:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,110
+  ItemHand: AIR
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=lostassets_1:4;delay=2} ~onSpawn
+  - equip{item=lostassets_2:4;delay=3} ~onSpawn
+  - equip{item=lostassets_3:4;delay=4} ~onSpawn
+  - equip{item=lostassets_4:4;delay=5} ~onSpawn
+  - equip{item=lostassets_5:4;delay=6} ~onSpawn
+  - equip{item=lostassets_6:4;delay=7} ~onSpawn
+  - remove{delay=8} @self ~onSpawn
+
+#--------Cross_Blade-------#
+
+Cross_Blade_1:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,10
+  ItemHand: AIR
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - skill{s=lostassets_swordmaster_slc_set1} ~onSpawn
+  - equip{item=lostassets_22:4;delay=2} ~onSpawn
+  - equip{item=lostassets_23:4;delay=3} ~onSpawn
+  - equip{item=lostassets_24:4;delay=4} ~onSpawn
+  - equip{item=lostassets_23:4;delay=8} ~onSpawn
+  - equip{item=lostassets_22:4;delay=9} ~onSpawn
+  - equip{item=lostassets_22:4;delay=10} ~onSpawn
+  - remove{delay=11} @self ~onSpawn
+
+Cross_Blade_2:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,10
+  ItemHand: AIR
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - skill{s=lostassets_swordmaster_slc_set2} ~onSpawn
+  - equip{item=lostassets_22:4;delay=2} ~onSpawn
+  - equip{item=lostassets_23:4;delay=3} ~onSpawn
+  - equip{item=lostassets_24:4;delay=4} ~onSpawn
+  - equip{item=lostassets_23:4;delay=8} ~onSpawn
+  - equip{item=lostassets_22:4;delay=9} ~onSpawn
+  - equip{item=lostassets_22:4;delay=10} ~onSpawn
+  - remove{delay=11} @self ~onSpawn
+
+Cross_Blade_3:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,28
+  ItemHand: AIR
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=lostassets_14:0;delay=4} ~onSpawn
+  - equip{item=lostassets_15:0;delay=5} ~onSpawn
+  - equip{item=lostassets_16:0;delay=6} ~onSpawn
+  - equip{item=lostassets_17:0;delay=7} ~onSpawn
+  - equip{item=lostassets_18:0;delay=8} ~onSpawn
+  - equip{item=lostassets_19:0;delay=9} ~onSpawn
+  - equip{item=lostassets_20:0;delay=10} ~onSpawn
+  - equip{item=lostassets_21:0;delay=11} ~onSpawn
+  - remove{delay=12} @self ~onSpawn
+
+Cross_Blade_4:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,152
+  ItemHand: AIR
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=lostassets_14:0;delay=4} ~onSpawn
+  - equip{item=lostassets_15:0;delay=5} ~onSpawn
+  - equip{item=lostassets_16:0;delay=6} ~onSpawn
+  - equip{item=lostassets_17:0;delay=7} ~onSpawn
+  - equip{item=lostassets_18:0;delay=8} ~onSpawn
+  - equip{item=lostassets_19:0;delay=9} ~onSpawn
+  - equip{item=lostassets_20:0;delay=10} ~onSpawn
+  - equip{item=lostassets_21:0;delay=11} ~onSpawn
+  - remove{delay=12} @self ~onSpawn
+
+Cross_Blade_5:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,0
+  ItemHand: AIR
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - effect:particles{particle=soul_fire_flame;m=water;amount=10;hS=3;vS=1;y=0.6;speed=0.1;forwardOffset=0;sideOffset=0} @self ~onTimer:1
+  - effect:particles{particle=smoke_normal;amount=10;hS=3;vS=1;y=0.6;speed=0;forwardOffset=0;sideOffset=0} @self ~onTimer:1
+  - equip{item=lostassets_7:0;delay=4} ~onSpawn
+  - remove{delay=12} @self ~onSpawn
+
+#--------Blade_Strom-------#
+
+Blade_Strom_1:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,0
+  ItemHand: AIR
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - skill{s=lostassets_swordmaster_src_set1} ~onSpawn
+  - equip{item=lostassets_22:0;delay=1} ~onSpawn
+  - remove{delay=40} @self ~onSpawn
+
+Blade_Strom_2:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,90
+  ItemHand: AIR
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=lostassets_8:0;delay=2} ~onSpawn
+  - equip{item=lostassets_9:0;delay=3} ~onSpawn
+  - equip{item=lostassets_10:0;delay=4} ~onSpawn
+  - equip{item=lostassets_11:0;delay=5} ~onSpawn
+  - equip{item=lostassets_12:0;delay=16} ~onSpawn
+  - equip{item=lostassets_13:0;delay=17} ~onSpawn
+  - remove{delay=18} @self ~onSpawn
+
+Blade_Strom_3:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0to360,0to360,0to360
+  ItemHand: AIR
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=lostassets_14:0;delay=2} ~onSpawn
+  - equip{item=lostassets_15:0;delay=3} ~onSpawn
+  - equip{item=lostassets_16:0;delay=4} ~onSpawn
+  - equip{item=lostassets_17:0;delay=5} ~onSpawn
+  - equip{item=lostassets_18:0;delay=6} ~onSpawn
+  - equip{item=lostassets_19:0;delay=7} ~onSpawn
+  - equip{item=lostassets_20:0;delay=8} ~onSpawn
+  - equip{item=lostassets_21:0;delay=9} ~onSpawn
+  - remove{delay=10} @self ~onSpawn
+
+Blade_Strom_4:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0to360,0to360,0to360
+  ItemHand: AIR
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=lostassets_1:4;delay=2} ~onSpawn
+  - equip{item=lostassets_2:4;delay=3} ~onSpawn
+  - equip{item=lostassets_3:4;delay=4} ~onSpawn
+  - equip{item=lostassets_4:4;delay=5} ~onSpawn
+  - equip{item=lostassets_5:4;delay=6} ~onSpawn
+  - equip{item=lostassets_6:4;delay=7} ~onSpawn
+  - remove{delay=8} @self ~onSpawn
+
+#-------Death_Landing-------#
+
+PS_EC_Soul_Demonic_Death_Landing:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - sound{s=minecraft:block.beacon.power_select;v=2;p=1} @self ~onSpawn
+  - sound{s=minecraft:entity.evoker.cast_spell;v=2;p=1} @self ~onSpawn
+  - sound{s=minecraft:entity.evoker.prepare_summon;v=2;p=1} @self ~onSpawn
+  - summon{type=PS_EC_Soul_Demonic_Death_Landing_Summoner;os=true} @origin{y=-0.7} ~onSpawn
+  - summon{type=PS_EC_Soul_Demonic_Death_Landing_Cooldown;os=true} @origin{y=-0.7} ~onSpawn
+  - summon{type=PS_EC_Soul_Demonic_Death_Landing_Radius;os=true} @origin{y=-0.7} ~onSpawn
+  - summon{type=PS_EC_Soul_Demonic_Death_Landing_Ground_VFX;os=true;delay=50} @self ~onSpawn
+  - remove{delay=65} @self ~onSpawn
+
+PS_EC_Soul_Demonic_Death_Landing_Summoner:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{mid=ps_ec_soul_demonic_vfx;d=false;i=true;lp=true} @self ~onSpawn
+  - changepart{m=ps_ec_soul_demonic_vfx;pid=vfx;nm=ps_ec_soul_demonic_vfx_part;npid=death_landing_vfx_summoner} @self ~onSpawn
+  - state{mid=ps_ec_soul_demonic_vfx;s=death_landing_summon} @self ~onSpawn
+  - remove{delay=60} @self ~onSpawn
+
+PS_EC_Soul_Demonic_Death_Landing_Cooldown:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{mid=ps_ec_soul_demonic_vfx;d=false;i=true;lp=true} @self ~onSpawn
+  - changepart{m=ps_ec_soul_demonic_vfx;pid=vfx;nm=ps_ec_soul_demonic_vfx_part;npid=death_landing_vfx_cooldown} @self ~onSpawn
+  - state{mid=ps_ec_soul_demonic_vfx;s=death_landing_cooldown} @self ~onSpawn
+  - remove{delay=60} @self ~onSpawn
+
+PS_EC_Soul_Demonic_Death_Landing_Radius:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{mid=ps_ec_soul_demonic_vfx;d=false;i=true;lp=true} @self ~onSpawn
+  - changepart{m=ps_ec_soul_demonic_vfx;pid=vfx;nm=ps_ec_soul_demonic_vfx_part;npid=death_landing_vfx_radius} @self ~onSpawn
+  - state{mid=ps_ec_soul_demonic_vfx;s=death_landing_radius} @self ~onSpawn
+  - remove{delay=60} @self ~onSpawn
+
+PS_EC_Soul_Demonic_Death_Landing_Wing:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{mid=ps_ec_soul_demonic_vfx_death_landing;d=false;i=true;lp=true} @self ~onSpawn
+  - state{mid=ps_ec_soul_demonic_vfx_death_landing;s=death_landing} @self ~onSpawn
+  - remove{delay=45} @self ~onSpawn
+
+PS_EC_Soul_Demonic_Death_Landing_Fly_VFX:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{mid=ps_ec_soul_demonic_vfx;d=false;i=true;lp=true} @self ~onSpawn
+  - state{mid=ps_ec_soul_demonic_vfx;s=death_landing} @self ~onSpawn
+  - changepart{m=ps_ec_soul_demonic_vfx;pid=vfx;nm=ps_ec_soul_demonic_vfx_part;npid=death_landing_vfx_1;delay=5} @self ~onSpawn
+  - changepart{m=ps_ec_soul_demonic_vfx;pid=vfx;nm=ps_ec_soul_demonic_vfx_part;npid=death_landing_vfx_2;delay=6} @self ~onSpawn
+  - changepart{m=ps_ec_soul_demonic_vfx;pid=vfx;nm=ps_ec_soul_demonic_vfx_part;npid=death_landing_vfx_3;delay=7} @self ~onSpawn
+  - changepart{m=ps_ec_soul_demonic_vfx;pid=vfx;nm=ps_ec_soul_demonic_vfx_part;npid=death_landing_vfx_4;delay=8} @self ~onSpawn
+  - changepart{m=ps_ec_soul_demonic_vfx;pid=vfx;nm=ps_ec_soul_demonic_vfx_part;npid=death_landing_vfx_5;delay=9} @self ~onSpawn
+  - changepart{m=ps_ec_soul_demonic_vfx;pid=vfx;nm=ps_ec_soul_demonic_vfx_part;npid=death_landing_vfx_6;delay=10} @self ~onSpawn
+  - changepart{m=ps_ec_soul_demonic_vfx;pid=vfx;nm=ps_ec_soul_demonic_vfx_part;npid=death_landing_vfx_7;delay=11} @self ~onSpawn
+  - changepart{m=ps_ec_soul_demonic_vfx;pid=vfx;nm=ps_ec_soul_demonic_vfx_part;npid=death_landing_vfx_8;delay=12} @self ~onSpawn
+  - changepart{m=ps_ec_soul_demonic_vfx;pid=vfx;nm=ps_ec_soul_demonic_vfx_part;npid=death_landing_vfx_9;delay=13} @self ~onSpawn
+  - changepart{m=ps_ec_soul_demonic_vfx;pid=vfx;nm=ps_ec_soul_demonic_vfx_part;npid=death_landing_vfx_10;delay=14} @self ~onSpawn
+  - remove{delay=15} @self ~onSpawn
+
+PS_EC_Soul_Demonic_Death_Landing_Ground_VFX:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - effect:particles{particle=block;material=stone;amount=100;hS=6;vS=1;y=1;repeat=1;repeatInterval=2;delay=12} @self ~onSpawn
+  - effect:particles{particle=reddust;color=#00cdf9;amount=30;hS=2;vS=5;y=2;size=1;delay=12} @self ~onSpawn
+  - effect:particles{particle=reddust;color=#00cdf9;amount=30;hS=2;vS=5;y=2;size=2;delay=12} @self ~onSpawn
+  - effect:particles{particle=campfire_cosy_smoke;amount=20;speed=0.03;hS=4;vS=1;delay=12} @self ~onSpawn
+  - sound{s=minecraft:entity.wither.spawn;v=2;p=1;delay=12} @self ~onSpawn
+  - sound{s=minecraft:entity.iron_golem.damage;v=2;p=1;delay=12} @self ~onSpawn
+  - sound{s=minecraft:entity.iron_golem.damage;v=2;p=0.5;delay=12} @self ~onSpawn
+  - sound{s=minecraft:entity.iron_golem.damage;v=2;p=0.25;delay=12} @self ~onSpawn
+  - sound{s=minecraft:entity.lightning_bolt.impact;v=2;p=1;delay=12} @self ~onSpawn
+  - model{mid=ps_ec_soul_demonic_vfx;d=false;i=true;lp=true} @self ~onSpawn
+  - state{mid=ps_ec_soul_demonic_vfx;s=death_landing_ground} @self ~onSpawn
+  - changepart{m=ps_ec_soul_demonic_vfx;pid=vfx;nm=ps_ec_soul_demonic_vfx_part;npid=death_landing_ground_vfx_0} @self ~onSpawn
+  - changepart{m=ps_ec_soul_demonic_vfx;pid=vfx;nm=ps_ec_soul_demonic_vfx_part;npid=death_landing_ground_vfx_1;delay=10} @self ~onSpawn
+  - changepart{m=ps_ec_soul_demonic_vfx;pid=vfx;nm=ps_ec_soul_demonic_vfx_part;npid=death_landing_ground_vfx_2;delay=11} @self ~onSpawn
+  - changepart{m=ps_ec_soul_demonic_vfx;pid=vfx;nm=ps_ec_soul_demonic_vfx_part;npid=death_landing_ground_vfx_3;delay=12} @self ~onSpawn
+  - changepart{m=ps_ec_soul_demonic_vfx;pid=vfx;nm=ps_ec_soul_demonic_vfx_part;npid=death_landing_ground_vfx_4;delay=13} @self ~onSpawn
+  - changepart{m=ps_ec_soul_demonic_vfx;pid=vfx;nm=ps_ec_soul_demonic_vfx_part;npid=death_landing_ground_vfx_5;delay=14} @self ~onSpawn
+  - changepart{m=ps_ec_soul_demonic_vfx;pid=vfx;nm=ps_ec_soul_demonic_vfx_part;npid=death_landing_ground_vfx_6;delay=15} @self ~onSpawn
+  - changepart{m=ps_ec_soul_demonic_vfx;pid=vfx;nm=ps_ec_soul_demonic_vfx_part;npid=death_landing_ground_vfx_7;delay=16} @self ~onSpawn
+  - changepart{m=ps_ec_soul_demonic_vfx;pid=vfx;nm=ps_ec_soul_demonic_vfx_part;npid=death_landing_ground_vfx_8;delay=17} @self ~onSpawn
+  - changepart{m=ps_ec_soul_demonic_vfx;pid=vfx;nm=ps_ec_soul_demonic_vfx_part;npid=death_landing_ground_vfx_9;delay=18} @self ~onSpawn
+  - changepart{m=ps_ec_soul_demonic_vfx;pid=vfx;nm=ps_ec_soul_demonic_vfx_part;npid=death_landing_ground_vfx_10;delay=19} @self ~onSpawn
+  - changepart{m=ps_ec_soul_demonic_vfx;pid=vfx;nm=ps_ec_soul_demonic_vfx_part;npid=death_landing_ground_vfx_11;delay=20} @self ~onSpawn
+  - summon{type=PS_EC_Soul_Demonic_Smoke_Ring_2;os=true;delay=10} @origin{y=2} ~onSpawn
+  - summon{type=PS_EC_Soul_Demonic_Smoke_Ring_3;os=true;delay=10} @origin{y=2} ~onSpawn
+  - summon{type=PS_EC_Soul_Demonic_Smoke_Ring_4;os=true;delay=10} @origin{y=2} ~onSpawn
+  - remove{delay=180} @self ~onSpawn

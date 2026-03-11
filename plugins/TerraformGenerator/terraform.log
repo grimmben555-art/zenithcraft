@@ -1,0 +1,646 @@
+[2026-03-09 17:51:50] [INFO   ]  Custom Logger Initialized 
+[2026-03-09 17:51:50] [INFO   ] [NOTICE] TerraformGenerator will suppress the server's watchdog while generating chunks to prevent unnecessary stacktrace warnings. Unless you specifically need thewatchdog now (to take aikar timings or debug lag), you don't need to take any action. 
+[2026-03-09 17:51:50] [INFO   ] It is recommended to pregenerate to reduce lag problems. 
+[2026-03-09 17:51:50] [INFO   ] Watchdog Thread hooked. 
+[2026-03-09 17:51:50] [INFO   ]  bStats Metrics enabled. 
+[2026-03-09 17:51:50] [INFO   ]  Detected version: 1.21.1, number: 21.1 
+[2026-03-09 17:51:51] [INFO   ] Unfreezing biome registry... 
+[2026-03-09 17:51:51] [INFO   ] Registered custom biome: muddy_bog 
+[2026-03-09 17:51:51] [INFO   ] Registered custom biome: cherry_grove 
+[2026-03-09 17:51:51] [INFO   ] Registered custom biome: scarlet_forest 
+[2026-03-09 17:51:51] [INFO   ] Registered custom biome: crystalline_cluster 
+[2026-03-09 17:51:51] [INFO   ] Freezing biome registry 
+[2026-03-09 17:51:51] [INFO   ] [Structure Registry] Registered Large Structure: VillageHousePopulator 
+[2026-03-09 17:51:51] [INFO   ] [Structure Registry] Registered Large Structure: VillagePopulator 
+[2026-03-09 17:51:51] [INFO   ] [Structure Registry] Registered Large Structure: OutpostPopulator 
+[2026-03-09 17:51:51] [INFO   ] [Structure Registry] Registered Large Structure: PyramidPopulator 
+[2026-03-09 17:51:51] [INFO   ] [Structure Registry] Registered Large Structure: MonumentPopulator 
+[2026-03-09 17:51:51] [INFO   ] [Structure Registry] Registered Large Structure: StrongholdPopulator 
+[2026-03-09 17:51:51] [INFO   ] [Structure Registry] Registered Large Structure: MansionPopulator 
+[2026-03-09 17:51:51] [INFO   ] [Structure Registry] Registered Large Structure: AncientCityPopulator 
+[2026-03-09 17:51:51] [INFO   ] [Structure Registry] Registered Large Structure: TrialChamberPopulator 
+[2026-03-09 17:51:51] [INFO   ] [Structure Registry] Registered Large Structure: LargeCavePopulator 
+[2026-03-09 17:51:51] [INFO   ] [Structure Registry] Registered Large Structure: MineshaftPopulator 
+[2026-03-09 17:51:51] [INFO   ] [Structure Registry] Registered Large Structure: CatacombsPopulator 
+[2026-03-09 17:51:51] [INFO   ] [Structure Registry] Registered Large Structure: BadlandsMinePopulator 
+[2026-03-09 17:51:51] [INFO   ] [Structure Registry] Registered Large Structure: WarmOceanRuinsPopulator 
+[2026-03-09 17:51:51] [INFO   ] [Structure Registry] Registered Large Structure: TrailRuinsPopulator 
+[2026-03-09 17:51:51] [INFO   ] [Structure Registry] Registered Small Structure: SmallDungeonPopulator 
+[2026-03-09 17:51:51] [INFO   ] [Structure Registry] Registered Small Structure: ShipwreckPopulator 
+[2026-03-09 17:51:51] [INFO   ] [Structure Registry] Registered Small Structure: BuriedTreasurePopulator 
+[2026-03-09 17:51:51] [INFO   ] [Structure Registry] Registered Small Structure: RuinedPortalPopulator 
+[2026-03-09 17:51:51] [INFO   ] [Structure Registry] Registered Small Structure: IglooPopulator 
+[2026-03-09 17:51:51] [INFO   ] [Structure Registry] Registered Small Structure: DesertWellPopulator 
+[2026-03-09 17:51:51] [INFO   ] [Structure Registry] Registered Small Structure: WitchHutPopulator 
+[2026-03-09 17:54:22] [INFO   ]  Custom Logger Initialized 
+[2026-03-09 17:54:22] [INFO   ] [NOTICE] TerraformGenerator will suppress the server's watchdog while generating chunks to prevent unnecessary stacktrace warnings. Unless you specifically need thewatchdog now (to take aikar timings or debug lag), you don't need to take any action. 
+[2026-03-09 17:54:22] [INFO   ] It is recommended to pregenerate to reduce lag problems. 
+[2026-03-09 17:54:22] [INFO   ] Watchdog Thread hooked. 
+[2026-03-09 17:54:22] [INFO   ]  bStats Metrics enabled. 
+[2026-03-09 17:54:22] [INFO   ]  Detected version: 1.21.1, number: 21.1 
+[2026-03-09 17:54:22] [INFO   ] Unfreezing biome registry... 
+[2026-03-09 17:54:22] [INFO   ] Registered custom biome: muddy_bog 
+[2026-03-09 17:54:22] [INFO   ] Registered custom biome: cherry_grove 
+[2026-03-09 17:54:22] [INFO   ] Registered custom biome: scarlet_forest 
+[2026-03-09 17:54:22] [INFO   ] Registered custom biome: crystalline_cluster 
+[2026-03-09 17:54:22] [INFO   ] Freezing biome registry 
+[2026-03-09 17:54:22] [INFO   ] [Structure Registry] Registered Large Structure: VillageHousePopulator 
+[2026-03-09 17:54:22] [INFO   ] [Structure Registry] Registered Large Structure: VillagePopulator 
+[2026-03-09 17:54:22] [INFO   ] [Structure Registry] Registered Large Structure: OutpostPopulator 
+[2026-03-09 17:54:22] [INFO   ] [Structure Registry] Registered Large Structure: PyramidPopulator 
+[2026-03-09 17:54:22] [INFO   ] [Structure Registry] Registered Large Structure: MonumentPopulator 
+[2026-03-09 17:54:22] [INFO   ] [Structure Registry] Registered Large Structure: StrongholdPopulator 
+[2026-03-09 17:54:22] [INFO   ] [Structure Registry] Registered Large Structure: MansionPopulator 
+[2026-03-09 17:54:22] [INFO   ] [Structure Registry] Registered Large Structure: AncientCityPopulator 
+[2026-03-09 17:54:22] [INFO   ] [Structure Registry] Registered Large Structure: TrialChamberPopulator 
+[2026-03-09 17:54:22] [INFO   ] [Structure Registry] Registered Large Structure: LargeCavePopulator 
+[2026-03-09 17:54:22] [INFO   ] [Structure Registry] Registered Large Structure: MineshaftPopulator 
+[2026-03-09 17:54:22] [INFO   ] [Structure Registry] Registered Large Structure: CatacombsPopulator 
+[2026-03-09 17:54:22] [INFO   ] [Structure Registry] Registered Large Structure: BadlandsMinePopulator 
+[2026-03-09 17:54:22] [INFO   ] [Structure Registry] Registered Large Structure: WarmOceanRuinsPopulator 
+[2026-03-09 17:54:22] [INFO   ] [Structure Registry] Registered Large Structure: TrailRuinsPopulator 
+[2026-03-09 17:54:22] [INFO   ] [Structure Registry] Registered Small Structure: SmallDungeonPopulator 
+[2026-03-09 17:54:22] [INFO   ] [Structure Registry] Registered Small Structure: ShipwreckPopulator 
+[2026-03-09 17:54:22] [INFO   ] [Structure Registry] Registered Small Structure: BuriedTreasurePopulator 
+[2026-03-09 17:54:22] [INFO   ] [Structure Registry] Registered Small Structure: RuinedPortalPopulator 
+[2026-03-09 17:54:22] [INFO   ] [Structure Registry] Registered Small Structure: IglooPopulator 
+[2026-03-09 17:54:22] [INFO   ] [Structure Registry] Registered Small Structure: DesertWellPopulator 
+[2026-03-09 17:54:22] [INFO   ] [Structure Registry] Registered Small Structure: WitchHutPopulator 
+[2026-03-10 05:11:20] [INFO   ]  Custom Logger Initialized 
+[2026-03-10 05:11:21] [INFO   ] [NOTICE] TerraformGenerator will suppress the server's watchdog while generating chunks to prevent unnecessary stacktrace warnings. Unless you specifically need thewatchdog now (to take aikar timings or debug lag), you don't need to take any action. 
+[2026-03-10 05:11:21] [INFO   ] It is recommended to pregenerate to reduce lag problems. 
+[2026-03-10 05:11:21] [INFO   ] Watchdog Thread hooked. 
+[2026-03-10 05:11:21] [INFO   ]  bStats Metrics enabled. 
+[2026-03-10 05:11:21] [INFO   ]  Detected version: 1.21.1, number: 21.1 
+[2026-03-10 05:11:21] [INFO   ] Unfreezing biome registry... 
+[2026-03-10 05:11:21] [INFO   ] Registered custom biome: muddy_bog 
+[2026-03-10 05:11:21] [INFO   ] Registered custom biome: cherry_grove 
+[2026-03-10 05:11:21] [INFO   ] Registered custom biome: scarlet_forest 
+[2026-03-10 05:11:21] [INFO   ] Registered custom biome: crystalline_cluster 
+[2026-03-10 05:11:21] [INFO   ] Freezing biome registry 
+[2026-03-10 05:11:21] [INFO   ] [Structure Registry] Registered Large Structure: VillageHousePopulator 
+[2026-03-10 05:11:21] [INFO   ] [Structure Registry] Registered Large Structure: VillagePopulator 
+[2026-03-10 05:11:21] [INFO   ] [Structure Registry] Registered Large Structure: OutpostPopulator 
+[2026-03-10 05:11:21] [INFO   ] [Structure Registry] Registered Large Structure: PyramidPopulator 
+[2026-03-10 05:11:21] [INFO   ] [Structure Registry] Registered Large Structure: MonumentPopulator 
+[2026-03-10 05:11:21] [INFO   ] [Structure Registry] Registered Large Structure: StrongholdPopulator 
+[2026-03-10 05:11:21] [INFO   ] [Structure Registry] Registered Large Structure: MansionPopulator 
+[2026-03-10 05:11:21] [INFO   ] [Structure Registry] Registered Large Structure: AncientCityPopulator 
+[2026-03-10 05:11:21] [INFO   ] [Structure Registry] Registered Large Structure: TrialChamberPopulator 
+[2026-03-10 05:11:21] [INFO   ] [Structure Registry] Registered Large Structure: LargeCavePopulator 
+[2026-03-10 05:11:21] [INFO   ] [Structure Registry] Registered Large Structure: MineshaftPopulator 
+[2026-03-10 05:11:21] [INFO   ] [Structure Registry] Registered Large Structure: CatacombsPopulator 
+[2026-03-10 05:11:21] [INFO   ] [Structure Registry] Registered Large Structure: BadlandsMinePopulator 
+[2026-03-10 05:11:21] [INFO   ] [Structure Registry] Registered Large Structure: WarmOceanRuinsPopulator 
+[2026-03-10 05:11:21] [INFO   ] [Structure Registry] Registered Large Structure: TrailRuinsPopulator 
+[2026-03-10 05:11:21] [INFO   ] [Structure Registry] Registered Small Structure: SmallDungeonPopulator 
+[2026-03-10 05:11:21] [INFO   ] [Structure Registry] Registered Small Structure: ShipwreckPopulator 
+[2026-03-10 05:11:21] [INFO   ] [Structure Registry] Registered Small Structure: BuriedTreasurePopulator 
+[2026-03-10 05:11:21] [INFO   ] [Structure Registry] Registered Small Structure: RuinedPortalPopulator 
+[2026-03-10 05:11:21] [INFO   ] [Structure Registry] Registered Small Structure: IglooPopulator 
+[2026-03-10 05:11:21] [INFO   ] [Structure Registry] Registered Small Structure: DesertWellPopulator 
+[2026-03-10 05:11:21] [INFO   ] [Structure Registry] Registered Small Structure: WitchHutPopulator 
+[2026-03-10 05:15:01] [INFO   ]  Custom Logger Initialized 
+[2026-03-10 05:15:01] [INFO   ] [NOTICE] TerraformGenerator will suppress the server's watchdog while generating chunks to prevent unnecessary stacktrace warnings. Unless you specifically need thewatchdog now (to take aikar timings or debug lag), you don't need to take any action. 
+[2026-03-10 05:15:01] [INFO   ] It is recommended to pregenerate to reduce lag problems. 
+[2026-03-10 05:15:01] [INFO   ] Watchdog Thread hooked. 
+[2026-03-10 05:15:01] [INFO   ]  bStats Metrics enabled. 
+[2026-03-10 05:15:01] [INFO   ]  Detected version: 1.21.1, number: 21.1 
+[2026-03-10 05:15:01] [INFO   ] Unfreezing biome registry... 
+[2026-03-10 05:15:01] [INFO   ] Registered custom biome: muddy_bog 
+[2026-03-10 05:15:01] [INFO   ] Registered custom biome: cherry_grove 
+[2026-03-10 05:15:01] [INFO   ] Registered custom biome: scarlet_forest 
+[2026-03-10 05:15:01] [INFO   ] Registered custom biome: crystalline_cluster 
+[2026-03-10 05:15:01] [INFO   ] Freezing biome registry 
+[2026-03-10 05:15:01] [INFO   ] [Structure Registry] Registered Large Structure: VillageHousePopulator 
+[2026-03-10 05:15:01] [INFO   ] [Structure Registry] Registered Large Structure: VillagePopulator 
+[2026-03-10 05:15:01] [INFO   ] [Structure Registry] Registered Large Structure: OutpostPopulator 
+[2026-03-10 05:15:01] [INFO   ] [Structure Registry] Registered Large Structure: PyramidPopulator 
+[2026-03-10 05:15:01] [INFO   ] [Structure Registry] Registered Large Structure: MonumentPopulator 
+[2026-03-10 05:15:01] [INFO   ] [Structure Registry] Registered Large Structure: StrongholdPopulator 
+[2026-03-10 05:15:01] [INFO   ] [Structure Registry] Registered Large Structure: MansionPopulator 
+[2026-03-10 05:15:01] [INFO   ] [Structure Registry] Registered Large Structure: AncientCityPopulator 
+[2026-03-10 05:15:01] [INFO   ] [Structure Registry] Registered Large Structure: TrialChamberPopulator 
+[2026-03-10 05:15:01] [INFO   ] [Structure Registry] Registered Large Structure: LargeCavePopulator 
+[2026-03-10 05:15:01] [INFO   ] [Structure Registry] Registered Large Structure: MineshaftPopulator 
+[2026-03-10 05:15:01] [INFO   ] [Structure Registry] Registered Large Structure: CatacombsPopulator 
+[2026-03-10 05:15:01] [INFO   ] [Structure Registry] Registered Large Structure: BadlandsMinePopulator 
+[2026-03-10 05:15:01] [INFO   ] [Structure Registry] Registered Large Structure: WarmOceanRuinsPopulator 
+[2026-03-10 05:15:01] [INFO   ] [Structure Registry] Registered Large Structure: TrailRuinsPopulator 
+[2026-03-10 05:15:01] [INFO   ] [Structure Registry] Registered Small Structure: SmallDungeonPopulator 
+[2026-03-10 05:15:01] [INFO   ] [Structure Registry] Registered Small Structure: ShipwreckPopulator 
+[2026-03-10 05:15:01] [INFO   ] [Structure Registry] Registered Small Structure: BuriedTreasurePopulator 
+[2026-03-10 05:15:01] [INFO   ] [Structure Registry] Registered Small Structure: RuinedPortalPopulator 
+[2026-03-10 05:15:01] [INFO   ] [Structure Registry] Registered Small Structure: IglooPopulator 
+[2026-03-10 05:15:01] [INFO   ] [Structure Registry] Registered Small Structure: DesertWellPopulator 
+[2026-03-10 05:15:01] [INFO   ] [Structure Registry] Registered Small Structure: WitchHutPopulator 
+[2026-03-10 05:32:13] [INFO   ]  Custom Logger Initialized 
+[2026-03-10 05:32:13] [INFO   ] [NOTICE] TerraformGenerator will suppress the server's watchdog while generating chunks to prevent unnecessary stacktrace warnings. Unless you specifically need thewatchdog now (to take aikar timings or debug lag), you don't need to take any action. 
+[2026-03-10 05:32:13] [INFO   ] It is recommended to pregenerate to reduce lag problems. 
+[2026-03-10 05:32:13] [INFO   ] Watchdog Thread hooked. 
+[2026-03-10 05:32:13] [INFO   ]  bStats Metrics enabled. 
+[2026-03-10 05:32:13] [INFO   ]  Detected version: 1.21.1, number: 21.1 
+[2026-03-10 05:32:13] [INFO   ] Unfreezing biome registry... 
+[2026-03-10 05:32:13] [INFO   ] Registered custom biome: muddy_bog 
+[2026-03-10 05:32:13] [INFO   ] Registered custom biome: cherry_grove 
+[2026-03-10 05:32:13] [INFO   ] Registered custom biome: scarlet_forest 
+[2026-03-10 05:32:13] [INFO   ] Registered custom biome: crystalline_cluster 
+[2026-03-10 05:32:13] [INFO   ] Freezing biome registry 
+[2026-03-10 05:32:13] [INFO   ] [Structure Registry] Registered Large Structure: VillageHousePopulator 
+[2026-03-10 05:32:13] [INFO   ] [Structure Registry] Registered Large Structure: VillagePopulator 
+[2026-03-10 05:32:13] [INFO   ] [Structure Registry] Registered Large Structure: OutpostPopulator 
+[2026-03-10 05:32:13] [INFO   ] [Structure Registry] Registered Large Structure: PyramidPopulator 
+[2026-03-10 05:32:13] [INFO   ] [Structure Registry] Registered Large Structure: MonumentPopulator 
+[2026-03-10 05:32:13] [INFO   ] [Structure Registry] Registered Large Structure: StrongholdPopulator 
+[2026-03-10 05:32:13] [INFO   ] [Structure Registry] Registered Large Structure: MansionPopulator 
+[2026-03-10 05:32:13] [INFO   ] [Structure Registry] Registered Large Structure: AncientCityPopulator 
+[2026-03-10 05:32:13] [INFO   ] [Structure Registry] Registered Large Structure: TrialChamberPopulator 
+[2026-03-10 05:32:13] [INFO   ] [Structure Registry] Registered Large Structure: LargeCavePopulator 
+[2026-03-10 05:32:13] [INFO   ] [Structure Registry] Registered Large Structure: MineshaftPopulator 
+[2026-03-10 05:32:13] [INFO   ] [Structure Registry] Registered Large Structure: CatacombsPopulator 
+[2026-03-10 05:32:13] [INFO   ] [Structure Registry] Registered Large Structure: BadlandsMinePopulator 
+[2026-03-10 05:32:13] [INFO   ] [Structure Registry] Registered Large Structure: WarmOceanRuinsPopulator 
+[2026-03-10 05:32:13] [INFO   ] [Structure Registry] Registered Large Structure: TrailRuinsPopulator 
+[2026-03-10 05:32:13] [INFO   ] [Structure Registry] Registered Small Structure: SmallDungeonPopulator 
+[2026-03-10 05:32:13] [INFO   ] [Structure Registry] Registered Small Structure: ShipwreckPopulator 
+[2026-03-10 05:32:13] [INFO   ] [Structure Registry] Registered Small Structure: BuriedTreasurePopulator 
+[2026-03-10 05:32:13] [INFO   ] [Structure Registry] Registered Small Structure: RuinedPortalPopulator 
+[2026-03-10 05:32:13] [INFO   ] [Structure Registry] Registered Small Structure: IglooPopulator 
+[2026-03-10 05:32:13] [INFO   ] [Structure Registry] Registered Small Structure: DesertWellPopulator 
+[2026-03-10 05:32:13] [INFO   ] [Structure Registry] Registered Small Structure: WitchHutPopulator 
+[2026-03-10 06:05:36] [INFO   ]  Custom Logger Initialized 
+[2026-03-10 06:05:36] [INFO   ] [NOTICE] TerraformGenerator will suppress the server's watchdog while generating chunks to prevent unnecessary stacktrace warnings. Unless you specifically need thewatchdog now (to take aikar timings or debug lag), you don't need to take any action. 
+[2026-03-10 06:05:36] [INFO   ] It is recommended to pregenerate to reduce lag problems. 
+[2026-03-10 06:05:36] [INFO   ] Watchdog Thread hooked. 
+[2026-03-10 06:05:36] [INFO   ]  bStats Metrics enabled. 
+[2026-03-10 06:05:36] [INFO   ]  Detected version: 1.21.1, number: 21.1 
+[2026-03-10 06:05:36] [INFO   ] Unfreezing biome registry... 
+[2026-03-10 06:05:36] [INFO   ] Registered custom biome: muddy_bog 
+[2026-03-10 06:05:36] [INFO   ] Registered custom biome: cherry_grove 
+[2026-03-10 06:05:36] [INFO   ] Registered custom biome: scarlet_forest 
+[2026-03-10 06:05:36] [INFO   ] Registered custom biome: crystalline_cluster 
+[2026-03-10 06:05:36] [INFO   ] Freezing biome registry 
+[2026-03-10 06:05:36] [INFO   ] [Structure Registry] Registered Large Structure: VillageHousePopulator 
+[2026-03-10 06:05:36] [INFO   ] [Structure Registry] Registered Large Structure: VillagePopulator 
+[2026-03-10 06:05:36] [INFO   ] [Structure Registry] Registered Large Structure: OutpostPopulator 
+[2026-03-10 06:05:36] [INFO   ] [Structure Registry] Registered Large Structure: PyramidPopulator 
+[2026-03-10 06:05:36] [INFO   ] [Structure Registry] Registered Large Structure: MonumentPopulator 
+[2026-03-10 06:05:36] [INFO   ] [Structure Registry] Registered Large Structure: StrongholdPopulator 
+[2026-03-10 06:05:36] [INFO   ] [Structure Registry] Registered Large Structure: MansionPopulator 
+[2026-03-10 06:05:36] [INFO   ] [Structure Registry] Registered Large Structure: AncientCityPopulator 
+[2026-03-10 06:05:36] [INFO   ] [Structure Registry] Registered Large Structure: TrialChamberPopulator 
+[2026-03-10 06:05:36] [INFO   ] [Structure Registry] Registered Large Structure: LargeCavePopulator 
+[2026-03-10 06:05:36] [INFO   ] [Structure Registry] Registered Large Structure: MineshaftPopulator 
+[2026-03-10 06:05:36] [INFO   ] [Structure Registry] Registered Large Structure: CatacombsPopulator 
+[2026-03-10 06:05:36] [INFO   ] [Structure Registry] Registered Large Structure: BadlandsMinePopulator 
+[2026-03-10 06:05:36] [INFO   ] [Structure Registry] Registered Large Structure: WarmOceanRuinsPopulator 
+[2026-03-10 06:05:36] [INFO   ] [Structure Registry] Registered Large Structure: TrailRuinsPopulator 
+[2026-03-10 06:05:36] [INFO   ] [Structure Registry] Registered Small Structure: SmallDungeonPopulator 
+[2026-03-10 06:05:36] [INFO   ] [Structure Registry] Registered Small Structure: ShipwreckPopulator 
+[2026-03-10 06:05:36] [INFO   ] [Structure Registry] Registered Small Structure: BuriedTreasurePopulator 
+[2026-03-10 06:05:36] [INFO   ] [Structure Registry] Registered Small Structure: RuinedPortalPopulator 
+[2026-03-10 06:05:36] [INFO   ] [Structure Registry] Registered Small Structure: IglooPopulator 
+[2026-03-10 06:05:36] [INFO   ] [Structure Registry] Registered Small Structure: DesertWellPopulator 
+[2026-03-10 06:05:36] [INFO   ] [Structure Registry] Registered Small Structure: WitchHutPopulator 
+[2026-03-10 06:06:57] [INFO   ]  Custom Logger Initialized 
+[2026-03-10 06:06:58] [INFO   ] [NOTICE] TerraformGenerator will suppress the server's watchdog while generating chunks to prevent unnecessary stacktrace warnings. Unless you specifically need thewatchdog now (to take aikar timings or debug lag), you don't need to take any action. 
+[2026-03-10 06:06:58] [INFO   ] It is recommended to pregenerate to reduce lag problems. 
+[2026-03-10 06:06:58] [INFO   ] Watchdog Thread hooked. 
+[2026-03-10 06:06:58] [INFO   ]  bStats Metrics enabled. 
+[2026-03-10 06:06:58] [INFO   ]  Detected version: 1.21.1, number: 21.1 
+[2026-03-10 06:06:58] [INFO   ] Unfreezing biome registry... 
+[2026-03-10 06:06:58] [INFO   ] Registered custom biome: muddy_bog 
+[2026-03-10 06:06:58] [INFO   ] Registered custom biome: cherry_grove 
+[2026-03-10 06:06:58] [INFO   ] Registered custom biome: scarlet_forest 
+[2026-03-10 06:06:58] [INFO   ] Registered custom biome: crystalline_cluster 
+[2026-03-10 06:06:58] [INFO   ] Freezing biome registry 
+[2026-03-10 06:06:58] [INFO   ] [Structure Registry] Registered Large Structure: VillageHousePopulator 
+[2026-03-10 06:06:58] [INFO   ] [Structure Registry] Registered Large Structure: VillagePopulator 
+[2026-03-10 06:06:58] [INFO   ] [Structure Registry] Registered Large Structure: OutpostPopulator 
+[2026-03-10 06:06:58] [INFO   ] [Structure Registry] Registered Large Structure: PyramidPopulator 
+[2026-03-10 06:06:58] [INFO   ] [Structure Registry] Registered Large Structure: MonumentPopulator 
+[2026-03-10 06:06:58] [INFO   ] [Structure Registry] Registered Large Structure: StrongholdPopulator 
+[2026-03-10 06:06:58] [INFO   ] [Structure Registry] Registered Large Structure: MansionPopulator 
+[2026-03-10 06:06:58] [INFO   ] [Structure Registry] Registered Large Structure: AncientCityPopulator 
+[2026-03-10 06:06:58] [INFO   ] [Structure Registry] Registered Large Structure: TrialChamberPopulator 
+[2026-03-10 06:06:58] [INFO   ] [Structure Registry] Registered Large Structure: LargeCavePopulator 
+[2026-03-10 06:06:58] [INFO   ] [Structure Registry] Registered Large Structure: MineshaftPopulator 
+[2026-03-10 06:06:58] [INFO   ] [Structure Registry] Registered Large Structure: CatacombsPopulator 
+[2026-03-10 06:06:58] [INFO   ] [Structure Registry] Registered Large Structure: BadlandsMinePopulator 
+[2026-03-10 06:06:58] [INFO   ] [Structure Registry] Registered Large Structure: WarmOceanRuinsPopulator 
+[2026-03-10 06:06:58] [INFO   ] [Structure Registry] Registered Large Structure: TrailRuinsPopulator 
+[2026-03-10 06:06:58] [INFO   ] [Structure Registry] Registered Small Structure: SmallDungeonPopulator 
+[2026-03-10 06:06:58] [INFO   ] [Structure Registry] Registered Small Structure: ShipwreckPopulator 
+[2026-03-10 06:06:58] [INFO   ] [Structure Registry] Registered Small Structure: BuriedTreasurePopulator 
+[2026-03-10 06:06:58] [INFO   ] [Structure Registry] Registered Small Structure: RuinedPortalPopulator 
+[2026-03-10 06:06:58] [INFO   ] [Structure Registry] Registered Small Structure: IglooPopulator 
+[2026-03-10 06:06:58] [INFO   ] [Structure Registry] Registered Small Structure: DesertWellPopulator 
+[2026-03-10 06:06:58] [INFO   ] [Structure Registry] Registered Small Structure: WitchHutPopulator 
+[2026-03-10 06:10:16] [INFO   ]  Custom Logger Initialized 
+[2026-03-10 06:10:16] [INFO   ] [NOTICE] TerraformGenerator will suppress the server's watchdog while generating chunks to prevent unnecessary stacktrace warnings. Unless you specifically need thewatchdog now (to take aikar timings or debug lag), you don't need to take any action. 
+[2026-03-10 06:10:16] [INFO   ] It is recommended to pregenerate to reduce lag problems. 
+[2026-03-10 06:10:16] [INFO   ] Watchdog Thread hooked. 
+[2026-03-10 06:10:16] [INFO   ]  bStats Metrics enabled. 
+[2026-03-10 06:10:16] [INFO   ]  Detected version: 1.21.1, number: 21.1 
+[2026-03-10 06:10:16] [INFO   ] Unfreezing biome registry... 
+[2026-03-10 06:10:16] [INFO   ] Registered custom biome: muddy_bog 
+[2026-03-10 06:10:16] [INFO   ] Registered custom biome: cherry_grove 
+[2026-03-10 06:10:16] [INFO   ] Registered custom biome: scarlet_forest 
+[2026-03-10 06:10:16] [INFO   ] Registered custom biome: crystalline_cluster 
+[2026-03-10 06:10:16] [INFO   ] Freezing biome registry 
+[2026-03-10 06:10:17] [INFO   ] [Structure Registry] Registered Large Structure: VillageHousePopulator 
+[2026-03-10 06:10:17] [INFO   ] [Structure Registry] Registered Large Structure: VillagePopulator 
+[2026-03-10 06:10:17] [INFO   ] [Structure Registry] Registered Large Structure: OutpostPopulator 
+[2026-03-10 06:10:17] [INFO   ] [Structure Registry] Registered Large Structure: PyramidPopulator 
+[2026-03-10 06:10:17] [INFO   ] [Structure Registry] Registered Large Structure: MonumentPopulator 
+[2026-03-10 06:10:17] [INFO   ] [Structure Registry] Registered Large Structure: StrongholdPopulator 
+[2026-03-10 06:10:17] [INFO   ] [Structure Registry] Registered Large Structure: MansionPopulator 
+[2026-03-10 06:10:17] [INFO   ] [Structure Registry] Registered Large Structure: AncientCityPopulator 
+[2026-03-10 06:10:17] [INFO   ] [Structure Registry] Registered Large Structure: TrialChamberPopulator 
+[2026-03-10 06:10:17] [INFO   ] [Structure Registry] Registered Large Structure: LargeCavePopulator 
+[2026-03-10 06:10:17] [INFO   ] [Structure Registry] Registered Large Structure: MineshaftPopulator 
+[2026-03-10 06:10:17] [INFO   ] [Structure Registry] Registered Large Structure: CatacombsPopulator 
+[2026-03-10 06:10:17] [INFO   ] [Structure Registry] Registered Large Structure: BadlandsMinePopulator 
+[2026-03-10 06:10:17] [INFO   ] [Structure Registry] Registered Large Structure: WarmOceanRuinsPopulator 
+[2026-03-10 06:10:17] [INFO   ] [Structure Registry] Registered Large Structure: TrailRuinsPopulator 
+[2026-03-10 06:10:17] [INFO   ] [Structure Registry] Registered Small Structure: SmallDungeonPopulator 
+[2026-03-10 06:10:17] [INFO   ] [Structure Registry] Registered Small Structure: ShipwreckPopulator 
+[2026-03-10 06:10:17] [INFO   ] [Structure Registry] Registered Small Structure: BuriedTreasurePopulator 
+[2026-03-10 06:10:17] [INFO   ] [Structure Registry] Registered Small Structure: RuinedPortalPopulator 
+[2026-03-10 06:10:17] [INFO   ] [Structure Registry] Registered Small Structure: IglooPopulator 
+[2026-03-10 06:10:17] [INFO   ] [Structure Registry] Registered Small Structure: DesertWellPopulator 
+[2026-03-10 06:10:17] [INFO   ] [Structure Registry] Registered Small Structure: WitchHutPopulator 
+[2026-03-10 06:11:36] [INFO   ]  Custom Logger Initialized 
+[2026-03-10 06:11:36] [INFO   ] [NOTICE] TerraformGenerator will suppress the server's watchdog while generating chunks to prevent unnecessary stacktrace warnings. Unless you specifically need thewatchdog now (to take aikar timings or debug lag), you don't need to take any action. 
+[2026-03-10 06:11:36] [INFO   ] It is recommended to pregenerate to reduce lag problems. 
+[2026-03-10 06:11:36] [INFO   ] Watchdog Thread hooked. 
+[2026-03-10 06:11:36] [INFO   ]  bStats Metrics enabled. 
+[2026-03-10 06:11:36] [INFO   ]  Detected version: 1.21.1, number: 21.1 
+[2026-03-10 06:11:36] [INFO   ] Unfreezing biome registry... 
+[2026-03-10 06:11:36] [INFO   ] Registered custom biome: muddy_bog 
+[2026-03-10 06:11:36] [INFO   ] Registered custom biome: cherry_grove 
+[2026-03-10 06:11:36] [INFO   ] Registered custom biome: scarlet_forest 
+[2026-03-10 06:11:36] [INFO   ] Registered custom biome: crystalline_cluster 
+[2026-03-10 06:11:36] [INFO   ] Freezing biome registry 
+[2026-03-10 06:11:36] [INFO   ] [Structure Registry] Registered Large Structure: VillageHousePopulator 
+[2026-03-10 06:11:36] [INFO   ] [Structure Registry] Registered Large Structure: VillagePopulator 
+[2026-03-10 06:11:36] [INFO   ] [Structure Registry] Registered Large Structure: OutpostPopulator 
+[2026-03-10 06:11:36] [INFO   ] [Structure Registry] Registered Large Structure: PyramidPopulator 
+[2026-03-10 06:11:36] [INFO   ] [Structure Registry] Registered Large Structure: MonumentPopulator 
+[2026-03-10 06:11:36] [INFO   ] [Structure Registry] Registered Large Structure: StrongholdPopulator 
+[2026-03-10 06:11:36] [INFO   ] [Structure Registry] Registered Large Structure: MansionPopulator 
+[2026-03-10 06:11:36] [INFO   ] [Structure Registry] Registered Large Structure: AncientCityPopulator 
+[2026-03-10 06:11:36] [INFO   ] [Structure Registry] Registered Large Structure: TrialChamberPopulator 
+[2026-03-10 06:11:36] [INFO   ] [Structure Registry] Registered Large Structure: LargeCavePopulator 
+[2026-03-10 06:11:36] [INFO   ] [Structure Registry] Registered Large Structure: MineshaftPopulator 
+[2026-03-10 06:11:36] [INFO   ] [Structure Registry] Registered Large Structure: CatacombsPopulator 
+[2026-03-10 06:11:36] [INFO   ] [Structure Registry] Registered Large Structure: BadlandsMinePopulator 
+[2026-03-10 06:11:36] [INFO   ] [Structure Registry] Registered Large Structure: WarmOceanRuinsPopulator 
+[2026-03-10 06:11:36] [INFO   ] [Structure Registry] Registered Large Structure: TrailRuinsPopulator 
+[2026-03-10 06:11:36] [INFO   ] [Structure Registry] Registered Small Structure: SmallDungeonPopulator 
+[2026-03-10 06:11:36] [INFO   ] [Structure Registry] Registered Small Structure: ShipwreckPopulator 
+[2026-03-10 06:11:36] [INFO   ] [Structure Registry] Registered Small Structure: BuriedTreasurePopulator 
+[2026-03-10 06:11:36] [INFO   ] [Structure Registry] Registered Small Structure: RuinedPortalPopulator 
+[2026-03-10 06:11:36] [INFO   ] [Structure Registry] Registered Small Structure: IglooPopulator 
+[2026-03-10 06:11:36] [INFO   ] [Structure Registry] Registered Small Structure: DesertWellPopulator 
+[2026-03-10 06:11:36] [INFO   ] [Structure Registry] Registered Small Structure: WitchHutPopulator 
+[2026-03-10 06:12:56] [INFO   ]  Custom Logger Initialized 
+[2026-03-10 06:12:56] [INFO   ] [NOTICE] TerraformGenerator will suppress the server's watchdog while generating chunks to prevent unnecessary stacktrace warnings. Unless you specifically need thewatchdog now (to take aikar timings or debug lag), you don't need to take any action. 
+[2026-03-10 06:12:56] [INFO   ] It is recommended to pregenerate to reduce lag problems. 
+[2026-03-10 06:12:56] [INFO   ] Watchdog Thread hooked. 
+[2026-03-10 06:12:56] [INFO   ]  bStats Metrics enabled. 
+[2026-03-10 06:12:56] [INFO   ]  Detected version: 1.21.1, number: 21.1 
+[2026-03-10 06:12:56] [INFO   ] Unfreezing biome registry... 
+[2026-03-10 06:12:56] [INFO   ] Registered custom biome: muddy_bog 
+[2026-03-10 06:12:56] [INFO   ] Registered custom biome: cherry_grove 
+[2026-03-10 06:12:56] [INFO   ] Registered custom biome: scarlet_forest 
+[2026-03-10 06:12:56] [INFO   ] Registered custom biome: crystalline_cluster 
+[2026-03-10 06:12:56] [INFO   ] Freezing biome registry 
+[2026-03-10 06:12:56] [INFO   ] [Structure Registry] Registered Large Structure: VillageHousePopulator 
+[2026-03-10 06:12:56] [INFO   ] [Structure Registry] Registered Large Structure: VillagePopulator 
+[2026-03-10 06:12:56] [INFO   ] [Structure Registry] Registered Large Structure: OutpostPopulator 
+[2026-03-10 06:12:56] [INFO   ] [Structure Registry] Registered Large Structure: PyramidPopulator 
+[2026-03-10 06:12:56] [INFO   ] [Structure Registry] Registered Large Structure: MonumentPopulator 
+[2026-03-10 06:12:56] [INFO   ] [Structure Registry] Registered Large Structure: StrongholdPopulator 
+[2026-03-10 06:12:56] [INFO   ] [Structure Registry] Registered Large Structure: MansionPopulator 
+[2026-03-10 06:12:56] [INFO   ] [Structure Registry] Registered Large Structure: AncientCityPopulator 
+[2026-03-10 06:12:56] [INFO   ] [Structure Registry] Registered Large Structure: TrialChamberPopulator 
+[2026-03-10 06:12:56] [INFO   ] [Structure Registry] Registered Large Structure: LargeCavePopulator 
+[2026-03-10 06:12:56] [INFO   ] [Structure Registry] Registered Large Structure: MineshaftPopulator 
+[2026-03-10 06:12:56] [INFO   ] [Structure Registry] Registered Large Structure: CatacombsPopulator 
+[2026-03-10 06:12:56] [INFO   ] [Structure Registry] Registered Large Structure: BadlandsMinePopulator 
+[2026-03-10 06:12:56] [INFO   ] [Structure Registry] Registered Large Structure: WarmOceanRuinsPopulator 
+[2026-03-10 06:12:56] [INFO   ] [Structure Registry] Registered Large Structure: TrailRuinsPopulator 
+[2026-03-10 06:12:56] [INFO   ] [Structure Registry] Registered Small Structure: SmallDungeonPopulator 
+[2026-03-10 06:12:56] [INFO   ] [Structure Registry] Registered Small Structure: ShipwreckPopulator 
+[2026-03-10 06:12:56] [INFO   ] [Structure Registry] Registered Small Structure: BuriedTreasurePopulator 
+[2026-03-10 06:12:56] [INFO   ] [Structure Registry] Registered Small Structure: RuinedPortalPopulator 
+[2026-03-10 06:12:56] [INFO   ] [Structure Registry] Registered Small Structure: IglooPopulator 
+[2026-03-10 06:12:56] [INFO   ] [Structure Registry] Registered Small Structure: DesertWellPopulator 
+[2026-03-10 06:12:56] [INFO   ] [Structure Registry] Registered Small Structure: WitchHutPopulator 
+[2026-03-10 06:14:28] [INFO   ]  Custom Logger Initialized 
+[2026-03-10 06:14:28] [INFO   ] [NOTICE] TerraformGenerator will suppress the server's watchdog while generating chunks to prevent unnecessary stacktrace warnings. Unless you specifically need thewatchdog now (to take aikar timings or debug lag), you don't need to take any action. 
+[2026-03-10 06:14:28] [INFO   ] It is recommended to pregenerate to reduce lag problems. 
+[2026-03-10 06:14:28] [INFO   ] Watchdog Thread hooked. 
+[2026-03-10 06:14:28] [INFO   ]  bStats Metrics enabled. 
+[2026-03-10 06:14:29] [INFO   ]  Detected version: 1.21.1, number: 21.1 
+[2026-03-10 06:14:29] [INFO   ] Unfreezing biome registry... 
+[2026-03-10 06:14:29] [INFO   ] Registered custom biome: muddy_bog 
+[2026-03-10 06:14:29] [INFO   ] Registered custom biome: cherry_grove 
+[2026-03-10 06:14:29] [INFO   ] Registered custom biome: scarlet_forest 
+[2026-03-10 06:14:29] [INFO   ] Registered custom biome: crystalline_cluster 
+[2026-03-10 06:14:29] [INFO   ] Freezing biome registry 
+[2026-03-10 06:14:29] [INFO   ] [Structure Registry] Registered Large Structure: VillageHousePopulator 
+[2026-03-10 06:14:29] [INFO   ] [Structure Registry] Registered Large Structure: VillagePopulator 
+[2026-03-10 06:14:29] [INFO   ] [Structure Registry] Registered Large Structure: OutpostPopulator 
+[2026-03-10 06:14:29] [INFO   ] [Structure Registry] Registered Large Structure: PyramidPopulator 
+[2026-03-10 06:14:29] [INFO   ] [Structure Registry] Registered Large Structure: MonumentPopulator 
+[2026-03-10 06:14:29] [INFO   ] [Structure Registry] Registered Large Structure: StrongholdPopulator 
+[2026-03-10 06:14:29] [INFO   ] [Structure Registry] Registered Large Structure: MansionPopulator 
+[2026-03-10 06:14:29] [INFO   ] [Structure Registry] Registered Large Structure: AncientCityPopulator 
+[2026-03-10 06:14:29] [INFO   ] [Structure Registry] Registered Large Structure: TrialChamberPopulator 
+[2026-03-10 06:14:29] [INFO   ] [Structure Registry] Registered Large Structure: LargeCavePopulator 
+[2026-03-10 06:14:29] [INFO   ] [Structure Registry] Registered Large Structure: MineshaftPopulator 
+[2026-03-10 06:14:29] [INFO   ] [Structure Registry] Registered Large Structure: CatacombsPopulator 
+[2026-03-10 06:14:29] [INFO   ] [Structure Registry] Registered Large Structure: BadlandsMinePopulator 
+[2026-03-10 06:14:29] [INFO   ] [Structure Registry] Registered Large Structure: WarmOceanRuinsPopulator 
+[2026-03-10 06:14:29] [INFO   ] [Structure Registry] Registered Large Structure: TrailRuinsPopulator 
+[2026-03-10 06:14:29] [INFO   ] [Structure Registry] Registered Small Structure: SmallDungeonPopulator 
+[2026-03-10 06:14:29] [INFO   ] [Structure Registry] Registered Small Structure: ShipwreckPopulator 
+[2026-03-10 06:14:29] [INFO   ] [Structure Registry] Registered Small Structure: BuriedTreasurePopulator 
+[2026-03-10 06:14:29] [INFO   ] [Structure Registry] Registered Small Structure: RuinedPortalPopulator 
+[2026-03-10 06:14:29] [INFO   ] [Structure Registry] Registered Small Structure: IglooPopulator 
+[2026-03-10 06:14:29] [INFO   ] [Structure Registry] Registered Small Structure: DesertWellPopulator 
+[2026-03-10 06:14:29] [INFO   ] [Structure Registry] Registered Small Structure: WitchHutPopulator 
+[2026-03-10 06:16:19] [INFO   ]  Custom Logger Initialized 
+[2026-03-10 06:16:19] [INFO   ] [NOTICE] TerraformGenerator will suppress the server's watchdog while generating chunks to prevent unnecessary stacktrace warnings. Unless you specifically need thewatchdog now (to take aikar timings or debug lag), you don't need to take any action. 
+[2026-03-10 06:16:19] [INFO   ] It is recommended to pregenerate to reduce lag problems. 
+[2026-03-10 06:16:19] [INFO   ] Watchdog Thread hooked. 
+[2026-03-10 06:16:19] [INFO   ]  bStats Metrics enabled. 
+[2026-03-10 06:16:19] [INFO   ]  Detected version: 1.21.1, number: 21.1 
+[2026-03-10 06:16:19] [INFO   ] Unfreezing biome registry... 
+[2026-03-10 06:16:19] [INFO   ] Registered custom biome: muddy_bog 
+[2026-03-10 06:16:19] [INFO   ] Registered custom biome: cherry_grove 
+[2026-03-10 06:16:19] [INFO   ] Registered custom biome: scarlet_forest 
+[2026-03-10 06:16:19] [INFO   ] Registered custom biome: crystalline_cluster 
+[2026-03-10 06:16:19] [INFO   ] Freezing biome registry 
+[2026-03-10 06:16:19] [INFO   ] [Structure Registry] Registered Large Structure: VillageHousePopulator 
+[2026-03-10 06:16:19] [INFO   ] [Structure Registry] Registered Large Structure: VillagePopulator 
+[2026-03-10 06:16:19] [INFO   ] [Structure Registry] Registered Large Structure: OutpostPopulator 
+[2026-03-10 06:16:19] [INFO   ] [Structure Registry] Registered Large Structure: PyramidPopulator 
+[2026-03-10 06:16:19] [INFO   ] [Structure Registry] Registered Large Structure: MonumentPopulator 
+[2026-03-10 06:16:19] [INFO   ] [Structure Registry] Registered Large Structure: StrongholdPopulator 
+[2026-03-10 06:16:19] [INFO   ] [Structure Registry] Registered Large Structure: MansionPopulator 
+[2026-03-10 06:16:19] [INFO   ] [Structure Registry] Registered Large Structure: AncientCityPopulator 
+[2026-03-10 06:16:19] [INFO   ] [Structure Registry] Registered Large Structure: TrialChamberPopulator 
+[2026-03-10 06:16:19] [INFO   ] [Structure Registry] Registered Large Structure: LargeCavePopulator 
+[2026-03-10 06:16:19] [INFO   ] [Structure Registry] Registered Large Structure: MineshaftPopulator 
+[2026-03-10 06:16:19] [INFO   ] [Structure Registry] Registered Large Structure: CatacombsPopulator 
+[2026-03-10 06:16:19] [INFO   ] [Structure Registry] Registered Large Structure: BadlandsMinePopulator 
+[2026-03-10 06:16:19] [INFO   ] [Structure Registry] Registered Large Structure: WarmOceanRuinsPopulator 
+[2026-03-10 06:16:19] [INFO   ] [Structure Registry] Registered Large Structure: TrailRuinsPopulator 
+[2026-03-10 06:16:19] [INFO   ] [Structure Registry] Registered Small Structure: SmallDungeonPopulator 
+[2026-03-10 06:16:19] [INFO   ] [Structure Registry] Registered Small Structure: ShipwreckPopulator 
+[2026-03-10 06:16:19] [INFO   ] [Structure Registry] Registered Small Structure: BuriedTreasurePopulator 
+[2026-03-10 06:16:19] [INFO   ] [Structure Registry] Registered Small Structure: RuinedPortalPopulator 
+[2026-03-10 06:16:19] [INFO   ] [Structure Registry] Registered Small Structure: IglooPopulator 
+[2026-03-10 06:16:19] [INFO   ] [Structure Registry] Registered Small Structure: DesertWellPopulator 
+[2026-03-10 06:16:19] [INFO   ] [Structure Registry] Registered Small Structure: WitchHutPopulator 
+[2026-03-10 06:17:28] [INFO   ]  Custom Logger Initialized 
+[2026-03-10 06:17:28] [INFO   ] [NOTICE] TerraformGenerator will suppress the server's watchdog while generating chunks to prevent unnecessary stacktrace warnings. Unless you specifically need thewatchdog now (to take aikar timings or debug lag), you don't need to take any action. 
+[2026-03-10 06:17:28] [INFO   ] It is recommended to pregenerate to reduce lag problems. 
+[2026-03-10 06:17:28] [INFO   ] Watchdog Thread hooked. 
+[2026-03-10 06:17:28] [INFO   ]  bStats Metrics enabled. 
+[2026-03-10 06:17:28] [INFO   ]  Detected version: 1.21.1, number: 21.1 
+[2026-03-10 06:17:28] [INFO   ] Unfreezing biome registry... 
+[2026-03-10 06:17:28] [INFO   ] Registered custom biome: muddy_bog 
+[2026-03-10 06:17:28] [INFO   ] Registered custom biome: cherry_grove 
+[2026-03-10 06:17:28] [INFO   ] Registered custom biome: scarlet_forest 
+[2026-03-10 06:17:28] [INFO   ] Registered custom biome: crystalline_cluster 
+[2026-03-10 06:17:28] [INFO   ] Freezing biome registry 
+[2026-03-10 06:17:28] [INFO   ] [Structure Registry] Registered Large Structure: VillageHousePopulator 
+[2026-03-10 06:17:28] [INFO   ] [Structure Registry] Registered Large Structure: VillagePopulator 
+[2026-03-10 06:17:28] [INFO   ] [Structure Registry] Registered Large Structure: OutpostPopulator 
+[2026-03-10 06:17:29] [INFO   ] [Structure Registry] Registered Large Structure: PyramidPopulator 
+[2026-03-10 06:17:29] [INFO   ] [Structure Registry] Registered Large Structure: MonumentPopulator 
+[2026-03-10 06:17:29] [INFO   ] [Structure Registry] Registered Large Structure: StrongholdPopulator 
+[2026-03-10 06:17:29] [INFO   ] [Structure Registry] Registered Large Structure: MansionPopulator 
+[2026-03-10 06:17:29] [INFO   ] [Structure Registry] Registered Large Structure: AncientCityPopulator 
+[2026-03-10 06:17:29] [INFO   ] [Structure Registry] Registered Large Structure: TrialChamberPopulator 
+[2026-03-10 06:17:29] [INFO   ] [Structure Registry] Registered Large Structure: LargeCavePopulator 
+[2026-03-10 06:17:29] [INFO   ] [Structure Registry] Registered Large Structure: MineshaftPopulator 
+[2026-03-10 06:17:29] [INFO   ] [Structure Registry] Registered Large Structure: CatacombsPopulator 
+[2026-03-10 06:17:29] [INFO   ] [Structure Registry] Registered Large Structure: BadlandsMinePopulator 
+[2026-03-10 06:17:29] [INFO   ] [Structure Registry] Registered Large Structure: WarmOceanRuinsPopulator 
+[2026-03-10 06:17:29] [INFO   ] [Structure Registry] Registered Large Structure: TrailRuinsPopulator 
+[2026-03-10 06:17:29] [INFO   ] [Structure Registry] Registered Small Structure: SmallDungeonPopulator 
+[2026-03-10 06:17:29] [INFO   ] [Structure Registry] Registered Small Structure: ShipwreckPopulator 
+[2026-03-10 06:17:29] [INFO   ] [Structure Registry] Registered Small Structure: BuriedTreasurePopulator 
+[2026-03-10 06:17:29] [INFO   ] [Structure Registry] Registered Small Structure: RuinedPortalPopulator 
+[2026-03-10 06:17:29] [INFO   ] [Structure Registry] Registered Small Structure: IglooPopulator 
+[2026-03-10 06:17:29] [INFO   ] [Structure Registry] Registered Small Structure: DesertWellPopulator 
+[2026-03-10 06:17:29] [INFO   ] [Structure Registry] Registered Small Structure: WitchHutPopulator 
+[2026-03-10 06:19:20] [INFO   ]  Custom Logger Initialized 
+[2026-03-10 06:19:20] [INFO   ] [NOTICE] TerraformGenerator will suppress the server's watchdog while generating chunks to prevent unnecessary stacktrace warnings. Unless you specifically need thewatchdog now (to take aikar timings or debug lag), you don't need to take any action. 
+[2026-03-10 06:19:20] [INFO   ] It is recommended to pregenerate to reduce lag problems. 
+[2026-03-10 06:19:20] [INFO   ] Watchdog Thread hooked. 
+[2026-03-10 06:19:20] [INFO   ]  bStats Metrics enabled. 
+[2026-03-10 06:19:20] [INFO   ]  Detected version: 1.21.1, number: 21.1 
+[2026-03-10 06:19:20] [INFO   ] Unfreezing biome registry... 
+[2026-03-10 06:19:20] [INFO   ] Registered custom biome: muddy_bog 
+[2026-03-10 06:19:20] [INFO   ] Registered custom biome: cherry_grove 
+[2026-03-10 06:19:20] [INFO   ] Registered custom biome: scarlet_forest 
+[2026-03-10 06:19:20] [INFO   ] Registered custom biome: crystalline_cluster 
+[2026-03-10 06:19:20] [INFO   ] Freezing biome registry 
+[2026-03-10 06:19:20] [INFO   ] [Structure Registry] Registered Large Structure: VillageHousePopulator 
+[2026-03-10 06:19:20] [INFO   ] [Structure Registry] Registered Large Structure: VillagePopulator 
+[2026-03-10 06:19:20] [INFO   ] [Structure Registry] Registered Large Structure: OutpostPopulator 
+[2026-03-10 06:19:20] [INFO   ] [Structure Registry] Registered Large Structure: PyramidPopulator 
+[2026-03-10 06:19:20] [INFO   ] [Structure Registry] Registered Large Structure: MonumentPopulator 
+[2026-03-10 06:19:20] [INFO   ] [Structure Registry] Registered Large Structure: StrongholdPopulator 
+[2026-03-10 06:19:20] [INFO   ] [Structure Registry] Registered Large Structure: MansionPopulator 
+[2026-03-10 06:19:20] [INFO   ] [Structure Registry] Registered Large Structure: AncientCityPopulator 
+[2026-03-10 06:19:20] [INFO   ] [Structure Registry] Registered Large Structure: TrialChamberPopulator 
+[2026-03-10 06:19:20] [INFO   ] [Structure Registry] Registered Large Structure: LargeCavePopulator 
+[2026-03-10 06:19:20] [INFO   ] [Structure Registry] Registered Large Structure: MineshaftPopulator 
+[2026-03-10 06:19:21] [INFO   ] [Structure Registry] Registered Large Structure: CatacombsPopulator 
+[2026-03-10 06:19:21] [INFO   ] [Structure Registry] Registered Large Structure: BadlandsMinePopulator 
+[2026-03-10 06:19:21] [INFO   ] [Structure Registry] Registered Large Structure: WarmOceanRuinsPopulator 
+[2026-03-10 06:19:21] [INFO   ] [Structure Registry] Registered Large Structure: TrailRuinsPopulator 
+[2026-03-10 06:19:21] [INFO   ] [Structure Registry] Registered Small Structure: SmallDungeonPopulator 
+[2026-03-10 06:19:21] [INFO   ] [Structure Registry] Registered Small Structure: ShipwreckPopulator 
+[2026-03-10 06:19:21] [INFO   ] [Structure Registry] Registered Small Structure: BuriedTreasurePopulator 
+[2026-03-10 06:19:21] [INFO   ] [Structure Registry] Registered Small Structure: RuinedPortalPopulator 
+[2026-03-10 06:19:21] [INFO   ] [Structure Registry] Registered Small Structure: IglooPopulator 
+[2026-03-10 06:19:21] [INFO   ] [Structure Registry] Registered Small Structure: DesertWellPopulator 
+[2026-03-10 06:19:21] [INFO   ] [Structure Registry] Registered Small Structure: WitchHutPopulator 
+[2026-03-10 06:25:32] [INFO   ]  Custom Logger Initialized 
+[2026-03-10 06:25:32] [INFO   ] [NOTICE] TerraformGenerator will suppress the server's watchdog while generating chunks to prevent unnecessary stacktrace warnings. Unless you specifically need thewatchdog now (to take aikar timings or debug lag), you don't need to take any action. 
+[2026-03-10 06:25:32] [INFO   ] It is recommended to pregenerate to reduce lag problems. 
+[2026-03-10 06:25:32] [INFO   ] Watchdog Thread hooked. 
+[2026-03-10 06:25:32] [INFO   ]  bStats Metrics enabled. 
+[2026-03-10 06:25:32] [INFO   ]  Detected version: 1.21.1, number: 21.1 
+[2026-03-10 06:25:32] [INFO   ] Unfreezing biome registry... 
+[2026-03-10 06:25:32] [INFO   ] Registered custom biome: muddy_bog 
+[2026-03-10 06:25:32] [INFO   ] Registered custom biome: cherry_grove 
+[2026-03-10 06:25:32] [INFO   ] Registered custom biome: scarlet_forest 
+[2026-03-10 06:25:32] [INFO   ] Registered custom biome: crystalline_cluster 
+[2026-03-10 06:25:32] [INFO   ] Freezing biome registry 
+[2026-03-10 06:25:32] [INFO   ] [Structure Registry] Registered Large Structure: VillageHousePopulator 
+[2026-03-10 06:25:32] [INFO   ] [Structure Registry] Registered Large Structure: VillagePopulator 
+[2026-03-10 06:25:32] [INFO   ] [Structure Registry] Registered Large Structure: OutpostPopulator 
+[2026-03-10 06:25:32] [INFO   ] [Structure Registry] Registered Large Structure: PyramidPopulator 
+[2026-03-10 06:25:32] [INFO   ] [Structure Registry] Registered Large Structure: MonumentPopulator 
+[2026-03-10 06:25:32] [INFO   ] [Structure Registry] Registered Large Structure: StrongholdPopulator 
+[2026-03-10 06:25:32] [INFO   ] [Structure Registry] Registered Large Structure: MansionPopulator 
+[2026-03-10 06:25:32] [INFO   ] [Structure Registry] Registered Large Structure: AncientCityPopulator 
+[2026-03-10 06:25:32] [INFO   ] [Structure Registry] Registered Large Structure: TrialChamberPopulator 
+[2026-03-10 06:25:32] [INFO   ] [Structure Registry] Registered Large Structure: LargeCavePopulator 
+[2026-03-10 06:25:32] [INFO   ] [Structure Registry] Registered Large Structure: MineshaftPopulator 
+[2026-03-10 06:25:32] [INFO   ] [Structure Registry] Registered Large Structure: CatacombsPopulator 
+[2026-03-10 06:25:32] [INFO   ] [Structure Registry] Registered Large Structure: BadlandsMinePopulator 
+[2026-03-10 06:25:32] [INFO   ] [Structure Registry] Registered Large Structure: WarmOceanRuinsPopulator 
+[2026-03-10 06:25:32] [INFO   ] [Structure Registry] Registered Large Structure: TrailRuinsPopulator 
+[2026-03-10 06:25:32] [INFO   ] [Structure Registry] Registered Small Structure: SmallDungeonPopulator 
+[2026-03-10 06:25:32] [INFO   ] [Structure Registry] Registered Small Structure: ShipwreckPopulator 
+[2026-03-10 06:25:32] [INFO   ] [Structure Registry] Registered Small Structure: BuriedTreasurePopulator 
+[2026-03-10 06:25:32] [INFO   ] [Structure Registry] Registered Small Structure: RuinedPortalPopulator 
+[2026-03-10 06:25:32] [INFO   ] [Structure Registry] Registered Small Structure: IglooPopulator 
+[2026-03-10 06:25:32] [INFO   ] [Structure Registry] Registered Small Structure: DesertWellPopulator 
+[2026-03-10 06:25:32] [INFO   ] [Structure Registry] Registered Small Structure: WitchHutPopulator 
+[2026-03-10 07:40:12] [INFO   ]  Custom Logger Initialized 
+[2026-03-10 07:40:12] [INFO   ] [NOTICE] TerraformGenerator will suppress the server's watchdog while generating chunks to prevent unnecessary stacktrace warnings. Unless you specifically need thewatchdog now (to take aikar timings or debug lag), you don't need to take any action. 
+[2026-03-10 07:40:12] [INFO   ] It is recommended to pregenerate to reduce lag problems. 
+[2026-03-10 07:40:12] [INFO   ] Watchdog Thread hooked. 
+[2026-03-10 07:40:12] [INFO   ]  bStats Metrics enabled. 
+[2026-03-10 07:40:12] [INFO   ]  Detected version: 1.21.1, number: 21.1 
+[2026-03-10 07:40:12] [INFO   ] Unfreezing biome registry... 
+[2026-03-10 07:40:12] [INFO   ] Registered custom biome: muddy_bog 
+[2026-03-10 07:40:12] [INFO   ] Registered custom biome: cherry_grove 
+[2026-03-10 07:40:12] [INFO   ] Registered custom biome: scarlet_forest 
+[2026-03-10 07:40:12] [INFO   ] Registered custom biome: crystalline_cluster 
+[2026-03-10 07:40:12] [INFO   ] Freezing biome registry 
+[2026-03-10 07:40:12] [INFO   ] [Structure Registry] Registered Large Structure: VillageHousePopulator 
+[2026-03-10 07:40:12] [INFO   ] [Structure Registry] Registered Large Structure: VillagePopulator 
+[2026-03-10 07:40:12] [INFO   ] [Structure Registry] Registered Large Structure: OutpostPopulator 
+[2026-03-10 07:40:12] [INFO   ] [Structure Registry] Registered Large Structure: PyramidPopulator 
+[2026-03-10 07:40:13] [INFO   ] [Structure Registry] Registered Large Structure: MonumentPopulator 
+[2026-03-10 07:40:13] [INFO   ] [Structure Registry] Registered Large Structure: StrongholdPopulator 
+[2026-03-10 07:40:13] [INFO   ] [Structure Registry] Registered Large Structure: MansionPopulator 
+[2026-03-10 07:40:13] [INFO   ] [Structure Registry] Registered Large Structure: AncientCityPopulator 
+[2026-03-10 07:40:13] [INFO   ] [Structure Registry] Registered Large Structure: TrialChamberPopulator 
+[2026-03-10 07:40:13] [INFO   ] [Structure Registry] Registered Large Structure: LargeCavePopulator 
+[2026-03-10 07:40:13] [INFO   ] [Structure Registry] Registered Large Structure: MineshaftPopulator 
+[2026-03-10 07:40:13] [INFO   ] [Structure Registry] Registered Large Structure: CatacombsPopulator 
+[2026-03-10 07:40:13] [INFO   ] [Structure Registry] Registered Large Structure: BadlandsMinePopulator 
+[2026-03-10 07:40:13] [INFO   ] [Structure Registry] Registered Large Structure: WarmOceanRuinsPopulator 
+[2026-03-10 07:40:13] [INFO   ] [Structure Registry] Registered Large Structure: TrailRuinsPopulator 
+[2026-03-10 07:40:13] [INFO   ] [Structure Registry] Registered Small Structure: SmallDungeonPopulator 
+[2026-03-10 07:40:13] [INFO   ] [Structure Registry] Registered Small Structure: ShipwreckPopulator 
+[2026-03-10 07:40:13] [INFO   ] [Structure Registry] Registered Small Structure: BuriedTreasurePopulator 
+[2026-03-10 07:40:13] [INFO   ] [Structure Registry] Registered Small Structure: RuinedPortalPopulator 
+[2026-03-10 07:40:13] [INFO   ] [Structure Registry] Registered Small Structure: IglooPopulator 
+[2026-03-10 07:40:13] [INFO   ] [Structure Registry] Registered Small Structure: DesertWellPopulator 
+[2026-03-10 07:40:13] [INFO   ] [Structure Registry] Registered Small Structure: WitchHutPopulator 
+[2026-03-11 04:29:17] [INFO   ]  Custom Logger Initialized 
+[2026-03-11 04:29:17] [INFO   ] [NOTICE] TerraformGenerator will suppress the server's watchdog while generating chunks to prevent unnecessary stacktrace warnings. Unless you specifically need thewatchdog now (to take aikar timings or debug lag), you don't need to take any action. 
+[2026-03-11 04:29:17] [INFO   ] It is recommended to pregenerate to reduce lag problems. 
+[2026-03-11 04:29:17] [INFO   ] Watchdog Thread hooked. 
+[2026-03-11 04:29:17] [INFO   ]  bStats Metrics enabled. 
+[2026-03-11 04:29:17] [INFO   ]  Detected version: 1.21.1, number: 21.1 
+[2026-03-11 04:29:17] [INFO   ] Unfreezing biome registry... 
+[2026-03-11 04:29:17] [INFO   ] Registered custom biome: muddy_bog 
+[2026-03-11 04:29:17] [INFO   ] Registered custom biome: cherry_grove 
+[2026-03-11 04:29:17] [INFO   ] Registered custom biome: scarlet_forest 
+[2026-03-11 04:29:17] [INFO   ] Registered custom biome: crystalline_cluster 
+[2026-03-11 04:29:17] [INFO   ] Freezing biome registry 
+[2026-03-11 04:29:17] [INFO   ] [Structure Registry] Registered Large Structure: VillageHousePopulator 
+[2026-03-11 04:29:17] [INFO   ] [Structure Registry] Registered Large Structure: VillagePopulator 
+[2026-03-11 04:29:17] [INFO   ] [Structure Registry] Registered Large Structure: OutpostPopulator 
+[2026-03-11 04:29:17] [INFO   ] [Structure Registry] Registered Large Structure: PyramidPopulator 
+[2026-03-11 04:29:17] [INFO   ] [Structure Registry] Registered Large Structure: MonumentPopulator 
+[2026-03-11 04:29:17] [INFO   ] [Structure Registry] Registered Large Structure: StrongholdPopulator 
+[2026-03-11 04:29:17] [INFO   ] [Structure Registry] Registered Large Structure: MansionPopulator 
+[2026-03-11 04:29:17] [INFO   ] [Structure Registry] Registered Large Structure: AncientCityPopulator 
+[2026-03-11 04:29:17] [INFO   ] [Structure Registry] Registered Large Structure: TrialChamberPopulator 
+[2026-03-11 04:29:17] [INFO   ] [Structure Registry] Registered Large Structure: LargeCavePopulator 
+[2026-03-11 04:29:17] [INFO   ] [Structure Registry] Registered Large Structure: MineshaftPopulator 
+[2026-03-11 04:29:17] [INFO   ] [Structure Registry] Registered Large Structure: CatacombsPopulator 
+[2026-03-11 04:29:17] [INFO   ] [Structure Registry] Registered Large Structure: BadlandsMinePopulator 
+[2026-03-11 04:29:17] [INFO   ] [Structure Registry] Registered Large Structure: WarmOceanRuinsPopulator 
+[2026-03-11 04:29:17] [INFO   ] [Structure Registry] Registered Large Structure: TrailRuinsPopulator 
+[2026-03-11 04:29:17] [INFO   ] [Structure Registry] Registered Small Structure: SmallDungeonPopulator 
+[2026-03-11 04:29:17] [INFO   ] [Structure Registry] Registered Small Structure: ShipwreckPopulator 
+[2026-03-11 04:29:17] [INFO   ] [Structure Registry] Registered Small Structure: BuriedTreasurePopulator 
+[2026-03-11 04:29:17] [INFO   ] [Structure Registry] Registered Small Structure: RuinedPortalPopulator 
+[2026-03-11 04:29:17] [INFO   ] [Structure Registry] Registered Small Structure: IglooPopulator 
+[2026-03-11 04:29:17] [INFO   ] [Structure Registry] Registered Small Structure: DesertWellPopulator 
+[2026-03-11 04:29:17] [INFO   ] [Structure Registry] Registered Small Structure: WitchHutPopulator 
+[2026-03-11 04:43:11] [INFO   ]  Custom Logger Initialized 
+[2026-03-11 04:43:11] [INFO   ] [NOTICE] TerraformGenerator will suppress the server's watchdog while generating chunks to prevent unnecessary stacktrace warnings. Unless you specifically need thewatchdog now (to take aikar timings or debug lag), you don't need to take any action. 
+[2026-03-11 04:43:11] [INFO   ] It is recommended to pregenerate to reduce lag problems. 
+[2026-03-11 04:43:11] [INFO   ] Watchdog Thread hooked. 
+[2026-03-11 04:43:11] [INFO   ]  bStats Metrics enabled. 
+[2026-03-11 04:43:11] [INFO   ]  Detected version: 1.21.1, number: 21.1 
+[2026-03-11 04:43:11] [INFO   ] Unfreezing biome registry... 
+[2026-03-11 04:43:11] [INFO   ] Registered custom biome: muddy_bog 
+[2026-03-11 04:43:11] [INFO   ] Registered custom biome: cherry_grove 
+[2026-03-11 04:43:11] [INFO   ] Registered custom biome: scarlet_forest 
+[2026-03-11 04:43:11] [INFO   ] Registered custom biome: crystalline_cluster 
+[2026-03-11 04:43:11] [INFO   ] Freezing biome registry 
+[2026-03-11 04:43:11] [INFO   ] [Structure Registry] Registered Large Structure: VillageHousePopulator 
+[2026-03-11 04:43:11] [INFO   ] [Structure Registry] Registered Large Structure: VillagePopulator 
+[2026-03-11 04:43:11] [INFO   ] [Structure Registry] Registered Large Structure: OutpostPopulator 
+[2026-03-11 04:43:11] [INFO   ] [Structure Registry] Registered Large Structure: PyramidPopulator 
+[2026-03-11 04:43:11] [INFO   ] [Structure Registry] Registered Large Structure: MonumentPopulator 
+[2026-03-11 04:43:12] [INFO   ] [Structure Registry] Registered Large Structure: StrongholdPopulator 
+[2026-03-11 04:43:12] [INFO   ] [Structure Registry] Registered Large Structure: MansionPopulator 
+[2026-03-11 04:43:12] [INFO   ] [Structure Registry] Registered Large Structure: AncientCityPopulator 
+[2026-03-11 04:43:12] [INFO   ] [Structure Registry] Registered Large Structure: TrialChamberPopulator 
+[2026-03-11 04:43:12] [INFO   ] [Structure Registry] Registered Large Structure: LargeCavePopulator 
+[2026-03-11 04:43:12] [INFO   ] [Structure Registry] Registered Large Structure: MineshaftPopulator 
+[2026-03-11 04:43:12] [INFO   ] [Structure Registry] Registered Large Structure: CatacombsPopulator 
+[2026-03-11 04:43:12] [INFO   ] [Structure Registry] Registered Large Structure: BadlandsMinePopulator 
+[2026-03-11 04:43:12] [INFO   ] [Structure Registry] Registered Large Structure: WarmOceanRuinsPopulator 
+[2026-03-11 04:43:12] [INFO   ] [Structure Registry] Registered Large Structure: TrailRuinsPopulator 
+[2026-03-11 04:43:12] [INFO   ] [Structure Registry] Registered Small Structure: SmallDungeonPopulator 
+[2026-03-11 04:43:12] [INFO   ] [Structure Registry] Registered Small Structure: ShipwreckPopulator 
+[2026-03-11 04:43:12] [INFO   ] [Structure Registry] Registered Small Structure: BuriedTreasurePopulator 
+[2026-03-11 04:43:12] [INFO   ] [Structure Registry] Registered Small Structure: RuinedPortalPopulator 
+[2026-03-11 04:43:12] [INFO   ] [Structure Registry] Registered Small Structure: IglooPopulator 
+[2026-03-11 04:43:12] [INFO   ] [Structure Registry] Registered Small Structure: DesertWellPopulator 
+[2026-03-11 04:43:12] [INFO   ] [Structure Registry] Registered Small Structure: WitchHutPopulator 
+[2026-03-11 04:44:26] [INFO   ]  Custom Logger Initialized 
+[2026-03-11 04:44:27] [INFO   ] [NOTICE] TerraformGenerator will suppress the server's watchdog while generating chunks to prevent unnecessary stacktrace warnings. Unless you specifically need thewatchdog now (to take aikar timings or debug lag), you don't need to take any action. 
+[2026-03-11 04:44:27] [INFO   ] It is recommended to pregenerate to reduce lag problems. 
+[2026-03-11 04:44:27] [INFO   ] Watchdog Thread hooked. 
+[2026-03-11 04:44:27] [INFO   ]  bStats Metrics enabled. 
+[2026-03-11 04:44:27] [INFO   ]  Detected version: 1.21.1, number: 21.1 
+[2026-03-11 04:44:27] [INFO   ] Unfreezing biome registry... 
+[2026-03-11 04:44:27] [INFO   ] Registered custom biome: muddy_bog 
+[2026-03-11 04:44:27] [INFO   ] Registered custom biome: cherry_grove 
+[2026-03-11 04:44:27] [INFO   ] Registered custom biome: scarlet_forest 
+[2026-03-11 04:44:27] [INFO   ] Registered custom biome: crystalline_cluster 
+[2026-03-11 04:44:27] [INFO   ] Freezing biome registry 
+[2026-03-11 04:44:27] [INFO   ] [Structure Registry] Registered Large Structure: VillageHousePopulator 
+[2026-03-11 04:44:27] [INFO   ] [Structure Registry] Registered Large Structure: VillagePopulator 
+[2026-03-11 04:44:27] [INFO   ] [Structure Registry] Registered Large Structure: OutpostPopulator 
+[2026-03-11 04:44:27] [INFO   ] [Structure Registry] Registered Large Structure: PyramidPopulator 
+[2026-03-11 04:44:27] [INFO   ] [Structure Registry] Registered Large Structure: MonumentPopulator 
+[2026-03-11 04:44:27] [INFO   ] [Structure Registry] Registered Large Structure: StrongholdPopulator 
+[2026-03-11 04:44:27] [INFO   ] [Structure Registry] Registered Large Structure: MansionPopulator 
+[2026-03-11 04:44:27] [INFO   ] [Structure Registry] Registered Large Structure: AncientCityPopulator 
+[2026-03-11 04:44:27] [INFO   ] [Structure Registry] Registered Large Structure: TrialChamberPopulator 
+[2026-03-11 04:44:27] [INFO   ] [Structure Registry] Registered Large Structure: LargeCavePopulator 
+[2026-03-11 04:44:27] [INFO   ] [Structure Registry] Registered Large Structure: MineshaftPopulator 
+[2026-03-11 04:44:27] [INFO   ] [Structure Registry] Registered Large Structure: CatacombsPopulator 
+[2026-03-11 04:44:27] [INFO   ] [Structure Registry] Registered Large Structure: BadlandsMinePopulator 
+[2026-03-11 04:44:27] [INFO   ] [Structure Registry] Registered Large Structure: WarmOceanRuinsPopulator 
+[2026-03-11 04:44:27] [INFO   ] [Structure Registry] Registered Large Structure: TrailRuinsPopulator 
+[2026-03-11 04:44:27] [INFO   ] [Structure Registry] Registered Small Structure: SmallDungeonPopulator 
+[2026-03-11 04:44:27] [INFO   ] [Structure Registry] Registered Small Structure: ShipwreckPopulator 
+[2026-03-11 04:44:27] [INFO   ] [Structure Registry] Registered Small Structure: BuriedTreasurePopulator 
+[2026-03-11 04:44:27] [INFO   ] [Structure Registry] Registered Small Structure: RuinedPortalPopulator 
+[2026-03-11 04:44:27] [INFO   ] [Structure Registry] Registered Small Structure: IglooPopulator 
+[2026-03-11 04:44:27] [INFO   ] [Structure Registry] Registered Small Structure: DesertWellPopulator 
+[2026-03-11 04:44:27] [INFO   ] [Structure Registry] Registered Small Structure: WitchHutPopulator 

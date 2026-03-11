@@ -1,0 +1,26 @@
+{
+  "cloud.envy_evo_arrow_shoot": {
+    "category": "master",
+    "sounds": [
+      "cloudrpg/envy_evo/envy_evo_arrow"
+    ]
+  },
+  "cloud.envy_evo_blackhole": {
+    "category": "master",
+    "sounds": [
+      "cloudrpg/envy_evo/envy_evo_blackhole"
+    ]
+  },
+  "cloud.envy_evo_blackhole_summon": {
+    "category": "master",
+    "sounds": [
+      "cloudrpg/envy_evo/envy_evo_blackhole_summon"
+    ]
+  },
+  "cloud.envy_evo_teleport": {
+    "category": "master",
+    "sounds": [
+      "cloudrpg/envy_evo/envy_evo_portal"
+    ]
+  }
+}

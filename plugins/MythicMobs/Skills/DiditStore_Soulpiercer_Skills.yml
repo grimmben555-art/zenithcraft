@@ -1,0 +1,280 @@
+Soulpiercer_Slash:
+  Cooldown: 0.5
+  Skills:
+  - skill{s=Soulpiercer_Slash1}
+  - skill{s=Soulpiercer_Slash2}
+  - skill{s=Soulpiercer_Slash3}
+  - skill{s=Soulpiercer_Slash4}
+  - skill{s=Soulpiercer_Slash5}
+  - skill{s=Soulpiercer_Ultimate_Slash}
+  - effect:particles{p=redstone;color=#6111bd;amount=2;hS=0.5;vS=0.5;y=1} @Sphere{r=2;points=15}
+
+Soulpiercer_Slash1:
+  Conditions:
+  - hasaurastacks{auraName=Soulpiercer_Slash_Aura;stacks=1} false
+  - hasaurastacks{auraName=Soulpiercer_Slash_Aura;stacks=2} false
+  - hasaurastacks{auraName=Soulpiercer_Slash_Aura;stacks=3} false
+  - hasaurastacks{auraName=Soulpiercer_Slash_Aura;stacks=4} false
+  - hasaura{auraName=Soulpiercer_Ultimate} false
+  Skills:
+  - Aura{auraName=Soulpiercer_Slash_Aura;d=60;ms=4;delay=1} @self
+  - summon{type=Soulpiercer_Slash_Left;amount=1;radius=0;yRadius=0} @forward{f=0.5;y=0;lockpitch=true}
+  - totem{oH=Soulpiercer_Slash_HIT;md=10;c=1;i=1;hR=4;vR=4;hp=true;hnp=true} @Forward{f=1;lockpitch=true}
+  - effect:sound{s=sounds_soulpiercer:soulpiercer_slash1;volume=1;sc=master} @self
+
+Soulpiercer_Slash2:
+  Conditions:
+  - hasaurastacks{auraName=Soulpiercer_Slash_Aura;stacks=1} true
+  - hasaurastacks{auraName=Soulpiercer_Slash_Aura;stacks=2} false
+  - hasaurastacks{auraName=Soulpiercer_Slash_Aura;stacks=3} false
+  - hasaurastacks{auraName=Soulpiercer_Slash_Aura;stacks=4} false
+  - hasaura{auraName=Soulpiercer_Ultimate} false
+  Skills:
+  - Aura{auraName=Soulpiercer_Slash_Aura;d=60;ms=4;delay=1} @self
+  - summon{type=Soulpiercer_Slash_Right;amount=1;radius=0;yRadius=0} @forward{f=0.5;y=0;lockpitch=true}
+  - totem{oH=Soulpiercer_Slash_HIT;md=10;c=1;i=1;hR=4;vR=4;hp=true;hnp=true} @Forward{f=1;lockpitch=true}
+  - effect:sound{s=sounds_soulpiercer:soulpiercer_slash2;volume=1;sc=master} @self
+
+Soulpiercer_Slash3:
+  Conditions:
+  - hasaurastacks{auraName=Soulpiercer_Slash_Aura;stacks=1} false
+  - hasaurastacks{auraName=Soulpiercer_Slash_Aura;stacks=2} true
+  - hasaurastacks{auraName=Soulpiercer_Slash_Aura;stacks=3} false
+  - hasaurastacks{auraName=Soulpiercer_Slash_Aura;stacks=4} false
+  - hasaura{auraName=Soulpiercer_Ultimate} false
+  Skills:
+  - Aura{auraName=Soulpiercer_Slash_Aura;d=60;ms=4;delay=1} @self
+  - summon{type=Soulpiercer_Slash_Left_Diagonal;amount=1;radius=0;yRadius=0} @forward{f=0.5;y=0;lockpitch=true}
+  - totem{oH=Soulpiercer_Slash_HIT;md=10;c=1;i=1;hR=4;vR=4;hp=true;hnp=true} @Forward{f=1;lockpitch=true}
+  - effect:sound{s=sounds_soulpiercer:soulpiercer_slash3;volume=1;sc=master} @self
+
+Soulpiercer_Slash4:
+  Conditions:
+  - hasaurastacks{auraName=Soulpiercer_Slash_Aura;stacks=1} false
+  - hasaurastacks{auraName=Soulpiercer_Slash_Aura;stacks=2} false
+  - hasaurastacks{auraName=Soulpiercer_Slash_Aura;stacks=3} true
+  - hasaurastacks{auraName=Soulpiercer_Slash_Aura;stacks=4} false
+  - hasaura{auraName=Soulpiercer_Ultimate} false
+  Skills:
+  - Aura{auraName=Soulpiercer_Slash_Aura;d=60;ms=4;delay=1} @self
+  - summon{type=Soulpiercer_Slash_Right_Diagonal;amount=1;radius=0;yRadius=0} @forward{f=0.5;y=0;lockpitch=true}
+  - totem{oH=Soulpiercer_Slash_HIT;md=10;c=1;i=1;hR=4;vR=4;hp=true;hnp=true} @Forward{f=1;lockpitch=true}
+  - effect:sound{s=sounds_soulpiercer:soulpiercer_slash4;volume=1;sc=master} @self
+
+Soulpiercer_Slash5:
+  Conditions:
+  - hasaurastacks{auraName=Soulpiercer_Slash_Aura;stacks=1} false
+  - hasaurastacks{auraName=Soulpiercer_Slash_Aura;stacks=2} false
+  - hasaurastacks{auraName=Soulpiercer_Slash_Aura;stacks=3} false
+  - hasaurastacks{auraName=Soulpiercer_Slash_Aura;stacks=4} true
+  - hasaura{auraName=Soulpiercer_Ultimate} false
+  Skills:
+  - summon{type=Soulpiercer_Slash_Right;amount=1;radius=0;yRadius=0} @forward{f=0.5;y=0;lockpitch=true}
+  - summon{type=Soulpiercer_Slash_Left;amount=1;radius=0;yRadius=0} @forward{f=0.5;y=0;lockpitch=true}
+  - summon{type=Soulpiercer_Slash_Right_Diagonal;amount=1;radius=0;yRadius=0} @forward{f=0.5;y=0;lockpitch=true}
+  - summon{type=Soulpiercer_Slash_Left_Diagonal;amount=1;radius=0;yRadius=0} @forward{f=0.5;y=0;lockpitch=true}
+  - totem{oH=Soulpiercer_Slash_HIT;md=10;c=1;i=1;hR=4;vR=4;hp=true;hnp=true} @Forward{f=1;lockpitch=true}
+  - auraremove{aura=Soulpiercer_Slash_Aura;delay=2} @self
+  - effect:sound{s=sounds_soulpiercer:soulpiercer_slash1;volume=1;sc=master} @self
+  - effect:sound{s=sounds_soulpiercer:soulpiercer_slash2;volume=1;sc=master} @self
+  - effect:sound{s=sounds_soulpiercer:soulpiercer_slash3;volume=1;sc=master} @self
+  - effect:sound{s=sounds_soulpiercer:soulpiercer_slash4;volume=1;sc=master} @self
+
+Soulpiercer_Slash_HIT:
+  TargetConditions:
+  - entitytype{t=ARMOR_STAND} false
+  Skills:
+  - damage{a=10;pi=true}
+
+# ----------------------------------
+
+Soulpiercer_Passive:
+  Conditions:
+  - hasaura{auraName=Soulpiercer_Ultimate} false
+  Skills:
+  - orbital{bulletType=MOB;mob=Soulpiercer_Buff;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=20;oy=1.5;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0} @self
+  - healpercent{m=0.5} @self
+  - potion{type=SPEED;duration=60;level=1;hasParticles=false} @self
+  - potion{type=INCREASE_DAMAGE;duration=60;level=1;hasParticles=false} @self
+  - potion{type=DAMAGE_RESISTANCE;duration=60;level=2;hasParticles=false} @self
+  - effect:particles{p=redstone;color=#6111bd;amount=2;hS=0.5;vS=0.5;y=1} @Sphere{r=3;points=20}
+  - effect:particles{p=redstone;color=#000000;amount=2;hS=0.5;vS=0.5;y=1} @Sphere{r=3;points=20}
+  - effect:sound{s=block.beacon.power_select;pitch=2;volume=1;sc=master} @self
+  - effect:sound{s=block.beacon.power_select;pitch=2;volume=1;sc=master} @self
+  - effect:sound{s=block.beacon.power_select;pitch=2;volume=1;sc=master} @self
+  - effect:sound{s=block.beacon.power_select;pitch=2;volume=1;sc=master} @self
+  - effect:sound{s=block.beacon.power_select;pitch=2;volume=1;sc=master} @self
+  - effect:sound{s=block.beacon.power_select;pitch=2;volume=1;sc=master} @self
+  - effect:sound{s=block.beacon.power_select;pitch=2;volume=1;sc=master} @self
+  - effect:sound{s=block.beacon.power_select;pitch=2;volume=1;sc=master} @self
+  - effect:sound{s=block.beacon.power_select;pitch=2;volume=1;sc=master} @self
+  - effect:sound{s=block.beacon.power_select;pitch=2;volume=1;sc=master} @self
+
+# ----------------------------------
+
+Soulpiercer_Dash:
+  Skills:
+  - lunge{v=-0.5} @forward{f=-4;lockpitch=true}
+  - effect:particles{p=redstone;color=#6111bd;amount=2;hS=0.5;vS=0.5;y=1} @Sphere{r=1;points=15}
+  - effect:particles{p=redstone;color=#000000;amount=2;hS=0.5;vS=0.5;y=1} @Sphere{r=1;points=15}
+  - lunge{v=10;vy=0;delay=10} @self
+  - effect:particles{p=redstone;color=#6111bd;amount=2;hS=0.5;vS=0.5;y=1;delay=10;repeat=5;repeatinterval=1} @Sphere{r=3;points=30}
+  - effect:particles{p=redstone;color=#000000;amount=2;hS=0.5;vS=0.5;y=1;delay=10;repeat=5;repeatinterval=1} @Sphere{r=3;points=30}
+  - summon{type=Soulpiercer_Thrust;amount=1;radius=0;yRadius=0;delay=16} @forward{f=0.5;y=0;lockpitch=true}
+  - summon{type=Soulpiercer_Trail;amount=1;radius=0;yRadius=0;delay=10} @forward{f=2;y=0;lockpitch=true}
+  - totem{oH=Soulpiercer_Dash_HIT;md=10;c=1;i=1;hR=4;vR=4;hp=true;hnp=true;delay=16} @Forward{f=0.5;lockpitch=true}
+  - effect:sound{s=sounds_soulpiercer:soulpiercer_dash;volume=1;sc=master} @self
+  - effect:sound{s=sounds_soulpiercer:soulpiercer_dash;volume=1;sc=master} @self
+  - effect:sound{s=sounds_soulpiercer:soulpiercer_dash;volume=1;sc=master} @self
+
+Soulpiercer_Dash_HIT:
+  TargetConditions:
+  - entitytype{t=ARMOR_STAND} false
+  Skills:
+  - damage{a=10;pi=true}
+
+#-----------------------
+
+Soulpiercer_Spear:
+  Cooldown: 0.5
+  Skills:
+  - skill{s=Soulpiercer_Spear1}
+  - skill{s=Soulpiercer_Ultimate_Spear}
+
+Soulpiercer_Spear1:
+  Conditions:
+  - hasaura{auraName=Soulpiercer_Ultimate} false
+  Skills:
+  - summon{type=Soulpiercer_Ultrail;amount=1;radius=0;yRadius=0} @self
+  - summon{type=Soulpiercer_Spear;amount=1;radius=0;yRadius=0} @self
+
+Soulpiercer_Spear_HIT:
+  TargetConditions:
+  - owner{} false
+  Skills:
+  - stun{d=50}
+  - damage{a=1;delay=50}
+  - pull{v=5;repeat=12;repeatinterval=10;delay=50}
+  - damage{a=1;pi=true;pkb=true;repeat=12;repeatinterval=10;delay=50}
+
+Soulpiercer_Spear_EFFECT:
+  TargetConditions:
+  - owner{} false
+  Skills:
+  - summon{type=Soulpiercer_Pull;amount=1;radius=0;yRadius=0;delay=20;onSurface=true} @self
+  - effect:particles{p=redstone;color=#6111bd;amount=1;hS=0.5;vS=0.5;y=1;repeat=12;repeatinterval=10} @Sphere{r=20;points=100} 
+  - effect:particles{p=redstone;color=#000000;amount=1;hS=0.5;vS=0.5;y=1;repeat=12;repeatinterval=10} @Sphere{r=20;points=100}
+  - effect:particles{p=redstone;color=#6111bd;amount=1;hS=0.5;vS=0.5;y=10;repeat=12;repeatinterval=10} @Sphere{r=20;points=100} 
+  - effect:particles{p=redstone;color=#000000;amount=1;hS=0.5;vS=0.5;y=10;repeat=12;repeatinterval=10} @Sphere{r=20;points=100}
+  - effect:particles{p=redstone;color=#6111bd;amount=1;hS=0.5;vS=0.5;y=1;repeat=12;repeatinterval=10} @Sphere{r=15;points=70} 
+  - effect:particles{p=redstone;color=#000000;amount=1;hS=0.5;vS=0.5;y=1;repeat=12;repeatinterval=10} @Sphere{r=15;points=70}
+  - effect:particles{p=redstone;color=#6111bd;amount=1;hS=0.5;vS=0.5;y=10;repeat=12;repeatinterval=10} @Sphere{r=15;points=70} 
+  - effect:particles{p=redstone;color=#000000;amount=1;hS=0.5;vS=0.5;y=10;repeat=12;repeatinterval=10} @Sphere{r=15;points=70}
+  - effect:particles{p=redstone;color=#6111bd;amount=1;hS=0.5;vS=0.5;y=1;repeat=12;repeatinterval=10} @Sphere{r=10;points=50} 
+  - effect:particles{p=redstone;color=#000000;amount=1;hS=0.5;vS=0.5;y=1;repeat=12;repeatinterval=10} @Sphere{r=10;points=50}
+  - effect:particles{p=redstone;color=#6111bd;amount=1;hS=0.5;vS=0.5;y=10;repeat=12;repeatinterval=10} @Sphere{r=10;points=50} 
+  - effect:particles{p=redstone;color=#000000;amount=1;hS=0.5;vS=0.5;y=10;repeat=12;repeatinterval=10} @Sphere{r=10;points=50}
+  - effect:particles{p=redstone;color=#6111bd;amount=1;hS=0.5;vS=0.5;y=1;repeat=12;repeatinterval=10} @Sphere{r=5;points=50} 
+  - effect:particles{p=redstone;color=#000000;amount=1;hS=0.5;vS=0.5;y=1;repeat=12;repeatinterval=10} @Sphere{r=5;points=50}
+  - effect:particles{p=redstone;color=#6111bd;amount=1;hS=0.5;vS=0.5;y=10;repeat=12;repeatinterval=10} @Sphere{r=5;points=50} 
+  - effect:particles{p=redstone;color=#000000;amount=1;hS=0.5;vS=0.5;y=10;repeat=12;repeatinterval=10} @Sphere{r=5;points=50}
+  - effect:sound{s=sounds_soulpiercer:soulpiercer_spearhit_bass;volume=2;sc=master;repeat=12;repeatinterval=10} @self
+  - effect:sound{s=sounds_soulpiercer:soulpiercer_spearhit_treble;volume=2;sc=master;repeat=12;repeatinterval=10;delay=10} @self
+  - effect:sound{s=block.beacon.deactivate;volume=2;sc=master;repeat=12;repeatinterval=10} @self
+  - effect:sound{s=block.beacon.activate;volume=2;sc=master;repeat=12;repeatinterval=10;delay=10} @self
+
+#----------------------
+Soulpiercer_Ultimate:
+  Skills:
+  - summon{type=Soulpiercer_Jumps;amount=1;radius=0;yRadius=0} @self
+  - summon{type=Soulpiercer_Jumps2;amount=1;radius=0;yRadius=0} @self
+  - jump{velocity=2}
+  - potion{type=LEVITATION;d=60;level=1;hasParticles=false;delay=25} @self
+  - potion{type=SLOW_FALLING;d=20;level=1;hasParticles=false;delay=100} @self
+  - Aura{auraName=Soulpiercer_Ultimate;d=83;delay=27} @self
+  - orbital{bulletType=MOB;mob=Soulpiercer_Fly;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=60;oy=1.5;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0;delay=27} @self
+  - effect:particles{p=redstone;color=#6111bd;amount=1;hS=0.5;vS=0.5;y=1;repeat=10;repeatinterval=1} @Sphere{r=2;points=10}
+  - effect:particles{p=redstone;color=#000000;amount=1;hS=0.5;vS=0.5;y=1;repeat=10;repeatinterval=1} @Sphere{r=2;points=10}
+  - effect:particles{p=redstone;color=#6111bd;amount=1;hS=0.5;vS=0.5;y=1;repeat=10;repeatinterval=1} @Sphere{r=5;points=10}
+  - effect:particles{p=redstone;color=#000000;amount=1;hS=0.5;vS=0.5;y=1;repeat=10;repeatinterval=1} @Sphere{r=5;points=10}
+  - effect:sound{s=sounds_soulpiercer:soulpiercer_jump;volume=1;sc=master} @self
+
+Soulpiercer_Ultimate_Spear:
+  Conditions:
+  - hasaura{auraName=Soulpiercer_Ultimate} true
+  Skills:
+  - projectile{onEnd=Soulpiercer_Ultimate_Spear1;v=100;i=1;hR=1;vR=1;mr=40;hnp=true;hO=0;sE=true;sB=true;hs=false;hfs=0;syo=1.5;tyo=1.5} @forward{f=20}
+
+Soulpiercer_Ultimate_Spear1:
+  Skills:
+  - summon{type=Soulpiercer_Ultrail;amount=1;radius=0;yRadius=0} @origin
+  - summon{type=Soulpiercer_Spear;amount=1;radius=0;yRadius=0} @origin
+
+Soulpiercer_Ultimate_Slash:
+  Conditions:
+  - hasaura{auraName=Soulpiercer_Ultimate} true
+  Skills:
+  - projectile{onEnd=Soulpiercer_Ultimate_Slash1;v=100;i=1;hR=1;vR=1;mr=40;hnp=true;hO=0;sE=true;sB=true;hs=false;hfs=0;syo=1.5;tyo=1.5} @forward{f=20}
+  - signal{s=SoulpiercerCancelFly} @MIR{r=2;t=Soulpiercer_Fly;target=armorstands;sort=NEAREST;limit=1}
+
+Soulpiercer_Ultimate_Slash1:
+  Skills:
+  - auraremove{aura=Soulpiercer_Ultimate} @self
+  - potionclear{type=LEVITATION,SLOW_FALLING} @self
+  - damage{a=1} @ENO{r=10}
+  - throw{v=5;vy=10} @ENO{r=10}
+  - summon{type=Soulpiercer_Groundcrack;amount=1;radius=0;yRadius=0;onSurface=true} @origin
+  - blockwave{duration=100;radius=5;radiusY=5;velocity=3;shape=sphere;hs=false;delay=1} @origin
+  - effect:particles{p=redstone;color=#6111bd;amount=2} @Ring{r=2;p=20} ~onSpawn
+  - effect:particles{p=redstone;color=#000000;amount=2} @Ring{r=2;p=20} ~onSpawn
+  - effect:particles{p=redstone;color=#6111bd;amount=2;delay=2} @Ring{r=5;p=50} ~onSpawn
+  - effect:particles{p=redstone;color=#000000;amount=2;delay=2} @Ring{r=5;p=50} ~onSpawn
+  - effect:particles{p=redstone;color=#6111bd;amount=2;delay=4} @Ring{r=10;p=100} ~onSpawn
+  - effect:particles{p=redstone;color=#000000;amount=2;delay=4} @Ring{r=10;p=100} ~onSpawn
+  - effect:particles{p=redstone;color=#6111bd;amount=2;delay=6} @Ring{r=15;p=100} ~onSpawn
+  - effect:particles{p=redstone;color=#000000;amount=2;delay=6} @Ring{r=15;p=100} ~onSpawn
+  - effect:particles{p=redstone;color=#6111bd;amount=2;delay=8} @Ring{r=20;p=100} ~onSpawn
+  - effect:particles{p=redstone;color=#000000;amount=2;delay=8} @Ring{r=20;p=100} ~onSpawn
+  - effect:particles{p=redstone;color=#6111bd;amount=2;delay=10} @Ring{r=25;p=100} ~onSpawn
+  - effect:particles{p=redstone;color=#000000;amount=2;delay=10} @Ring{r=25;p=100} ~onSpawn
+  - effect:particles{p=redstone;color=#6111bd;amount=2;delay=12} @Ring{r=30;p=100} ~onSpawn
+  - effect:particles{p=redstone;color=#000000;amount=2;delay=12} @Ring{r=30;p=100} ~onSpawn
+  - effect:particles{p=redstone;color=#6111bd;amount=2;y=0.1} @Ring{r=2;p=20} ~onSpawn
+  - effect:particles{p=redstone;color=#000000;amount=2;y=0.1} @Ring{r=2;p=20} ~onSpawn
+  - effect:particles{p=redstone;color=#6111bd;amount=2;y=0.1;delay=2} @Ring{r=5;p=50} ~onSpawn
+  - effect:particles{p=redstone;color=#000000;amount=2;y=0.1;delay=2} @Ring{r=5;p=50} ~onSpawn
+  - effect:particles{p=redstone;color=#6111bd;amount=2;y=0.1;delay=4} @Ring{r=10;p=100} ~onSpawn
+  - effect:particles{p=redstone;color=#000000;amount=2;y=0.1;delay=4} @Ring{r=10;p=100} ~onSpawn
+  - effect:particles{p=redstone;color=#6111bd;amount=2;y=0.1;delay=6} @Ring{r=15;p=100} ~onSpawn
+  - effect:particles{p=redstone;color=#000000;amount=2;y=0.1;delay=6} @Ring{r=15;p=100} ~onSpawn
+  - effect:particles{p=redstone;color=#6111bd;amount=2;y=0.1;delay=8} @Ring{r=20;p=100} ~onSpawn
+  - effect:particles{p=redstone;color=#000000;amount=2;y=0.1;delay=8} @Ring{r=20;p=100} ~onSpawn
+  - effect:particles{p=redstone;color=#6111bd;amount=2;y=0.1;delay=10} @Ring{r=25;p=100} ~onSpawn
+  - effect:particles{p=redstone;color=#000000;amount=2;y=0.;5;delay=10} @Ring{r=25;p=100} ~onSpawn
+  - effect:particles{p=redstone;color=#6111bd;amount=2;y=0.1;delay=12} @Ring{r=30;p=100} ~onSpawn
+  - effect:particles{p=redstone;color=#000000;amount=2;y=0.1;delay=12} @Ring{r=30;p=100} ~onSpawn
+  - teleport{spreadh=0;spreadv=0}
+  - effect:sound{s=sounds_soulpiercer:soulpiercer_impact;volume=2;sc=master} @self
+  - effect:sound{s=sounds_soulpiercer:soulpiercer_impact;volume=2;sc=master} @self
+  - effect:sound{s=sounds_soulpiercer:soulpiercer_impact;volume=2;sc=master} @self
+  - effect:sound{s=entity.generic.explode;volume=2;sc=master} @self
+  - effect:sound{s=entity.generic.explode;volume=2;sc=master} @self
+  - effect:sound{s=entity.generic.explode;volume=2;sc=master} @self
+  - effect:sound{s=entity.generic.explode;volume=2;sc=master} @self
+  - effect:sound{s=entity.generic.explode;volume=2;sc=master} @self
+
+#------------------------
+Soulpiercer_Sneak_START:
+  Conditions:
+  - hasaurastacks{auraName=Soulpiercer_Sneak_Aura} castinstead Soulpiercer_Sneak
+  Skills:
+  - Aura{auraName=Soulpiercer_Sneak_Aura;interval=1;duration=5} @self
+
+Soulpiercer_Sneak:
+  Skills:
+  - orbital{bulletType=MOB;mob=Soulpiercer_Cancelled;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=20;oy=1.5;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0} @self
+  - potionclear{type=SLOW} @self
+  - potion{type=SPEED;duration=100;level=5;hasParticles=false} @self
+  - throw{v=10;vy=5} @EIR{r=5}
+  - effect:particles{p=redstone;color=#000000;amount=2;hS=0.5;vS=0.5;y=1} @Sphere{r=2;points=15}
+  - effect:sound{s=sounds_soulpiercer:soulpiercer_sneak;volume=1;sc=master} @self

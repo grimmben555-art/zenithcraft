@@ -1,0 +1,794 @@
+FLUMINARIA_SWORD:
+  base:
+    material: STICK
+    ability:
+      ability1:
+        type: DEVINE_SLASH
+        mode: LEFT_CLICK
+      ability2:
+        type: SOLARIX_BARRAGE
+        mode: SHIFT_LEFT_CLICK
+        cooldown: 10.0
+      ability3:
+        type: LUMINARIA_DASH
+        mode: RIGHT_CLICK
+      ability4:
+        type: LUMINARIA_CLOCK
+        mode: SHIFT_RIGHT_CLICK
+        cooldown: 30.0
+      ability5:
+        type: CELESTIAL_BRUST
+        mode: SNEAK
+        cooldown: 15.0
+    custom-model-data: 88655.0
+    name: <gradient:#d57a63:#fadf9e:#d57a63>ᴛʜᴇ ꜰʟᴜᴍɪɴᴀʀɪᴀ ѕᴡᴏʀᴅ
+    displayed-type: <gradient:#333238:#3e4442:#333238>ᴛʜᴇ ѕᴡᴏʀᴅ ꜰʀᴏᴍ ʟᴜᴍɪɴᴀʀɪᴀ
+
+GLADIUS_PRIMORDIUM:
+  base:
+    material: STICK
+    custom-model-data: 666900.0
+    name: <gradient:#695500:#690000:#695500>ɢʟᴀᴅɪᴜѕ ᴘʀɪᴍᴏʀᴅɪᴜᴍ</gradient>
+    displayed-type: <gradient:#695500:#690000:#695500>ᴘʀɪᴍᴏʀᴅɪᴀʟ ᴡᴇᴀᴘᴏɴ</gradient>
+    ability:
+      ability1:
+        type: PRIMORDIUM_FLAME
+        mode: TIMER
+        timer: 2.0
+      ability2:
+        type: TENEBRA_PRIMORDIUM
+        mode: LEFT_CLICK
+        cooldown: 0.5
+      ability3:
+        type: VEL_OBLIVION_MOMENTUM
+        mode: RIGHT_CLICK
+      ability4:
+        type: FOVEA_PYROGRAPS
+        mode: SHIFT_RIGHT_CLICK
+      ability5:
+        type: HELLCORE_AMBERQUAKE
+        mode: SHIFT_LEFT_CLICK
+      ability6:
+        type: VEL_DARKHEART_DUO
+        mode: TIMER
+        timer: 2.0
+      ability7:
+        type: VEL_VEIL_NIGHTFADE
+        mode: SNEAK
+    item-particles:
+      type: FIREFLIES
+      particle: REDSTONE
+      color:
+        red: 1
+        green: 1
+        blue: 1
+      radius: 3.0
+      height: 0.0
+
+PHOENIX_HUNTER_HELLBOW:
+  base:
+    material: STONE_SWORD
+    custom-model-data: 2078.0
+    name: <gradient:#ff410d:#ffc936:#ff410d>Hellbow
+    lore:
+    - <gradient:#ff410d:#ffc936:#ff410d>The Hellbow of the Phoenix Hunter
+    displayed-type: <gradient:#ff410d:#ffc936:#ff410d>Phoenix Hunter
+    attack-damage: 5.0
+    unbreakable: true
+    ability:
+      ability1:
+        type: Flameborn
+        mode: TIMER
+        timer: 10
+      ability2:
+        type: Blazing_Feathers
+        mode: LEFT_CLICK
+        damage: 3
+        burnduration: 4
+        burndamage: 1
+        cooldown: 0.5
+      ability3:
+        type: Ashdance
+        mode: RIGHT_CLICK
+        damage: 2
+        burnduration: 3
+        burndamage: 1
+        cooldown: 2
+      ability4:
+        type: Flameburst_Convergence
+        mode: SNEAK
+        damage: 3
+        burnduration: 4
+        burndamage: 1
+        skillcooldown: 3
+      ability5:
+        type: Phoenix_Totem
+        mode: TIMER
+        timer: 10
+        damage: 3
+        burnduration: 4
+        burndamage: 1
+        skillcooldown: 10
+      ability6:
+        type: Pyroclasmic_Barrage
+        mode: SHIFT_RIGHT_CLICK
+        damage: 3
+        burnduration: 4
+        burndamage: 1
+        cooldown: 5
+      ability7:
+        type: Phoenix_Rebirth
+        mode: SHIFT_LEFT_CLICK
+        damage: 3
+        burnduration: 4
+        burndamage: 1
+        duration: 15
+        cooldown: 19
+    disable-attack-passive: true
+    attack-speed: 1.0
+WATER_SAMURAI_KATANA:
+  base:
+    material: STONE_SWORD
+    custom-model-data: 2084.0
+    name: <gradient:#0022e0:#25deff:#0022e0>Water Katana
+    lore:
+    - <gradient:#0022e0:#25deff:#0022e0>The Water Katana of the Water Samurai
+    displayed-type: <gradient:#0022e0:#25deff:#0022e0>Water Samurai
+    attack-damage: 5.0
+    unbreakable: true
+    ability:
+      ability1:
+        type: SPLASHING_WATER_FLOW_TURBULENT
+        mode: TIMER
+        timer: 10
+      ability2:
+        type: WATER_SURFACE_SLASH
+        mode: LEFT_CLICK
+        damage: 4
+        cooldown: 0.2
+      ability3:
+        type: WATER_WHEEL
+        mode: RIGHT_CLICK
+        damage: 4
+        cooldown: 2
+      ability4:
+        type: FLOWING_DANCE
+        mode: SNEAK
+        damage: 5
+        skillcooldown: 4
+      ability5:
+        type: WHIRLPOOL
+        mode: TIMER
+        timer: 10
+        damage: 4
+        skillcooldown: 6
+      ability6:
+        type: STRIKING_TIDE
+        mode: SHIFT_RIGHT_CLICK
+        damage: 4
+        cooldown: 3
+      ability7:
+        type: CONSTANT_FLUX
+        mode: SHIFT_LEFT_CLICK
+        damage: 7
+        cooldown: 12
+    disable-attack-passive: true
+    attack-speed: 1.0
+
+
+# 51457D3A1D5CAGWUH4TMD484
+WINDREAVER_GALE_GLAIVE:
+  base:
+    material: STONE_SWORD
+    custom-model-data: 2068.0
+    name: <gradient:#70FCC2:#CDFFEE:#70FCC2>Windreaver of Gale Glaive
+    lore:
+    - <gradient:#70FCC2:#CDFFEE:#70FCC2>The Windreaver of Gale Glaive
+    displayed-type: <gradient:#70FCC2:#CDFFEE:#70FCC2>Gale Glaive
+    attack-damage: 5.0
+    unbreakable: true
+    ability:
+      ability1:
+        type: GALE_SLASH
+        mode: LEFT_CLICK
+        damage: 4
+        cooldown: 0.2
+      ability2:
+        type: VAULT
+        mode: RIGHT_CLICK
+        cooldown: 2
+      ability3:
+        type: DANCING_BLADE
+        mode: SNEAK
+        damage: 5
+        skillcooldown: 3
+      ability4:
+        type: CLOUDPIERCER
+        mode: SHIFT_RIGHT_CLICK
+        damage: 4
+        cooldown: 3
+      ability5:
+        type: WINDRUNE_BLADE
+        mode: TIMER
+        timer: 2
+      ability6:
+        type: TORRENT
+        mode: TIMER
+        timer: 10
+        damage: 5
+        skillcooldown: 3
+      ability7:
+        type: WINDBOUND_FURY
+        mode: SHIFT_LEFT_CLICK
+        damage: 7
+        cooldown: 8
+    disable-attack-passive: true
+    attack-speed: 1.0
+DEATH_KNIGHT_NECROSLAYER:
+  base:
+    material: STONE_SWORD
+    custom-model-data: 2082.0
+    name: <gradient:#b3ffda:#78ffed:#b3ffda>Necroslayer
+    lore:
+    - <gradient:#b3ffda:#78ffed:#b3ffda>The Necroslayer of the Death Knight
+    displayed-type: <gradient:#b3ffda:#78ffed:#b3ffda>Death Knight
+    attack-damage: 5.0
+    unbreakable: true
+    ability:
+      ability1:
+        type: CURSED_SEAL
+        mode: TIMER
+        timer: 10
+      ability2:
+        type: DEATH_STRIKE_ST
+        mode: LEFT_CLICK
+        damage: 3
+        cooldown: 0.3
+      ability3:
+        type: PHANTOM_CHARGE
+        mode: RIGHT_CLICK
+        damage: 4
+        cooldown: 2
+      ability4:
+        type: WRAITHBOUND_CHAINS
+        mode: SNEAK
+        damage: 4
+        skillcooldown: 5
+      ability5:
+        type: SOUL_BARRIER
+        mode: TIMER
+        timer: 10
+        duration: 9
+        skillcooldown: 11
+      ability6:
+        type: NECROTIC_WHIRLWIND
+        mode: SHIFT_RIGHT_CLICK
+        damage: 3
+        heal: 2
+        cooldown: 4
+      ability7:
+        type: DEATH_SENTENCE
+        mode: SHIFT_LEFT_CLICK
+        damage: 4
+        cooldown: 4
+    disable-attack-passive: true
+    attack-speed: 1.0
+ROGUE_DUALDAGGERS:
+  base:
+    material: STONE_SWORD
+    custom-model-data: 4587
+    name: <gradient:#e0f0f0:#8eb1bc:#4e576d>Rogue Dualdaggers
+    lore:
+    - <gradient:#e0f0f0:#8eb1bc:#4e576d>The Dualldaggers of the Rogue Class
+    displayed-type: <gradient:#e0f0f0:#8eb1bc:#4e576d>Rogue
+    attack-damage: 5.0
+    unbreakable: true
+    ability:
+      ability1:
+        type: ROGUE_VICIOUS_CUTS
+        mode: TIMER
+        timer: 100
+      ability2:
+        type: ROGUE_SLICE_AND_DICE
+        mode: LEFT_CLICK
+        damage: 3
+        cooldown: 0.2
+      ability3:
+        type: ROGUE_CUTTHROAT_COMBO
+        mode: RIGHT_CLICK
+        damage: 7
+        cooldown: 0.1
+      ability4:
+        type: ROGUE_SMOKEBOMB
+        mode: SNEAK
+        damage: 6
+        cooldown: 0.01
+      ability5:
+        type: ROGUE_GRAPPLING_HOOK
+        mode: SHIFT_LEFT_CLICK
+        damage: 8
+        cooldown: 2
+      ability6:
+        type: ROGUE_MARK_OF_DEATH
+        mode: SHIFT_RIGHT_CLICK
+        damage: 20
+        cooldown: 0.3
+    disable-attack-passive: true
+    attack-speed: 1.0
+DIDITSTORE_SOULPIERCER:
+  base:
+    material: NETHERITE_SWORD
+    custom-model-data: 222300.0
+    ability:
+      ability1:
+        type: SOULPIERCER_SOUL_SLASH
+        mode: LEFT_CLICK
+        cooldown: 0.5
+      ability2:
+        type: SOULPIERCER_SOUL_DEVOUER
+        mode: KILL_ENTITY
+        cooldown: 0.0
+      ability3:
+        type: SOULPIERCER_SOUL_STAB
+        mode: RIGHT_CLICK
+        cooldown: 2.0
+      ability4:
+        type: SOULPIERCER_SOULS_PIERCER
+        mode: SHIFT_RIGHT_CLICK
+        cooldown: 5.0
+      ability5:
+        type: SOULPIERCER_SOUL_LEAP
+        mode: SHIFT_LEFT_CLICK
+        cooldown: 5.0
+      ability6:
+        type: SOULPIERCER_SOUL_ESCAPE
+        mode: SNEAK
+        cooldown: 2.0
+    displayed-type: <#770AF8>ꜱ<#770AF8>ᴘ<#770AF8>ᴇ<#770AF8>ᴀ<#770AF8>ʀ
+    name: <#7A32CF>&lꜱ<#763ABD>&lᴏ<#7242AB>&lᴜ<#643A95>&lʟ<#55317E>&lᴘ<#5C3589>&lɪ<#643A95>&lᴇ<#6B3EA0>&lʀ<#7242AB>&lᴄ<#763ABD>&lᴇ<#7A32CF>&lʀ
+
+AWAKENED_ASSASSIN_DUSKBLADE:
+  base:
+    material: STONE_SWORD
+    custom-model-data: 2083.0
+    name: <gradient:#6a0000:#ff0202:#6a0000>Duskblade
+    lore:
+    - <gradient:#6a0000:#ff0202:#6a0000>The Duskblade of the Awakened Assassin
+    displayed-type: <gradient:#6a0000:#ff0202:#6a0000>Awakened Assassin
+    attack-damage: 5.0
+    unbreakable: true
+    ability:
+      ability1:
+        type: DEADLY_CALM
+        mode: TIMER
+        timer: 10
+      ability2:
+        type: LETHAL_COMBO
+        mode: LEFT_CLICK
+        damage: 3
+        cooldown: 0.2
+      ability3:
+        type: RAVAGING_DASH
+        mode: RIGHT_CLICK
+        damage: 4
+        cooldown: 2
+      ability4:
+        type: DEATH_BLOOM
+        mode: SNEAK
+        damage: 4
+        skillcooldown: 5
+      ability5:
+        type: SHADOWQUAKE
+        mode: TIMER
+        timer: 10
+        duration: 9
+        damage: 5
+        skillcooldown: 11
+      ability6:
+        type: CRIMSON_ARC
+        mode: SHIFT_RIGHT_CLICK
+        damage: 4
+        cooldown: 3
+      ability7:
+        type: LAST_DANCE
+        mode: SHIFT_LEFT_CLICK
+        damage: 2
+        cooldown: 12
+    disable-attack-passive: true
+    attack-speed: 1.0
+    
+#c2e71c936d493effd3763e056c8f1318
+
+# c2e71c936d493effd3763e056c8f1318
+CELESTIAL_SCYTHE_OF_ANTARES_EVO:
+  base:
+    material: STICK
+    custom-model-data: 200000.0
+    name: <gradient:#4b9dc4:#89defd:#4b9dc4>ᴄᴇʟᴇsᴛɪᴀʟ sᴄʏᴛʜᴇ ᴏꜰ ᴀɴᴛᴀʀᴇs
+    displayed-type: '&bᴀɴɢᴇʟ ᴏꜰ ʜᴏɴᴏʀ'
+    disable-droping: true
+    disable-enchanting: true
+    unbreakable: true
+    disable-death-drop: true
+    ability:
+      ability1:
+        type: GRAPH_SLASH_EVO
+        mode: LEFT_CLICK
+        cooldown: 0.5
+      ability4:
+        type: ESOTERIC_DASH_EVO
+        mode: RIGHT_CLICK
+        cooldown: 8.0
+      ability2:
+        type: AETHER_STRIKE_EVO
+        mode: SNEAK
+      ability3:
+        type: LIGHT_FLAME_ANTARES
+        mode: SHIFT_RIGHT_CLICK
+        cooldown: 30.0
+      ability5:
+        type: HEAVEN_JUDGEMENT_EVO
+        mode: SHIFT_LEFT_CLICK
+        cooldown: 35.0
+    attack-speed: 1.0
+    attack-damage: 5.0
+RIGHTEOUSNESS:
+  base:
+    material: STONE_SWORD
+    name: §x§F§F§E§E§0§0ʟ§x§F§F§F§0§1§7ɪ§x§F§F§F§1§2§Eɢ§x§F§F§F§3§4§6ʜ§x§F§F§F§4§5§Dᴛ§x§F§F§F§6§7§4ʙ§x§F§F§F§7§8§Bʀ§x§F§F§F§9§A§2ɪ§x§F§F§F§A§B§9ɴ§x§F§F§F§C§D§1ɢ§x§F§F§F§D§E§8ᴇ§x§F§F§F§F§F§Fʀ
+      §x§F§F§F§F§F§Fʀ§x§F§F§F§E§E§Bᴀ§x§F§F§F§E§D§8ᴅ§x§F§F§F§D§C§4ɪ§x§F§F§F§D§B§1ᴀ§x§F§F§F§C§9§Dɴ§x§F§F§F§C§8§9ᴛ
+      §x§F§F§F§B§6§2s§x§F§F§F§A§4§Eᴇ§x§F§F§F§A§3§Bʀ§x§F§F§F§9§2§7ᴀ§x§F§F§F§9§1§4ᴘ§x§F§F§F§8§0§0ʜ
+    attack-damage: 11.0
+    skill-damage: 0.0
+    unbreakable: true
+    ability:
+      ability1:
+        type: SWORD_SLASH
+        mode: LEFT_CLICK
+      ability2:
+        type: DEATH_LANDING
+        mode: SHIFT_LEFT_CLICK
+        damage: 10.0
+        cooldown: 30.0
+      ability3:
+        type: CROSS_BLADE
+        mode: RIGHT_CLICK
+        cooldown: 15.0
+      ability4:
+        type: BLADE_STORM
+        mode: SHIFT_RIGHT_CLICK
+        damage: 20.0
+        cooldown: 30.0
+    disable-attack-passive: true
+    attack-speed: 1.6
+    cooldown-reduction: 0.2
+    custom-model-data: 551001.0
+    lore:
+    - §x§F§F§E§E§0§0ʟ§x§F§F§F§0§1§7ɪ§x§F§F§F§1§2§Eɢ§x§F§F§F§3§4§6ʜ§x§F§F§F§4§5§Dᴛ§x§F§F§F§6§7§4ʙ§x§F§F§F§7§8§Bʀ§x§F§F§F§9§A§2ɪ§x§F§F§F§A§B§9ɴ§x§F§F§F§C§D§1ɢ§x§F§F§F§D§E§8ᴇ§x§F§F§F§F§F§Fʀ
+      §x§F§F§F§F§F§Fʀ§x§F§F§F§E§E§Bᴀ§x§F§F§F§E§D§8ᴅ§x§F§F§F§D§C§4ɪ§x§F§F§F§D§B§1ᴀ§x§F§F§F§C§9§Dɴ§x§F§F§F§C§8§9ᴛ
+      §x§F§F§F§B§6§2s§x§F§F§F§A§4§Eᴇ§x§F§F§F§A§3§Bʀ§x§F§F§F§9§2§7ᴀ§x§F§F§F§9§1§4ᴘ§x§F§F§F§8§0§0ʜ
+    displayed-type: §x§F§F§E§E§0§0ᴀ§x§F§A§E§F§4§Eɴ§x§F§6§F§0§9§Bɢ§x§F§1§F§1§E§9ᴇ§x§F§3§F§1§C§Cʟ
+      §x§F§6§F§0§9§2ᴏ§x§F§8§F§0§7§5ꜰ §x§F§C§E§F§3§Aʀ§x§F§D§E§E§1§Dɪ§x§F§F§E§E§0§0ɢ§x§F§F§E§F§0§0ʜ§x§F§F§F§0§0§0ᴛ§x§F§F§F§1§0§0ᴇ§x§F§F§F§2§0§0ᴏ§x§F§F§F§3§0§0ᴜ§x§F§F§F§4§0§0s§x§F§F§F§5§0§0ɴ§x§F§F§F§6§0§0ᴇ§x§F§F§F§7§0§0s§x§F§F§F§8§0§0
+MonkeyGod_Ruyi:
+  base:
+    material: NETHERITE_SWORD
+    custom-model-data: 73003
+    name: <gradient:#ff4500:#ffd700:#ff4500>Monkey God Wukong's Ruyi
+    lore:
+    - <gradient:#ff4500:#ffd700:#ff4500>The Ruyi of the Monkey God Wukong
+    attack-damage: 13.0
+    unbreakable: true
+    ability:
+      ability1:
+        type: Ruyi_Strike
+        mode: LEFT_CLICK
+        damage: 4
+        cooldown: 0.3
+      ability2:
+        type: Ruyi_Uppercut
+        mode: RIGHT_CLICK
+        damage: 4
+        cooldown: 1
+        duration: 3
+      ability3:
+        type: Clone_Nymbus
+        mode: SNEAK
+        damage: 4
+        cooldown: 1
+        duration: 4
+      ability4:
+        type: Ruyi_Smash
+        mode: SHIFT_RIGHT_CLICK
+        damage: 4
+        cooldown: 1
+      ability5:
+        type: Monkey_Mirage
+        mode: DAMAGED
+      ability6:
+        type: Ruyi_Spin
+        mode: TIMER
+        damage: 4
+        timer: 10
+      ability7:
+        damage: 4
+        type: Golden_Ruyi_Smash
+        mode: SHIFT_LEFT_CLICK
+        cooldown: 5
+    disable-attack-passive: true
+    attack-speed: 1.0
+DOOMBRINGER_GREATSWORD:
+  base:
+    material: STICK
+    custom-model-data: 2
+    ability:
+      ability1:
+        type: SATAN_STRIKE
+        mode: LEFT_CLICK
+        cooldown: 0.5
+      ability2:
+        type: WRATH
+        cooldown: 12.0
+        mode: RIGHT_CLICK
+      ability3:
+        type: PERMAFLAME_GREATSWORD
+        mode: SHIFT_LEFT_CLICK
+        cooldown: 30.0
+      ability4:
+        type: PACT_OF_SATAN
+        mode: SHIFT_RIGHT_CLICK
+        cooldown: 30.0
+      ability5:
+        type: SATAN
+        mode: TIMER
+        cooldown: 10.0
+        duration: 5.0
+      ability6:
+        type: WRATH_OF_SATAN
+        mode: SNEAK
+    attack-damage: 13.0
+    attack-speed: 0.0
+    unbreakable: true
+    item-particles:
+      particle: LAVA
+      type: OFFSET
+      amount: 3.0
+    movement-speed: -0.003
+    lore:
+    - Senjata yang memiliki kekuatan
+    - kemarahan dan hasrat dosa manusia
+    - yang terkumpul dan menjadi satu
+    - membentuk senjata kutukan
+    - yang memiliki kekuatan dosa besar &cAmarah
+    displayed-type: '&csɪɴs ᴏғ ᴡʀᴀᴛʜ'
+    name: <gradient:#FB0000:#FD7900:#FB0000>ᴅᴏᴏᴍʙʀɪɴɢᴇʀ ɢʀᴇᴀᴛsᴡᴏʀᴅ
+    disable-enchanting: true
+    disable-death-drop: true
+    disable-attack-passive: true
+    disable-droping: true
+
+AWAKENED_STAGE:
+  base:
+    material: DIAMOND_HOE
+    custom-model-data: 10050.0
+    name: <gradient:#10141e:#afe4a4:#10141e>ᴀᴠᴀʀɪᴄᴇ sᴄʏᴛʜᴇ[ᴀᴡᴀᴋᴇɴᴇᴅ sᴛᴀɢᴇ]
+    displayed-type: <gradient:#10141e:#afe4a4:#10141e>sɪɴ ᴏғ ɢʀᴇᴇᴅ
+    attack-damage: 5.0
+    unbreakable: true
+    ability:
+      ability1:
+        type: SOUL_SLICE
+        mode: LEFT_CLICK
+        damage: 3
+        cooldown: 0
+      ability2:
+        type: SOUL_SLICE
+        mode: ATTACK
+        damage: 3
+        cooldown: 0
+      ability3:
+        type: DEATH_SPIN
+        mode: RIGHT_CLICK
+        damage: 4
+        cooldown: 2
+      ability4:
+        type: REAPING_CLAW
+        mode: SNEAK
+        damage: 3
+      ability6:
+        type: SOUL_COLLECTOR
+        mode: TIMER
+        timer: 20
+      ability7:
+        type: SOUL_SCYTHE
+        mode: TIMER
+        timer: 10
+        damage: 5
+        heal: 4
+        cooldown: 2
+      ability5:
+        type: REAPER_LACERATION
+        mode: SHIFT_RIGHT_CLICK
+        cooldown: 20.0
+      ability8:
+        type: REAPER_FORBIDDEN_ART
+        mode: SHIFT_LEFT_CLICK
+        damage: 6
+        cooldown: 15
+    disable-attack-passive: true
+    attack-speed: 1.0
+    lore:
+    - Dosa ketamakan yang terkumpul
+    - menjadi satu dan berubah
+    - bentuk menjadi salah satu
+    - senjata kutukan.
+    - §
+    - Senjata yang tidak pernah
+    - merasa puas dan keegoisan
+    - tinggi!!. &2SIN OF GREED.
+    item-particles:
+      type: DOUBLE_RINGS
+      particle: SCULK_SOUL
+      radius: 1.5
+      y-offset: 0.4
+
+ENVY_CROSBOW_EVO:
+  base:
+    material: NETHERITE_SWORD
+    ability:
+      ability1:
+        type: DIMENSIONAL_HORIZON
+        mode: LEFT_CLICK
+      ability2:
+        type: SINGUALIRITY_ARROW
+        mode: RIGHT_CLICK
+        cooldown: 0.5
+      ability5:
+        type: SUMMON_THE_ABBYS
+        mode: SNEAK
+      ability6:
+        type: BLACKHOLE_BRUST
+        mode: TIMER
+        timer: 8.0
+      ability4:
+        type: GRAVITATION_BIND
+        mode: SHIFT_RIGHT_CLICK
+        cooldown: 45.0
+      ability3:
+        type: VOID_SINGUALIRITY_SHOT
+        mode: SHIFT_LEFT_CLICK
+        cooldown: 45.0
+    custom-model-data: 9011.0
+    name: '&7ᴄʀᴏssʙᴏᴡ ᴏғ ᴇɴᴠɪᴏᴜs ᴡʜɪsᴘᴇʀ (ᴇᴠᴏʟᴜᴛɪᴏɴ ꜱᴛᴀɢᴇ)'
+    disable-repairing: true
+    disable-enchanting: true
+    disable-smithing: true
+    disable-smelting: true
+    disable-crafting: true
+    disable-interaction: true
+    displayed-type: '&8sin of envy'
+
+ARCHMAGE_STAFF_SHINY:
+  base:
+    material: STONE_SWORD
+    custom-model-data: 2044.0
+    name: '&bѕᴏᴍɴᴜѕ &dᴀᴇᴛᴇʀɴᴀᴍ &bѕᴛᴀꜰꜰ (ᴇᴠᴏʟᴜᴛɪᴏɴ ѕᴛᴀɢᴇ)'
+    displayed-type: '&bѕɪɴ ᴏꜰ ѕʟᴏᴛʜ'
+    unbreakable: true
+    ability:
+      ability1:
+        type: ARCANE_SLASH
+        mode: LEFT_CLICK
+        damage: 3
+        cooldown: 0.4
+      ability2:
+        type: CHAOS_METEOR
+        mode: SHIFT_RIGHT_CLICK
+        cooldown: 5.0
+        duration: 8.0
+      ability3:
+        type: FROZEN_FIELD
+        mode: RIGHT_CLICK
+        cooldown: 2.0
+        duration: 6.0
+      ability4:
+        type: DEAFENING_BLAST
+        mode: SNEAK
+      ability5:
+        type: TORNADO
+        mode: TIMER
+        timer: 5.0
+      ability6:
+        type: MAJESTIC_THUNDER_STRIKE
+        mode: SHIFT_LEFT_CLICK
+        cooldown: 7.0
+    disable-attack-passive: true
+
+LIGHTBRINGER_ANDRARPG:
+  base:
+    material: STICK
+    custom-model-data: 111.0
+    name: <gradient:#401854:#804f99:#401854>ʟɪɢʜᴛʙʀɪɴɢᴇʀ ꜰʟᴀᴍɪɴɢ sᴡᴏʀᴅ
+    lore:
+    - Bagian dari &6cahaya &fyang
+    - jatuh ke lerung neraka.
+    - Salah satu dari pangeran dosa
+    - dan yang paling angkuh diantara
+    - mereka semua.
+    displayed-type: '&5sɪɴ ᴏғ ᴘʀɪᴅᴇ'
+    ability:
+      ability1:
+        type: BLACK_SLASH
+        mode: LEFT_CLICK
+      ability2:
+        type: SHADOW_CHARGE
+        mode: RIGHT_CLICK
+      ability3:
+        type: DRAGON_BREATH
+        mode: SHIFT_RIGHT_CLICK
+      ability4:
+        type: MAGICAL_BLADES
+        mode: SNEAK
+      ability5:
+        type: DRAGONBORN
+        mode: SHIFT_LEFT_CLICK
+      ability6:
+        type: DRAGON_ZONE
+        mode: SNEAK
+    disable-enchanting: true
+    disable-death-drop: true
+    item-particles:
+      particle: REDSTONE
+      type: HELIX
+      color:
+        red: 150
+        green: 50
+        blue: 200
+      radius: 0.5
+      height: 0.6
+    disable-droping: true
+    unbreakable: true
+LUST:
+  base:
+    material: STICK
+    custom-model-data: 900811.0
+    ability:
+      ability1:
+        type: LIGHTNING_STRIKE
+        mode: LEFT_CLICK
+        cooldown: 0.5
+      ability3:
+        type: GARDEN_OF_AVALON
+        mode: RIGHT_CLICK
+        cooldown: 5.0
+      ability2:
+        type: TOWER_FORM
+        mode: SHIFT_RIGHT_CLICK
+        cooldown: 5.0
+      ability4:
+        type: FACE_OF_DESIRE
+        mode: SNEAK
+        cooldown: 10.0
+      ability5:
+        type: DEMON_ASCENSION
+        mode: SHIFT_LEFT_CLICK
+        cooldown: 10.0
+    name: '&dᴅᴇsᴘᴀɪʀ ᴅᴇʟɪɢʜᴛ ʜᴀᴍᴍᴇʀ ( ᴇᴠᴏʟᴜᴛɪᴏɴ sᴛᴀɢᴇ )'
+GLUTTONY_EVO:
+  base:
+    material: DIAMOND_SWORD
+    custom-model-data: 2037.0
+    ability:
+      ability1:
+        type: BLADE_SLASH_EVO
+        mode: LEFT_CLICK
+      ability2:
+        type: DEATH_CHARGE
+        mode: RIGHT_CLICK
+        cooldown: 11.0
+      ability4:
+        type: SOUL_SURGE
+        mode: SHIFT_RIGHT_CLICK
+        cooldown: 10.0
+    name: <gradient:#89CFF0:#7DF9FF:#89CFF0>ᴅᴀɢɢᴇʀ ᴏꜰ ʀᴀᴠᴇɴᴏᴜꜱ ᴇᴠᴏ
+
+

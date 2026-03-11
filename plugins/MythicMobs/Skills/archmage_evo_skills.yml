@@ -1,0 +1,331 @@
+Chaos_Meteor:
+  Cooldown: 5
+  Skills:
+  - orbital{bulletType=MOB;mob=Chaos_Meteor_Circle;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=225;oy=-0.6;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0} @self
+  - potion{type=SLOW;duration=225;level=1;hasParticles=false} @self
+  - effect:sound{s=archmage_sounds:samus.archmage_magic_circle;volume=1;pitch=1} @self
+  - effect:sound{s=archmage_sounds:samus.meteor_fall;volume=1;pitch="random(0.8, 1.1)";repeat=10;repeatinterval=20} @self
+  - randomskill{skills=Meteor_Chaos_M1,Meteor_Chaos_M2,Meteor_Chaos_M3,Meteor_Chaos_M4,Meteor_Chaos_M5,Meteor_Chaos_M6;delay=20;repeat=10;repeatinterval=20}
+
+Meteor_Chaos_M1:
+  Cooldown: 1
+  Skills:
+  - projectile{bulletType=MOB;mob=Meteor_Storm_Meteor;onEnd=Meteor_Chaos_Meteor_HIT;v=14;i=1;hR=1;vR=1;mr=50;hnp=true;hO=25;sE=false;sB=true;hs=false;hfs=0;sfo=-7;syo=8;tyo=-2;sso=5} @Forward{f=5;y=0}
+  
+Meteor_Chaos_M2:
+  Cooldown: 1
+  Skills:
+  - projectile{bulletType=MOB;mob=Meteor_Storm_Meteor;onEnd=Meteor_Chaos_Meteor_HIT;v=14;i=1;hR=1;vR=1;mr=50;hnp=true;hO=5;sE=false;sB=true;hs=false;hfs=0;sfo=-5;syo=8;tyo=2;sso=1} @Forward{f=5;y=0}
+  
+Meteor_Chaos_M3:
+  Cooldown: 1
+  Skills:
+  - projectile{bulletType=MOB;mob=Meteor_Storm_Meteor;onEnd=Meteor_Chaos_Meteor_HIT;v=14;i=1;hR=1;vR=1;mr=50;hnp=true;hO=-15;sE=false;sB=true;hs=false;hfs=0;sfo=-7;syo=7;tyo=3;sso=-3} @Forward{f=5;y=0}
+  
+Meteor_Chaos_M4:
+  Cooldown: 1
+  Skills:
+  - projectile{bulletType=MOB;mob=Meteor_Storm_Meteor;onEnd=Meteor_Chaos_Meteor_HIT;v=14;i=1;hR=1;vR=1;mr=50;hnp=true;hO=-20;sE=false;sB=true;hs=false;hfs=0;sfo=-5;syo=6;tyo=-2;sso=-4} @Forward{f=5;y=0}
+  
+Meteor_Chaos_M5:
+  Cooldown: 1
+  Skills:
+  - projectile{bulletType=MOB;mob=Meteor_Storm_Meteor;onEnd=Meteor_Chaos_Meteor_HIT;v=14;i=1;hR=1;vR=1;mr=50;hnp=true;hO=-25;sE=false;sB=true;hs=false;hfs=0;sfo=-8;syo=7;tyo=1;sso=-5} @Forward{f=5;y=0}
+  
+Meteor_Chaos_M6:
+  Cooldown: 1
+  Skills:
+  - projectile{bulletType=MOB;mob=Meteor_Storm_Meteor;onEnd=Meteor_Chaos_Meteor_HIT;v=14;i=1;hR=1;vR=1;mr=50;hnp=true;hO=20;sE=false;sB=true;hs=false;hfs=0;sfo=-7;syo=8;tyo=-2;sso=4} @Forward{f=5;y=0}
+  
+Meteor_Storm_Tick:
+  Skills:
+  - effect:particles{particle=flame;amount=4;hS=0.25;vS=0.25;y=1;speed=0.01;forwardOffset=0;sideOffset=0} @origin
+  - effect:particles{particle=campfire_cosy_smoke;amount=1;hS=0.25;vS=0.25;y=1;speed=0.01;forwardOffset=0;sideOffset=0} @origin
+
+Meteor_Chaos_Meteor_HIT:
+  Skills:
+  - effect:sound{s=archmage_sounds:samus.meteor_explosion;volume=1;pitch="random(0.8, 1.1)"} @self
+  - effect:sound{s=entity.generic.explode;volume=0.7;pitch=0.4} @self
+  - summon{type=Meteor_Storm_Explosion;amount=1;radius=0;yRadius=0;onSurface=true} @origin{y=-0.7}
+  - summon{type=Meteor_Impact;amount=1;radius=0;yRadius=0;onSurface=true} @origin
+  - effect:blockmask{m=magma_block;r=4;d=30}
+  - skill{s=Meteor_Chaos_Meteor_HIT_D} @EntitiesNearOrigin{r=6}
+  
+Meteor_Chaos_Meteor_HIT_D:
+  TargetConditions:
+  - mmoCanTarget{interaction=OFFENSE_ACTION} true
+  Skills:
+  - damage{a=35;pkb=false;hnp=true;hp=true}
+  
+Frozen_Field:
+  Conditions:
+  - crouching false
+  Cooldown: 2
+  Skills:
+  - summon{type=Evo_Arcane_Circle;amount=1;radius=0;yRadius=0;onSurface=true} @self
+  - summon{type=Frozen_Impact_3;amount=1;radius=0;yRadius=;onSurface=true} @self{y=5}
+  - skill{s=Frozen_Field_PRO;repeat=10;repeatInterval=20}
+  - effect:particlering{particle=end_rod;radius=5;points=50;amount=1;hS=0;vS=0;y=2;repeat=10;repeatinterval=20} @origin
+  - effect:particlering{particle=end_rod;radius=1;points=10;amount=1;hS=0;vS=0;y=0.1} @self
+
+  - delay 1
+  - effect:particlering{particle=redstone;color=#000000;radius=5;points=80;amount=1;hS=0;vS=0;y=0.1} @self
+
+  - delay 1
+  - effect:particlering{particle=end_rod;radius=6;points=100;amount=1;hS=0;vS=0;y=0.1} @self
+
+  - delay 1
+  - effect:particlering{particle=redstone;color=#000000;radius=7;points=120;amount=1;hS=0;vS=0;y=0.1} @self
+
+  - delay 1
+  - effect:particlering{particle=end_rod;radius=8;points=140;amount=1;hS=0;vS=0;y=0.1} @self
+
+  - delay 1
+  - effect:particlering{particle=redstone;color=#000000;radius=9;points=160;amount=1;hS=0;vS=0;y=0.1} @self
+
+  - delay 1
+  - effect:particlering{particle=end_rod;radius=10;points=180;amount=1;hS=0;vS=0;y=0.1} @self
+
+  - delay 1
+  - effect:particlering{particle=redstone;color=#000000;radius=11;points=200;amount=1;hS=0;vS=0;y=0.1} @self
+  
+Frozen_Field_PRO:
+  Cooldown: 1
+  Skills:
+  - projectile{fromorigin=true;origin=@origin;bulletType=MOB;mob=Frozen_Snow;vO=-5;onEnd=Frozen_END1;onHit=Frozen_HIT_D;v=20;i=1;hR=1;vR=1;mr=25;hnp=true;hO=0;sE=false;sB=true;hs=false;hfs=0;syo=6;tyo=0;sfo=-8;sso=7} @Forward{f=0;y=0}
+  - delay 20
+  - projectile{fromorigin=true;origin=@origin;bulletType=MOB;mob=Frozen_Snow;vO=-5;onEnd=Frozen_END1;onHit=Frozen_HIT_D;v=20;i=1;hR=1;vR=1;mr=25;hnp=true;hO=0;sE=false;sB=true;hs=false;hfs=0;syo=6;tyo=0;sfo=8;sso=6} @Forward{f=0;y=0}
+  - delay 10
+  - projectile{fromorigin=true;origin=@origin;bulletType=MOB;mob=Frozen_Snow;vO=-5;onEnd=Frozen_END1;onHit=Frozen_HIT_D;v=20;i=1;hR=1;vR=1;mr=25;hnp=true;hO=0;sE=false;sB=true;hs=false;hfs=0;syo=6;tyo=0;sfo=-8;sso=3} @Forward{f=0;y=0}
+  - delay 20
+  - projectile{fromorigin=true;origin=@origin;bulletType=MOB;mob=Frozen_Snow;vO=-5;onEnd=Frozen_END2;onHit=Frozen_HIT_D;v=20;i=1;hR=1;vR=1;mr=25;hnp=true;hO=0;sE=false;sB=true;hs=false;hfs=0;syo=6;tyo=0;sso=8;sfo=2} @Forward{f=0;y=0}
+  - delay 10
+  - projectile{fromorigin=true;origin=@origin;bulletType=MOB;mob=Frozen_Snow;vO=-5;onEnd=Frozen_END3;onHit=Frozen_HIT_D;v=20;i=1;hR=1;vR=1;mr=25;hnp=true;hO=0;sE=false;sB=true;hs=false;hfs=0;syo=6;tyo=0;sso=-8;sfo=4} @Forward{f=0;y=0}
+  - delay 20
+  - projectile{fromorigin=true;origin=@origin;bulletType=MOB;mob=Frozen_Snow;vO=-5;onEnd=Frozen_END1;onHit=Frozen_HIT_D;v=20;i=1;hR=1;vR=1;mr=25;hnp=true;hO=0;sE=false;sB=true;hs=false;hfs=0;syo=6;tyo=0;sfo=-8;sso=-5} @Forward{f=0;y=0}
+  - delay 10
+  - projectile{fromorigin=true;origin=@origin;bulletType=MOB;mob=Frozen_Snow;vO=-5;onEnd=Frozen_END1;onHit=Frozen_HIT_D;v=20;i=1;hR=1;vR=1;mr=25;hnp=true;hO=0;sE=false;sB=true;hs=false;hfs=0;syo=6;tyo=0;sfo=8;sso=-4} @Forward{f=0;y=0}
+  - delay 20
+  - projectile{fromorigin=true;origin=@origin;bulletType=MOB;mob=Frozen_Snow;vO=-5;onEnd=Frozen_END1;onHit=Frozen_HIT_D;v=20;i=1;hR=1;vR=1;mr=25;hnp=true;hO=0;sE=false;sB=true;hs=false;hfs=0;syo=6;tyo=0;sfo=-8;sso=-6} @Forward{f=0;y=0}
+  - delay 10
+  - projectile{fromorigin=true;origin=@origin;bulletType=MOB;mob=Frozen_Snow;vO=-5;onEnd=Frozen_END2;onHit=Frozen_HIT_D;v=20;i=1;hR=1;vR=1;mr=25;hnp=true;hO=0;sE=false;sB=true;hs=false;hfs=0;syo=6;tyo=0;sso=8;sfo=-2} @Forward{f=0;y=0}
+  
+  
+Frozen_HIT_D:
+  Skills:
+  - skill{s=Frozen_HIT} @EntitiesNearOrigin{r=8}
+  
+Frozen_HIT:
+  TargetConditions:
+  - entitytype{t=ARMOR_STAND} false
+  - mmoCanTarget{interaction=OFFENSE_ACTION} true
+  Skills:
+  - damage{a=30;pkb=true}
+  - potion{type=SLOW;duration=80;level=2;hasParticles=false}
+  - orbital{r=0.65;onTick=Frozen_HIT_TICK;points=16;interval=1;duration=80;oy=0.1}
+
+Frozen_HIT_TICK:
+  Skills:
+  - effect:particles{p=redstone;color=#99dfff;amount=2;speed=0;hS=0;vS=0} @origin
+  
+Frozen_END1:
+  Skills:
+  - summon{type=Frozen_Rock;amount=1;radius=0;yRadius=0;onSurface=true} @origin{y=0}
+  - summon{type=Frozen_Impact_1;amount=1;radius=0;yRadius=0;onSurface=true} @origin{y=0}
+  - effect:sound{s=minecraft:block.amethyst_block.break;volume=1;pitch="random(0.8, 1.1)"} @self
+  - effect:sound{s=minecraft:block.amethyst_block.hit;volume=1;pitch="random(0.8, 1.1) "} @self
+  
+Frozen_END2:
+  Skills:
+  - summon{type=Frozen_Rock;amount=1;radius=0;yRadius=0;onSurface=true} @origin{y=0}
+  - summon{type=Frozen_Impact_1;amount=1;radius0;yRadius=0;onSurface=true} @origin{y=0}
+  - effect:sound{s=minecraft:block.amethyst_block.break;volume=1;pitch="random(0.8, 1.1)"} @self
+  - effect:sound{s=minecraft:block.amethyst_block.hit;volume=1;pitch="random(0.8, 1.1) "} @self
+  
+Frozen_END3:
+  Skills:
+  - summon{type=Frozen_Rock;amount=1;radius=0;yRadius=0;onSurface=true} @origin{y=0}
+  - summon{type=Frozen_Impact_1;amount=1;radius=0;yRadius=0;onSurface=true} @origin{y=0}
+  - effect:sound{s=minecraft:block.amethyst_block.break;volume=1;pitch="random(0.8, 1.1)"} @self
+  - effect:sound{s=minecraft:block.amethyst_block.hit;volume=1;pitch="random(0.8, 1.1) "} @self
+  
+frozen_fx:
+  Skills:
+  - effect:particles{particle=snowflake;amount=12;hS=0.2;vS=0.2;y=0;speed=0;forwardOffset=0;sideOffset=0;repeat=7;repeatinterval=5}
+
+Tornado:
+  Cooldown: 5
+  Conditions:
+  - crouching castinstead Tornado_STACK
+  Skills:
+  - auraremove{aura=Tornado_STACK} @self
+  
+Tornado_STACK:
+  Conditions:
+  - hasaurastacks{auraName=Tornado_STACK;stacks=2} castinstead Tornado_Skill
+  Skills:
+  - Aura{auraName=Tornado_STACK;duration=10;maxStacks=2} @self
+
+Tornado_Skill:
+  Skills:
+  - projectile{oH=Tornado_HIT;bulletType=MOB;mob=Tornado_Mob;g=0;v=28;i=1;hR=2.5;vR=1;mr=25;hnp=true;hO=0;vO=0;sE=false;sB=true;hs=false;hfs=0;sfo=1;syo=1;tyo=1.5} @Forward{f=15;y=0;lockpitch=true};
+  - effect:particlering{particle=end_rod;radius=1;points=10;amount=1;hS=0;vS=0;y=0.1} @self
+
+  - delay 1
+  - effect:particlering{particle=redstone;color=#000000;radius=5;points=80;amount=1;hS=0;vS=0;y=0.1} @self
+
+  - delay 1
+  - effect:particlering{particle=redstone;color=#5D0079;radius=3;points=100;amount=1;hS=0;vS=0;y=0.1} @self
+
+  - delay 1
+  - effect:particlering{particle=redstone;color=#000000;radius=7;points=120;amount=1;hS=0;vS=0;y=0.1} @self
+
+  - delay 1
+  - effect:particlering{particle=redstone;color=#5D0079;radius=5;points=140;amount=1;hS=0;vS=0;y=0.1} @self
+
+  - delay 1
+  - effect:particlering{particle=redstone;color=#000000;radius=9;points=160;amount=1;hS=0;vS=0;y=0.1} @self
+
+  - delay 1
+  - effect:particlering{particle=redstone;color=#5D0079;radius=7;points=180;amount=1;hS=0;vS=0;y=0.1} @self
+
+  - delay 1
+  - effect:particlering{particle=redstone;color=#000000;radius=9;points=200;amount=1;hS=0;vS=0;y=0.1} @self
+
+Tornado_HIT:
+  TargetConditions:
+  - owner{} false
+  Skills:
+  - damage{a=45} @EntitiesNearOrigin{r=5}
+  - throw{velocity=0;velocityY=10} @EntitiesNearOrigin{r=5}
+  - effect:particles{particle=cloud;amount=10;hS=0;vS=0;speed=0.2} @origin
+  
+Deafening_Blast:
+  Conditions:
+  - hasaurastacks{auraName=Deafening_Blast_Aura} castinstead Deafening_Blast_Skill
+  Skills:
+  - Aura{auraName=Deafening_Blast_Aura;interval=1;duration=30} @self
+  
+Deafening_Blast_Skill:
+  Cooldown: 3
+  Skills:
+  - auraremove{aura=Deafening_Blast_Aura} @self
+  - projectile{oH=Deafening_Blast_HIT;bulletType=MOB;mob=Deafening_Blast_Mob;g=0;v=40;i=1;hR=2.5;vR=1;mr=20;hnp=true;hO=0;vO=0;sE=false;sB=true;hs=false;hfs=0;sfo=1;syo=1;tyo=1.5} @Forward{f=15;y=0;lockpitch=true}
+  - projectile{oH=Deafening_Blast_HIT;bulletType=MOB;mob=Deafening_Blast_Mob2;g=0;v=40;i=1;hR=2.5;vR=1;mr=-20;hnp=true;hO=0;vO=0;sE=false;sB=true;hs=false;hfs=0;sfo=1;syo=1;tyo=1.5} @Forward{f=-15;y=0;lockpitch=true};
+  - projectile{oH=Deafening_Blast_HIT;bulletType=MOB;mob=Deafening_Blast_Mob3;g=0;v=40;i=1;hR=2.5;vR=1;mr=20;hnp=true;hO=65;vO=0;sE=false;sB=true;hs=false;hfs=0;sfo=1;syo=1;tyo=1.5} @Forward{f=15;y=0;lockpitch=true};
+  - projectile{oH=Deafening_Blast_HIT;bulletType=MOB;mob=Deafening_Blast_Mob4;g=0;v=40;i=1;hR=2.5;vR=1;mr=20;hnp=true;hO=-65;vO=0;sE=false;sB=true;hs=false;hfs=0;sfo=1;syo=1;tyo=1.5} @Forward{f=15;y=0;lockpitch=true};
+  - projectile{oH=Deafening_Blast_HIT;bulletType=MOB;mob=Deafening_Blast_Mob6;g=0;v=40;i=1;hR=2.5;vR=1;mr=-20;hnp=true;hO=-135;vO=0;sE=false;sB=true;hs=false;hfs=0;sfo=1;syo=1;tyo=1.5} @Forward{f=15;y=0;lockpitch=true};
+  - projectile{oH=Deafening_Blast_HIT;bulletType=MOB;mob=Deafening_Blast_Mob5;g=0;v=40;i=1;hR=2.5;vR=1;mr=-20;hnp=true;hO=-235;vO=0;sE=false;sB=true;hs=false;hfs=0;sfo=1;syo=1;tyo=1.5} @Forward{f=15;y=0;lockpitch=true};
+  
+Deafening_Blast_HIT:
+  TargetConditions:
+  - owner{} false
+  Skills:
+  - damage{a=35} @EntitiesNearOrigin{r=5}
+  - throw{velocity=13;velocityY=3} @EntitiesNearOrigin{r=5}
+  - effect:particles{particle=cloud;amount=10;hS=0;vS=0;speed=0.2} @origin
+  
+Majestic_Thunder_Strike:
+  Skills:
+  - summon{type=Evo_Arcane_Circle_2;amount=1;radius=0;yRadius=0;onSurface=true} @self{y=1.5}
+  - effect:sound{s=archmage_sounds:samus.thunder_sky;volume=1;pitch=1} @self
+  - effect:sound{s=archmage_sounds:samus.archmage_magic_circle;volume=1;pitch=1} @self
+  - skill{s=Majestic_Devastation_PRO} @forward{y=-2}
+  - potion{type=SLOW;duration=60;level=0;hasParticles=false;delay=20} @self
+  - effect:particlering{particle=end_rod;radius=1;points=10;amount=1;hS=0;vS=0;y=0.1} @self
+  - effect:particlering{particle=redstone;color=#000000;radius=5;points=80;amount=1;hS=0;vS=0;y=0.1} @self
+  - effect:particlering{particle=end_rod;radius=6;points=100;amount=1;hS=0;vS=0;y=0.1} @self
+  - effect:particlering{particle=redstone;color=#000000;radius=7;points=120;amount=1;hS=0;vS=0;y=0.1} @self
+  - effect:particlering{particle=end_rod;radius=8;points=140;amount=1;hS=0;vS=0;y=0.1} @self
+  - effect:particlering{particle=redstone;color=#000000;radius=9;points=160;amount=1;hS=0;vS=0;y=0.1} @self
+  - effect:particlering{particle=end_rod;radius=10;points=180;amount=1;hS=0;vS=0;y=0.1} @self
+  - effect:particlering{particle=redstone;color=#000000;radius=11;points=200;amount=1;hS=0;vS=0;y=0.1} @self
+  - delay 120
+  - effect:sound{s=entity.ender_dragon.shoot;volume=1;pitch=0.6} @self
+  - onDamaged{auraName=landresist;d=20;cE=true} @self
+  - effect:sound{s=archmage_sounds:samus.meteor_explosion;volume=0.8;pitch=1} @self
+  - delay 3
+  - effect:sound{s=archmage_sounds:samus.arcane_thunder;volume=1;pitch=1;delay=3} @self
+  
+
+Majestic_Devastation_PRO:
+  Skills:
+  - effect:particlering{particle=redstone;color=#94fff1;radius=10;points=120;amount=1;hS=0;vS=0;y=2.5;repeat=30;repeatinterval=5} @origin
+  - effect:particlering{particle=redstone;color=#b43eff;radius=8;points=100;amount=1;hS=0;vS=0;y=3;repeat=30;repeatinterval=5} @origin
+  - effect:particlering{particle=redstone;color=#b43eff;radius=10;points=120;amount=1;hS=0;vS=0;y=2.5;repeat=30;repeatinterval=5} @origin
+  - effect:particlering{particle=redstone;color=#94fff1;radius=8;points=100;amount=1;hS=0;vS=0;y=3;repeat=30;repeatinterval=5} @origin
+  - skill{s=Majestic_Bolt_SKILL;repeat=35;repeatinterval=3} @RandomLocationsNearOrigin{a=2;r=9;s=1;minr=0}
+  - delay 115
+  - skill{s=Majestic_Thunder_Brown_SKILL;repeat=2;repeatinterval=1} @RandomLocationsNearOrigin{a=2;r=6;s=0;minr=0}
+ 
+Majestic_Thunder_Brown_SKILL:
+  Skills:
+  - effect:sound{s=archmage_sounds:samus.arcane_thunder;volume=0.3;pitch="random(0.8, 1.1)";delay=3}
+  - randomskill{skills=Arcane_Thunder_Brown_SUMMON_1,Arcane_Thunder_Brown_SUMMON_2,Arcane_Thunder_Brown_SUMMON_3}
+  - totem{md=2;c=1;oH=Arcane_Thunder_Brown_DAMAGE;hnp=true;hp=true;hR=2;vR=2;i=1}
+  
+Arcane_Thunder_Brown_SUMMON_1:
+  Skills:
+  - summon{type=Arcane_Thunder_Brown;amount=1;radius=0;yRadius=0;onSurface=true}
+  - summon{type=Meteor_Impact;amount=1;radius=0;yRadius=0;onSurface=true}
+  
+Arcane_Thunder_Brown_SUMMON_2:
+  Skills:
+  - summon{type=Arcane_Thunder_Brown;amount=1;radius=0;yRadius=0;onSurface=true}
+  - summon{type=Meteor_Impact;amount=1;radius=0;yRadius=0;onSurface=true}
+  
+Arcane_Thunder_Brown_SUMMON_3:
+  Skills:
+  - summon{type=Arcane_Thunder_Brown;amount=1;radius=0;yRadius=0;onSurface=true}
+  - summon{type=Meteor_Impact;amount=1;radius=0;yRadius=0;onSurface=true}
+  
+Majestic_Bolt_SKILL:
+  Skills:
+  - effect:sound{s=archmage_sounds:samus.arcane_bolt;volume=0.3;pitch="random(0.8, 1.1)";delay=3}
+  - randomskill{skills=Majestic_Bolt_SUMMON_1,Majestic_Bolt_SUMMON_2,Majestic_Bolt_SUMMON_3}
+  - totem{md=2;c=1;oH=Majestic_Bolt_DAMAGE;hnp=true;hp=true;hR=2;vR=2;i=1}
+  
+Majestic_Bolt_SUMMON_1:
+  Skills:
+  - summon{type=Arcane_Bolt_1;amount=1;radius=0;yRadius=-1;onSurface=true}
+  - summon{type=Frozen_Impact_1;amount=1;radius0;yRadius=0;onSurface=true}
+  
+Majestic_Bolt_SUMMON_2:
+  Skills:
+  - summon{type=Arcane_Bolt_2;amount=1;radius=0;yRadius=-1;onSurface=tru}
+  - summon{type=Frozen_Impact_1;amount=1;radius0;yRadius=0;onSurface=true}
+  
+Majestic_Bolt_SUMMON_3:
+  Skills:
+  - summon{type=Arcane_Bolt_3;amount=1;radius=0;yRadius=-1;onSurface=true}
+  - summon{type=Frozen_Impact_1;amount=1;radius0;yRadius=0;onSurface=true}
+  
+Majestic_Bolt_DAMAGE:
+  Skills:
+  - skill{s=Majestic_Bolt_DAMAGE_D;delay=4}
+  
+Majestic_Bolt_DAMAGE_D:
+  TargetConditions:
+  - entitytype{t=ARMOR_STAND} false
+  - mmoCanTarget{interaction=OFFENSE_ACTION} true
+  Skills:
+  - damage{a=40;pkb=false;hnp=true;hp=true}
+  - potion{type=SLOW;duration=15;level=50;hasParticles=false}
+  - orbital{r=0.5;onTick=Majestic_Bolt_DAMAGE_TICK;points=16;interval=1;duration=15;oy=2.5}
+
+Majestic_Bolt_DAMAGE_TICK:
+  Skills:
+  - effect:particles{p=crit;amount=2;speed=0;hS=0;vS=0} @origin
+  
+Arcane_Thunder_Brown_DAMAGE:
+  Skills:
+  - skill{s=Arcane_Thunder_Brown_DAMAGE_D;delay=4}
+  
+Arcane_Thunder_Brown_DAMAGE_D:
+  TargetConditions:
+  - entitytype{t=ARMOR_STAND} false
+  - mmoCanTarget{interaction=OFFENSE_ACTION} true
+  Skills:
+  - damage{a=65;pkb=false;hnp=true;hp=true}
+  - potion{type=SLOW;duration="<modifier.duration> * 20";level=50;hasParticles=false}
+  - orbital{r=0.5;onTick=Majestic_Bolt_DAMAGE_TICK;points=16;interval=1;duration="<modifier.duration> * 20";oy=2.5}

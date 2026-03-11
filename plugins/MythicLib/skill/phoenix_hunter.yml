@@ -1,0 +1,50 @@
+FLAMEBORN:
+    mythicmobs-skill-id: Flameborn
+    passive-type: TIMER
+
+BLAZING_FEATHERS:
+    mythicmobs-skill-id: Blazing_Feathers
+    modifiers:
+    - damage
+    - burnduration
+    - burndamage
+    
+ASHDANCE:
+    mythicmobs-skill-id: Ashdance
+    modifiers:
+    - damage
+    - burnduration
+    - burndamage
+
+FLAMEBURST_CONVERGENCE:
+    mythicmobs-skill-id: Flameburst_Convergence
+    modifiers:
+    - damage
+    - burnduration
+    - burndamage
+    - skillcooldown
+
+PHOENIX_TOTEM:
+    mythicmobs-skill-id: Phoenix_Totem
+    passive-type: TIMER
+    modifiers:
+    - damage
+    - burnduration
+    - burndamage
+    - skillcooldown
+    
+PYROCLASMIC_BARRAGE:
+    mythicmobs-skill-id: Pyroclasmic_Barrage
+    modifiers:
+    - damage
+    - burnduration
+    - burndamage
+    
+PHOENIX_REBIRTH:
+    mythicmobs-skill-id: Phoenix_Rebirth
+    modifiers:
+    - damage
+    - burnduration
+    - burndamage
+    - duration
+#U2T6lFdXdXa3QkSUhjRDlDdjxmT0ElaNp3Zq1EejRUTwElaRBDNOpGaOlVT5QXTx00TTNDO

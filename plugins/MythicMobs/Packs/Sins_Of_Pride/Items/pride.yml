@@ -1,0 +1,70 @@
+black_slash_1:
+  Id: paper
+  Display: "&6"
+  Model: 111
+  Hide:
+  - ATTRIBUTES
+
+black_slash_2:
+  Id: paper
+  Display: "&6"
+  Model: 112
+  Hide:
+  - ATTRIBUTES
+
+black_slash_3:
+  Id: paper
+  Display: "&6"
+  Model: 113
+  Hide:
+  - ATTRIBUTES
+
+black_slash_4:
+  Id: paper
+  Display: "&6"
+  Model: 114
+  Hide:
+  - ATTRIBUTES
+
+black_slash_5:
+  Id: paper
+  Display: "&6"
+  Model: 115
+  Hide:
+  - ATTRIBUTES
+
+black_slash_6:
+  Id: paper
+  Display: "&6"
+  Model: 116
+  Hide:
+  - ATTRIBUTES
+
+pride_breath:
+  Id: paper
+  Display: "&6"
+  Model: 119
+  Hide:
+  - ATTRIBUTES
+
+pride_wings:
+  Id: paper
+  Display: "&6"
+  Model: 117
+  Hide:
+  - ATTRIBUTES
+
+dragon_under_ground:
+  Id: paper
+  Display: "&6"
+  Model: 118
+  Hide:
+  - ATTRIBUTES
+
+ground_crack:
+  Id: paper
+  Display: "&6"
+  Model: 120
+  Hide:
+  - ATTRIBUTES
+

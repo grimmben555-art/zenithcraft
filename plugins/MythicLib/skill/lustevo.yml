@@ -1,0 +1,25 @@
+LIGHTNING_STRIKE:
+    mythicmobs-skill-id: Lightning_Strike
+    modifiers:
+    - heal
+    
+TOWER_FORM:
+    mythicmobs-skill-id: Tower_Form
+    modifiers:
+    - heal
+    
+GARDEN_OF_AVALON:
+    mythicmobs-skill-id: Garden_Of_Avalon
+    modifiers:
+    - heal
+    - damage
+   
+FACE_OF_DESIRE:
+    mythicmobs-skill-id: Face_Of_Desire
+    modifiers:
+    - damage
+    
+DEMON_ASCENSION:
+    mythicmobs-skill-id: Demon_Ascension
+    modifiers:
+    - duration

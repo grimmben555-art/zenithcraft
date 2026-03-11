@@ -1,0 +1,19 @@
+SWORD_SLASH:
+    mythicmobs-skill-id: Sword_Slash
+    modifiers:
+    - damage
+
+CROSS_BLADE:
+    mythicmobs-skill-id: Cross_Blade
+    modifiers:
+    - damage
+
+BLADE_STORM:
+    mythicmobs-skill-id: Blade_Strom
+    modifiers:
+    - damage
+
+DEATH_LANDING:
+    mythicmobs-skill-id: Death_Landing
+    modifiers:
+    - damage

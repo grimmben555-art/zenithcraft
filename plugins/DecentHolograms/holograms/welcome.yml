@@ -1,0 +1,32 @@
+location: lobby:-1.533:84.000:-14.275
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&b&lZENITH&f&lCRAFT'
+    height: 0.3
+  - content: '&fhallo, &a%player_name%'
+    height: 0.3
+  - content: '&fselamat datang di server &bZenith&fCraft'
+    height: 0.3
+  - content: '&fsilahkan untuk mengecek semua'
+    height: 0.3
+  - content: '&fnpc yang ada di server ini'
+    height: 0.3
+  - content: '&fsupaya tau featur featur yang ada di server ini'
+    height: 0.3
+  - content: '&fjika ingin ke world survival'
+    height: 0.3
+  - content: '&fbisa menggunakan commnads &a/warp &fatau &a/warpgui'
+    height: 0.3
+  - content: '&ftolong patuhi rules yang ada di server ini'
+    height: 0.3
+  - content: '&fcek rules ketik commnads &a/rules'
+    height: 0.3
+  - content: '&fjika ada bug silahkan hubungin admin yang ada'
+    height: 0.3
+  actions: {}

@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.113.95.80
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1773208738809
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1773209679187
+  login: 1773205482175
+money: '0'
+last-account-name: agelea_
+lastlocation:
+  world: 924bee31-62d6-4abb-8243-acee408f22f5
+  world-name: lobby
+  x: 3.300000011920929
+  y: 74.0
+  z: -85.69999998807907
+  yaw: -156.776123046875
+  pitch: 2.489447832107544
+logoutlocation:
+  world: 924bee31-62d6-4abb-8243-acee408f22f5
+  world-name: lobby
+  x: -8.592096053672476
+  y: 74.0
+  z: -43.65852174875948
+  yaw: -20.540069580078125
+  pitch: 14.153729438781738

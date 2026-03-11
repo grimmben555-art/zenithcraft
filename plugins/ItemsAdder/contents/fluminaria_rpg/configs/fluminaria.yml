@@ -1,0 +1,11 @@
+info:
+  namespace: fluminaria
+items:
+  fluminaria:
+    display_name: "fluminaria_sword"
+    permission: fluminaria
+    resource:
+      material: STICK
+      model_id: 88655
+      generate: false
+      model_path: fluminaria_model/model

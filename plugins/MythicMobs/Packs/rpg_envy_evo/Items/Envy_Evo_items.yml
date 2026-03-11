@@ -1,0 +1,52 @@
+######## created by Awan #########
+  
+
+dimensional_horizon_1:
+  Id: paper
+  Display: "&6"
+  Model: 61011
+  Hide:
+  - ATTRIBUTES
+  
+dimensional_horizon_2:
+  Id: paper
+  Display: "&6"
+  Model: 61021
+  Hide:
+  - ATTRIBUTES
+  
+dimensional_horizon_3:
+  Id: paper
+  Display: "&6"
+  Model: 61031
+  Hide:
+  - ATTRIBUTES
+
+dimensional_horizon_4:
+  Id: paper
+  Display: "&6"
+  Model: 61041
+  Hide:
+  - ATTRIBUTES
+  
+dimensional_horizon_5:
+  Id: paper
+  Display: "&6"
+  Model: 61051
+  Hide:
+  - ATTRIBUTES
+  
+dimensional_horizon_6:
+  Id: paper
+  Display: "&6"
+  Model: 61061
+  Hide:
+  - ATTRIBUTES
+
+dimensional_horizon_7:
+  Id: paper
+  Display: "&6"
+  Model: 61071
+  Hide:
+  - ATTRIBUTES
+  

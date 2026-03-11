@@ -1,0 +1,1 @@
+{"textures":{"0":"modelengine:entity/arcane_magic_circle"},"elements":[{"from":[-8.005001,8.0,-7.671667],"to":[23.671667,8.0,24.338333],"faces":{"up":{"uv":[5.125,7.0,3.4375,5.3125],"tintindex":0,"rotation":0,"texture":"#0"},"down":{"uv":[9.375,0.9375,6.3125,4.0],"tintindex":0,"rotation":0,"texture":"#0"}}}],"display":{"gui":{"rotation":[30,225,0]}}}

@@ -1,0 +1,290 @@
+
+
+
+Dragon_Slash_1:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=black_slash_1:0;delay=3} ~onSpawn
+  - equip{item=black_slash_2:0;delay=5} ~onSpawn
+  - equip{item=black_slash_3:0;delay=7} ~onSpawn
+  - equip{item=black_slash_4:0;delay=9} ~onSpawn
+  - equip{item=black_slash_5:0;delay=11} ~onSpawn
+  - equip{item=black_slash_6:0;delay=13} ~onSpawn
+  - remove{delay=15} @self ~onSpawn
+  
+Dragon_Slash_2:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,180
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=black_slash_1:0;delay=3} ~onSpawn
+  - equip{item=black_slash_2:0;delay=5} ~onSpawn
+  - equip{item=black_slash_3:0;delay=7} ~onSpawn
+  - equip{item=black_slash_4:0;delay=9} ~onSpawn
+  - equip{item=black_slash_5:0;delay=11} ~onSpawn
+  - equip{item=black_slash_6:0;delay=13} ~onSpawn
+  - remove{delay=15} @self ~onSpawn
+  
+Dragon_Slash_3:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,25
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=black_slash_1:0;delay=3} ~onSpawn
+  - equip{item=black_slash_2:0;delay=5} ~onSpawn
+  - equip{item=black_slash_3:0;delay=7} ~onSpawn
+  - equip{item=black_slash_4:0;delay=9} ~onSpawn
+  - equip{item=black_slash_5:0;delay=11} ~onSpawn
+  - equip{item=black_slash_6:0;delay=13} ~onSpawn
+  - remove{delay=15} @self ~onSpawn
+  
+Dragon_Slash_4:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,155
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=black_slash_1:0;delay=3} ~onSpawn
+  - equip{item=black_slash_2:0;delay=5} ~onSpawn
+  - equip{item=black_slash_3:0;delay=7} ~onSpawn
+  - equip{item=black_slash_4:0;delay=9} ~onSpawn
+  - equip{item=black_slash_5:0;delay=11} ~onSpawn
+  - equip{item=black_slash_6:0;delay=13} ~onSpawn
+  - remove{delay=15} @self ~onSpawn
+  
+
+Dragon_Zone_Spear:
+  Type: ARMOR_STAND
+  Options:
+    Marker: false
+    Interactable: false
+    HasArms: true
+    Collidable: false
+    Small: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{mid=lucifer;n=false} @self ~onSpawn
+  - state{s=idle} @self ~onSpawn
+  - stun{d=12;f=false;CancelOnTakeDamage=false;CancelOnDeath=true} @self ~onSpawn
+  - velocity{m=set;x=0;y=-3;z=0;delay=13} @self ~onSpawn
+  - effect:sound{s=pride_sounds:brutal.summon_dragon_spear;volume=1;pitch=1} @self ~onSpawn
+  - effect:sound{s=pride_sounds:brutal.dragon_spear_smash;volume=1;pitch=1;delay=14} @self ~onSpawn
+  - summon{type=Dragon_Zone_Impact;amount=1;radius=0;yRadius=0;onSurface=true;delay=16} @self ~onSpawn
+  - remove{delay=100} @self ~onSpawn
+
+Dragon_Zone:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    Invisible: true
+    Invincible: true
+  DamageModifiers:
+  - FALL 0
+  AIGoalSelectors:
+  - 0 clear
+  AITargetSelectors:
+  - 0 clear
+  Skills:
+  - skill{s=Dragon_Zone_Buff;delay=14} @PIR{r=12} ~onTimer:10
+  - effect:particlering{particle=redstone;color=#4d1ae8;radius=12;points=300;amount=1;hS=0;vS=0;y=0.1;delay=14} @self ~onTimer:5
+  #- effect:particlering{particle=redstone;color=#8209de;radius=8;points=200;amount=1;hS=0;vS=0;y=0.1;delay=14} @self ~onTimer:5
+  #- effect:particles{particle=splash;amount=150;hS=5;vS=0.1;speed=0;y=0.2} @self ~onTimer:5
+  - effect:sound{s=pride_sounds:brutal.dragon_aura;volume=1.2;pitch=1;delay=14} @self ~onTimer:40
+
+Dragon_Breath_1:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  ItemHead: dragon_slash_2
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - look{headOnly=false;immediately=true} @forward{f=5;y=1.5} ~onSpawn
+  - equip{item=black_slash_2:4;delay=1} ~onSpawn
+  
+Dragon_Breath_2:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  ItemHead: pride_breath
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - look{headOnly=false;immediately=true} @forward{f=5;y=1.5} ~onSpawn
+  - equip{item=pride_breath:4;delay=1} ~onSpawn
+  
+# Dragonborn #
+
+Dragonborn_Wings:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,0
+      Head: 0,0,0
+  ItemHand: dragon_dash_charge_1
+  Options:
+    Marker: false
+    Interactable: false
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - mounttarget @Owner ~onSpawn
+  - equip{item=pride_wings:4;delay=10} ~onSpawn
+  - remove{delay=70} @self ~onSpawn
+  
+Dragon_Ground_Slash:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,0
+  ItemHand: dragon_ground_slash
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=dragon_under_ground:0;delay=1} ~onSpawn
+  
+Dragon_Ground_Slash90:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,90,0
+  ItemHand: dragon_ground_slash
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=dragon_under_ground:0;delay=1} ~onSpawn
+  
+Dragon_Ground_Slash180:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,180,0
+  ItemHand: dragon_ground_slash
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=dragon_under_ground:0;delay=1} ~onSpawn
+  
+Dragon_Ground_Slash270:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,270,0
+  ItemHand: dragon_ground_slash
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=dragon_under_ground:0;delay=1} ~onSpawn
+  
+Dragon_Smash_Rupture:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,0
+  ItemHand: dragon_smash_rupture_1
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=ground_crack:0;delay=2} ~onSpawn
+  - remove{delay=54} @self ~onSpawn
+
+Magical_Blades:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    HasArms: false
+    Interactable: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{mid=magical_blades;n=false} @self ~onSpawn
+  - state{s=shoot_spin;lo=2;delay=40} @self ~onSpawn
+  - partvisibility{p=body;v=false;delay=60} @self ~onSpawn
+  - partvisibility{p=body2;v=false;delay=65} @self ~onSpawn
+  - partvisibility{p=body3;v=false;delay=70} @self ~onSpawn
+  - partvisibility{p=body4;v=false;delay=75} @self ~onSpawn
+  - partvisibility{p=body5;v=false;delay=80} @self ~onSpawn
+  - remove{delay=80} @self ~onSpawn
+  
+Magical_Blade:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    HasArms: false
+    Interactable: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{mid=magical_blades2;n=false} @self ~onSpawn
+  - look{headOnly=false;immediately=true} @forward{f=5;y=1.5} ~onSpawn
+ 
+
+Arctic_Charge_FX:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=fx_arctic_charge;lockpitch=true} @self ~onSpawn
+  - BodyRotation{playermode=false;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - remove{delay=80} @self ~onSpawn

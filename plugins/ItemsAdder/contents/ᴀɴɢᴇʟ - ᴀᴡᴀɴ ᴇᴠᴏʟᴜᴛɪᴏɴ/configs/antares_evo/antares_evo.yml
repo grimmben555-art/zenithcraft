@@ -1,0 +1,20 @@
+info:
+  namespace: antares_evo
+items:
+  celestial_scythe_of_antares_evolution_stage:
+    display_name: "celestial_scythe_of_antares_evolution_stage"
+    permission: celestial_scythe_of_antares_evolution_stage
+    resource:
+      material: STICK
+      model_id: 200000
+      generate: false
+      model_path: antares_evo_model/celestial_scythe_of_antares_evo
+  antares_cosmetic:
+    display_name: "antares_cosmetic"
+    permission: antares_cosmetic
+    resource:
+      material: LEATHER_HORSE_ARMOR
+      model_id: 200001
+      generate: false
+      model_path: antares_evo_model/antares_cosmetic
+  

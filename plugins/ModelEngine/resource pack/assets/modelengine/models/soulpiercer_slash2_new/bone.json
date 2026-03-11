@@ -1,0 +1,1 @@
+{"textures":{"0":"modelengine:entity/soulpiercer_slash2"},"elements":[{"from":[-11.0,9.0,-11.0],"to":[27.0,9.0,27.0],"faces":{"up":{"uv":[4.75,0.0,0.0,4.75],"tintindex":0,"rotation":0,"texture":"#0"},"down":{"uv":[4.75,4.75,0.0,0.0],"tintindex":0,"rotation":0,"texture":"#0"}}}],"display":{"gui":{"rotation":[30,225,0]}}}

@@ -1,0 +1,22 @@
+location: lobby:-20.516:81.000:-78.502
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&b&lZENITH&f&lCRAFT'
+    height: 0.3
+  - content: hallo, &a%player_name%
+    height: 0.3
+  - content: maju kedepan sana
+    height: 0.3
+  - content: untuk fight ke berutungan kalian
+    height: 0.3
+  - content: di sana tempat gacha
+    height: 0.3
+  - content: beli key di &a/keyshop
+    height: 0.3
+  actions: {}

@@ -1,0 +1,1 @@
+{"textures":{"0":"modelengine:entity/jamdindingpuntertawa"},"elements":[{"from":[5.420095,8.0,-13.392555],"to":[10.640095,8.0,9.807446],"faces":{"up":{"uv":[5.75,12.375,5.125,9.5],"tintindex":0,"rotation":0,"texture":"#0"},"down":{"uv":[6.375,9.5,5.75,12.375],"tintindex":0,"rotation":0,"texture":"#0"}}}],"display":{"gui":{"rotation":[30,225,0]}}}

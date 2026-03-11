@@ -1,0 +1,64 @@
+# ==========================================
+# ZENITHCRAFT - CONNECTION & DEATH SYSTEM
+# Features: Custom Join, Leave, First Join, & Death
+# ==========================================
+
+options:
+    p: &b&lZENITH&f&lCRAFT &8» 
+    line: &8&m                                                &r
+
+# --- OTOMATISASI GAMERULE (ULTIMATE CLEAN FIX) ---
+on script load:
+    loop all worlds:
+        # Kita pakai perintah sederhana tanpa 'execute in' karena loop world sudah mencakup dimensinya
+        execute console command "minecraft:gamerule showDeathMessages false"
+    send "{@p} &fGamerule &bshowDeathMessages &fberhasil di-set ke &cfalse &fdi semua world." to console
+
+# --- CUSTOM JOIN & LEAVE ---
+on join:
+    set join message to ""
+    # Cek apakah ini member baru atau lama
+    if {first_join::%player's uuid%} is not set:
+        set {first_join::%player's uuid%} to now
+        broadcast "{@line}"
+        broadcast "{@p} &d&lWELCOME NEW MEMBER!"
+        broadcast "&fSelamat bergabung &b%player% &fdi &b&lZENITH&f&lCRAFT&f!"
+        broadcast "&7Member ke-&e%size of {first_join::*}% &7yang bergabung."
+        broadcast "{@line}"
+        play sound "ui.toast.challenge_complete" with volume 0.8 and pitch 1 to all players
+    else:
+        broadcast "&8[&a+&8] &fSelamat datang kembali, &b%player%&f!"
+        play sound "block.note_block.bit" with volume 0.5 and pitch 2 to player
+
+on quit:
+    set quit message to ""
+    broadcast "&8[&c-&8] &b%player% &7telah meninggalkan server."
+
+# --- CUSTOM DEATH SYSTEM ---
+on death of player:
+    # Pesan untuk korban
+    send "{@line}" to victim
+    send "{@p} &c&lYOU DIED!" to victim
+    if attacker is a player:
+        send "&7Kamu dikalahkan oleh &b%attacker%&7." to victim
+        
+        # Pesan untuk pembunuh (Attacker)
+        send "{@p} &a&lKILL!" to attacker
+        send "&7Kamu berhasil mengalahkan &c%victim%&7." to attacker
+        play sound "entity.experience_orb.pickup" with volume 0.5 and pitch 1 to attacker
+    else:
+        send "&7Penyebab: &f%death message%" to victim
+    send "{@line}" to victim
+
+    # Broadcast Global (Minimalis)
+    if attacker is a player:
+        broadcast "{@p} &b%victim% &7telah dikalahkan oleh &c%attacker%&f."
+    else:
+        broadcast "{@p} &b%victim% &7telah gugur di medan perang."
+
+# --- COMMAND TEST (ADMIN ONLY) ---
+command /zenithtest:
+    permission: admin.zenith
+    trigger:
+        send "{@p} &fMenjalankan ulang setup Gamerule..."
+        execute player command "sk reload %script%"

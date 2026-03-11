@@ -1,0 +1,1 @@
+{"textures":{"3":"pride:pride_texture/texture"},"elements":[{"from":[10.05,2.0,-8.0],"to":[10.05,5.5,16.0],"faces":{"east":{"uv":[0.0,12.0,2.0,0.0],"tintindex":0,"rotation":90,"texture":"#3"},"west":{"uv":[2.0,12.0,0.0,0.0],"tintindex":0,"rotation":270,"texture":"#3"}}}],"display":{"gui":{"rotation":[30,225,0]}}}

@@ -1,0 +1,1 @@
+{"textures":{"0":"modelengine:entity/soulpiercer_groundcrack3"},"elements":[{"from":[-9.0,8.5,-9.0],"to":[25.0,8.5,25.0],"faces":{"up":{"uv":[4.25,4.25,0.0,0.0],"tintindex":0,"rotation":0,"texture":"#0"},"down":{"uv":[4.25,0.0,0.0,4.25],"tintindex":0,"rotation":0,"texture":"#0"}}}],"display":{"gui":{"rotation":[30,225,0]}}}

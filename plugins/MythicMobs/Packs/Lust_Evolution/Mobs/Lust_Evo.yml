@@ -1,0 +1,210 @@
+Lighning_Strike:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=lightning_strike_1;lockpitch=true;scale=2.5} @self ~onSpawn
+  - BodyRotation{playermode=true;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill;speed=1} @self ~onSpawn
+  - changepart{m=lightning_strike_1;p=bone;nm=lightning_strike_2;np=bone;delay=2} @self ~onSpawn
+  - changepart{m=lightning_strike_1;p=bone;nm=lightning_strike_3;np=bone;delay=4} @self ~onSpawn
+  - remove{delay=6} @self ~onSpawn
+
+Avalon:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=fx_garden_of_avalon} @self ~onSpawn
+  - remove{delay=200} @self ~onSpawn
+  
+Healing_Totem:
+  Type: ARMOR_STAND
+  Pose:
+    Head: 0,0,0
+  ItemHead: totem_healing
+  Options:
+    Marker: true
+    HasArms: true
+    Small: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - skill{s=Healing_Totem_SKILL1_HP2_AURA} @PIR{r=4} ~onTimer:10
+  - signal{s=HEAL} @self ~onSpawn
+  - effect:particles{particle=explosion_large;amount=1;hS=0;y=0.15;forwardOffset=0;vS=0;speed=0} @self ~onSpawn
+  - effect:particles{particle=explosion_large;amount=1;hS=0;y=0.15;forwardOffset=0;vS=0;speed=0} @self ~onSignal:FIRE
+  - effect:particles{particle=explosion_large;amount=1;hS=0;y=0.15;forwardOffset=0;vS=0;speed=0} @self ~onSignal:WIND
+  - effect:particles{particle=explosion_large;amount=1;hS=0;y=0.15;forwardOffset=0;vS=0;speed=0} @self ~onSignal:HEAL
+  - skill{s=Garden_Summon} ~onSpawn
+  - potion{type=INVISIBILITY;duration=9999;level=3;hasParticles=false} @self ~onSpawn
+  - skill{s=Healing_Totem_SKILL5} @trigger ~onSignal:HEAL
+  #- skill{s=Healing_Totem_SKILL1} ~onTimer:20
+  #- skill{s=Healing_Totem_SKILL2} ~onTimer:10
+  - skill{s=Healing_Totem_SKILL3} ~onTimer:40
+  - skill{s=Healing_Totem_SKILL4} ~onTimer:5
+  - effect:particles{particle=explosion_large;amount=1;hS=0;y=0.15;forwardOffset=0;vS=0;speed=0;delay=199} @self ~onSpawn
+  - skill{s=Fire_Totem_SKILL1} ~onTimer:10
+  #- skill{s=Fire_Totem_SKILL2} @EIR{r=25;limit=1;sort=RANDOM} ~onTimer:20
+  - skill{s=Fire_Totem_SKILL5} @trigger ~onSignal:FIRE
+  #- skill{s=Wind_Totem_SKILL1} @EIR{r=13} ~onTimer:30
+  - skill{s=Wind_Totem_SKILL5} @trigger ~onSignal:WIND
+  - remove{delay=200} @self ~onSpawn
+    
+Healing_Totem2:
+  Type: ZOMBIE
+  Display: '&b'
+  Health: 350
+  Damage: 6
+  Options:
+    MovementSpeed: 0.01
+    ShowHealth: false
+    PreventRandomEquipment: true
+    AlwaysShowName: false
+    Collidable: false
+    Persistent: false
+    Invincible: true
+    Despawn: true
+    PreventOtherDrops: true
+    FollowRange: 1
+    Silent: true
+    KnockbackResistance: 1
+    PreventSunburn: true
+  Equipment:
+  - totem_healing:HEAD
+  DamageModifiers:
+  - FALL 0
+  AIGoalSelectors:
+  - 0 clear
+  AITargetSelectors:
+  - 0 clear
+  Skills:
+  - signal{s=HEAL} @self ~onSpawn
+  - effect:particles{particle=explosion_large;amount=1;hS=0;y=0.15;forwardOffset=0;vS=0;speed=0} @self ~onSpawn
+  - effect:particles{particle=explosion_large;amount=1;hS=0;y=0.15;forwardOffset=0;vS=0;speed=0} @self ~onSignal:FIRE
+  - effect:particles{particle=explosion_large;amount=1;hS=0;y=0.15;forwardOffset=0;vS=0;speed=0} @self ~onSignal:WIND
+  - effect:particles{particle=explosion_large;amount=1;hS=0;y=0.15;forwardOffset=0;vS=0;speed=0} @self ~onSignal:HEAL
+  - skill{s=Garden_Summon} ~onSpawn
+  - potion{type=INVISIBILITY;duration=9999;level=3;hasParticles=false} @self ~onSpawn
+  - skill{s=Healing_Totem_SKILL5} @trigger ~onSignal:HEAL
+  #- skill{s=Healing_Totem_SKILL1} ~onTimer:20
+  - skill{s=Healing_Totem_SKILL2} ~onTimer:10
+  - skill{s=Healing_Totem_SKILL3} ~onTimer:40
+  - skill{s=Healing_Totem_SKILL4} ~onTimer:5
+  - effect:particles{particle=explosion_large;amount=1;hS=0;y=0.15;forwardOffset=0;vS=0;speed=0;delay=199} @self ~onSpawn
+  - skill{s=Fire_Totem_SKILL1} ~onTimer:10
+  #- skill{s=Fire_Totem_SKILL2} @EIR{r=25;limit=1;sort=RANDOM} ~onTimer:20
+  - skill{s=Fire_Totem_SKILL5} @trigger ~onSignal:FIRE
+  - skill{s=Wind_Totem_SKILL1} @EIR{r=13} ~onTimer:30
+  - skill{s=Wind_Totem_SKILL5} @trigger ~onSignal:WIND
+  - remove{delay=200} @self ~onSpawn
+  
+  
+Solar_Beam:
+  Type: ARMOR_STAND
+  Pose:
+    Head: 0,0,0
+  ItemHead: solar_beam_1
+  Options:
+    Marker: true
+    HasArms: true
+    Small: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=solar_beam_1:4;delay=1} ~onSpawn
+  - equip{item=solar_beam_2:4;delay=2} ~onSpawn
+  - skill{s=Solar_Beam_LOOP;repeat=19;repeatinterval=2;delay=2} ~onSpawn
+  - equip{item=solar_beam_3:4;delay=43} ~onSpawn
+  - equip{item=solar_beam_4:4;delay=44} ~onSpawn
+  - equip{item=solar_beam_5:4;delay=45} ~onSpawn
+  - equip{item=solar_beam_6:4;delay=46} ~onSpawn
+  - equip{item=solar_beam_7:4;delay=47} ~onSpawn
+  - look{headOnly=false;immediately=true} @forward{f=1;y=1.4} ~onSpawn
+  - remove{delay=48} @self ~onSpawn
+
+Will_O_Wisp_P:
+  Type: VEX
+  Display: '&3Will O Wisp'
+  Health: 20
+  Damage: 2
+  Options:
+    MovementSpeed: 0.3
+    ShowHealth: false
+    PreventRandomEquipment: true
+    AlwaysShowName: false
+    Persistent: false
+    Despawn: false
+    Invincible: true
+    PreventOtherDrops: true
+    FollowRange: 50
+    Silent: true
+    KnockbackResistance: 1
+    PreventSunburn: true
+  Modules:
+    ThreatTable: true
+  DamageModifiers:
+  - FALL 0
+  AITargetSelectors:
+  - 0 clear
+  - 1 monsters
+  Skills:
+  - effect:particles{particle=soul_fire_flame;amount=7;hS=0.3;vS=0.3;y=0.5;speed=0;forwardOffset=0;sideOffset=0} @self ~onTimer:10
+  - model{mid=will_o_wisp;n=false;step=1} @self ~onSpawn
+  - look{headOnly=false;immediately=true} @target ~onTimer:1
+  - effect:sound{s=lustevo_sounds:brutal.wips1;volume=1;pitch=1} @self ~onSpawn
+  - effect:sound{s=lustevo_sounds:brutal.wips1;volume=1;pitch=1} @self ~onTimer:140 0.35
+  - effect:sound{s=lustevo_sounds:brutal.wips1;volume=1;pitch=0.8} @self ~onDeath
+  - skill{s=Cancelattack;sync=true} ~onAttack
+  - partvisibility{m=will_o_wisp;p=skull;v=false;delay=199} @self ~onSpawn
+  - partvisibility{m=will_o_wisp;p=skull_jaw;v=false;delay=199} @self ~onSpawn
+  - remove{delay=200} @self ~onSpawn
+  - skill{s=Empower_Minions_GET} @trigger ~onSignal:EMPOWER
+  - skill{s=Minion_ENCHANT} ~onSignal:EMPOWER
+
+VFX_Arcane_Mecha:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=vfx_arcane_mecha} @self ~onSpawn
+  - state{s=shoot_repulsor;li=10;lo=10;speed=1.3} @self ~onSignal:REPULSOR
+  
+  - effect:particles{particle=soul_fire_flame;amount=2;hS=0.01;vS=0.01;y=0;speed=0} @modelpart{p=left_jetpack_point;em=true} ~onTimer:2
+  - effect:particles{particle=soul_fire_flame;amount=2;hS=0.01;vS=0.01;y=0;speed=0} @modelpart{p=right_jetpack_point;em=true} ~onTimer:2
+  
+  - skill{s=Arcane_Bullets_STARTMOTION} @owner ~onSignal:BULLET
+  - skill{s=Arcane_Bullets_STOPMOTION} @owner ~onTimer:5
+  
+  - skill{s=Arcane_Repulsor_SCAN} @owner ~onTimer:3
+  - skill{s=Arcane_Bullets_SCAN} @owner ~onTimer:3
+  
+  - BodyRotation{playermode=true;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  
+VFX_Arcane_Repulsor:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{usestatemachine=true;mid=vfx_arcane_repulsor} @self ~onSpawn
+  - BodyRotation{playermode=true;stable=0;rdelay=0;rduration=0} @self ~onSpawn
+  - state{s=skill} @self ~onSpawn
+  - remove{delay=25} @self ~onSpawn

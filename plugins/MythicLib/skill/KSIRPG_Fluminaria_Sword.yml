@@ -1,0 +1,20 @@
+Devine_Slash:
+    mythicmobs-skill-id: Luminari_Slash
+    modifiers:
+    - damage
+    
+Solarix_Barrage:
+    mythicmobs-skill-id: Solarix_Barrage
+    modifiers:
+    - damage
+    
+Luminaria_Dash:
+    mythicmobs-skill-id: Light_Dash
+    
+Luminaria_Clock:
+    mythicmobs-skill-id: Luminaria_Clock_Skill
+    modifiers:
+    - damage
+    
+Celestial_Brust:
+    mythicmobs-skill-id: Celestial_Brust

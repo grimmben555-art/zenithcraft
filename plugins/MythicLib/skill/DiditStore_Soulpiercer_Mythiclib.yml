@@ -1,0 +1,17 @@
+Soulpiercer_Soul_Slash:
+  mythicmobs-skill-id: Soulpiercer_Slash
+
+Soulpiercer_Soul_Devouer:
+  mythicmobs-skill-id: Soulpiercer_Passive
+
+Soulpiercer_Soul_Stab:
+  mythicmobs-skill-id: Soulpiercer_Dash
+
+Soulpiercer_Souls_Piercer:
+  mythicmobs-skill-id: Soulpiercer_Spear
+
+Soulpiercer_Soul_Leap:
+  mythicmobs-skill-id: Soulpiercer_Ultimate
+
+Soulpiercer_Soul_Escape:
+  mythicmobs-skill-id: Soulpiercer_Sneak_START

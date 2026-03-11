@@ -1,0 +1,41 @@
+# ==========================================
+# ZENITHCRAFT - MAIN STORE HUB (FORMATTED)
+# ==========================================
+
+options:
+    p: &b&lZENITH&f&lCRAFT &8» 
+    store: zenithcraft.fun/store
+
+command /store:
+    aliases: /beli, /donasi
+    trigger:
+        set {_gui} to a new chest inventory with 3 rows named "      &0ᴢᴇɴɪᴛʜ sᴛᴏʀᴇ ʜᴜʙ"
+        
+        # --- BINGKAI MINIMALIS ---
+        set slots (0,1,2,3,4,5,6,7,8,9,10,16,17,18,19,21,23,24,25,26) of {_gui} to black stained glass pane named "&7"
+        
+        # --- ITEM UTAMA ---
+        set slot 11 of {_gui} to nether star named "&b&lʀᴀɴᴋꜱ" with lore "&fʙᴇʟɪ ᴘᴀɴɢᴋᴀᴛ ᴅᴇɴɢᴀɴ ᴘᴏɪɴᴛs", "&7(ᴋʟɪᴋ ᴜɴᴛᴜᴋ ᴍᴇᴍʙᴜᴋᴀ ᴍᴇɴᴜ)"
+        set slot 12 of {_gui} to iron sword named "&b&lᴡᴇᴀᴘᴏɴꜱ" with lore "&7ᴋʟɪᴋ ᴜɴᴛᴜᴋ ʙᴇʟᴀɴᴊᴀ ᴅɪ:", "&f{@store}"
+        set slot 13 of {_gui} to diamond chestplate named "&b&lᴀʀᴍᴏʀ" with lore "&7ᴋʟɪᴋ ᴜɴᴛᴜᴋ ʙᴇʟᴀɴᴊᴀ ᴅɪ:", "&f{@store}"
+        set slot 14 of {_gui} to experience bottle named "&b&lꜱᴋɪʟʟꜱ" with lore "&7ᴋʟɪᴋ ᴜɴᴛᴜᴋ ʙᴇʟᴀɴᴊᴀ ᴅɪ:", "&f{@store}"
+        set slot 15 of {_gui} to gold ingot named "&b&lʙᴀʟᴀɴᴄᴇ" with lore "&7ᴋʟɪᴋ ᴜɴᴛᴜᴋ ʙᴇʟᴀɴᴊᴀ ᴅɪ:", "&f{@store}"
+        
+        # --- PROFILE INFO (FORMATTED + WEB LINK) ---
+        set {_bal} to placeholder "playerpoints_points_formatted" from player
+        set slot 20 of {_gui} to player's skull named "&bʏᴏᴜʀ ᴘʀᴏꜰɪʟᴇ" with lore "&7ᴘʟᴀʏᴇʀ: &f%player%", "", "&7sᴀʟᴅᴏ ᴘᴏɪɴᴛs: &b%{_bal}%", "", "&fʙᴇʟɪ ᴘᴏɪɴᴛs ᴅɪ ᴡᴇʙsɪᴛᴇ:", "&b&n{@store}"
+        
+        set slot 22 of {_gui} to barrier named "&cᴄʟᴏsᴇ"
+        open {_gui} to player
+
+on inventory click:
+    if name of event-inventory contains "ᴢᴇɴɪᴛʜ sᴛᴏʀᴇ ʜᴜʙ":
+        cancel event
+        if index of event-slot is 11:
+            close player's inventory
+            execute player command "/ranks"
+        else if index of event-slot is 12, 13, 14 or 15:
+            send "{@p} &fꜱɪʟᴀᴋᴀɴ ᴋᴜɴᴊᴜɴɢɪ: <link:https://{@store}>&b&nᴋʟɪᴋ ᴅɪ sɪɴɪ<reset>"
+            close player's inventory
+        else if index of event-slot is 22:
+            close player's inventory

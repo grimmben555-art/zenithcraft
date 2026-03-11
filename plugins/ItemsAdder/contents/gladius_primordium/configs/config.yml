@@ -1,0 +1,19 @@
+info:
+  namespace: gladius_primordium
+items:
+  gladius_primordium:
+    display_name: "gladius_primordium"
+    permission: gladius_primordium
+    resource:
+      material: STICK
+      model_id: 666900
+      generate: false
+      model_path: gladius_primordium_model/gladius_primordium
+  primordium_flame:
+    display_name: "primordium_flame"
+    permission: primordium_flame
+    resource:
+      material: PAPER
+      model_id: 666901
+      generate: false
+      model_path: gladius_primordium_model/primordium_flame

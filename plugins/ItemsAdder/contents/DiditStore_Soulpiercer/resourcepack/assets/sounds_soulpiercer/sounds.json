@@ -1,0 +1,76 @@
+{
+  "soulpiercer_dash": {
+    "category": "master",
+    "sounds": [
+    "custom/soulpiercer/soulpiercer_dash"
+    ]
+  },
+  "soulpiercer_fly": {
+    "category": "master",
+    "sounds": [
+    "custom/soulpiercer/soulpiercer_fly"
+    ]
+  },
+  "soulpiercer_impact": {
+    "category": "master",
+    "sounds": [
+    "custom/soulpiercer/soulpiercer_impact"
+    ]
+  },
+  "soulpiercer_jump": {
+    "category": "master",
+    "sounds": [
+    "custom/soulpiercer/soulpiercer_jump"
+    ]
+  },
+  "soulpiercer_slash1": {
+    "category": "master",
+    "sounds": [
+    "custom/soulpiercer/soulpiercer_slash1"
+    ]
+  },
+  "soulpiercer_slash2": {
+    "category": "master",
+    "sounds": [
+    "custom/soulpiercer/soulpiercer_slash2"
+    ]
+  },
+  "soulpiercer_slash3": {
+    "category": "master",
+    "sounds": [
+    "custom/soulpiercer/soulpiercer_slash3"
+    ]
+  },
+  "soulpiercer_slash4": {
+    "category": "master",
+    "sounds": [
+    "custom/soulpiercer/soulpiercer_slash4"
+    ]
+  },
+  "soulpiercer_sneak": {
+    "category": "master",
+    "sounds": [
+    "custom/soulpiercer/soulpiercer_sneak"
+    ]
+  },
+  "soulpiercer_spear": { 
+    "category": "master",
+    "sounds": [
+    "custom/soulpiercer/soulpiercer_spear"
+    ]
+  },
+  "soulpiercer_spearhit_bass": {
+    "category": "master",
+    "sounds": [
+    "custom/soulpiercer/soulpiercer_spearhit_bass"
+    ]
+  },
+  "soulpiercer_spearhit_treble": {
+    "category": "master",
+    "sounds": [
+    "custom/soulpiercer/soulpiercer_spearhit_treble"
+    ]
+  }
+}
+
+

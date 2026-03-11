@@ -1,0 +1,645 @@
+# Downloaded from https://nullforums.net/resources/samus2002-rpg-class-series-reaper.5258
+######## created by samus2002 #########
+
+# Soul Slice #
+  
+Soul_Slice_1:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,-25
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=soul_slice_1:0;delay=3} ~onSpawn
+  - equip{item=soul_slice_2:0;delay=4} ~onSpawn
+  - equip{item=soul_slice_3:0;delay=5} ~onSpawn
+  - equip{item=soul_slice_4:0;delay=6} ~onSpawn
+  - equip{item=soul_slice_5:0;delay=7} ~onSpawn
+  - equip{item=soul_slice_6:0;delay=8} ~onSpawn
+  - equip{item=soul_slice_7:0;delay=9} ~onSpawn
+  - equip{item=soul_slice_8:0;delay=10} ~onSpawn
+  - remove{delay=11} @self ~onSpawn
+  
+Soul_Slice_2:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,-155
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=soul_slice_1:0;delay=3} ~onSpawn
+  - equip{item=soul_slice_2:0;delay=4} ~onSpawn
+  - equip{item=soul_slice_3:0;delay=5} ~onSpawn
+  - equip{item=soul_slice_4:0;delay=6} ~onSpawn
+  - equip{item=soul_slice_5:0;delay=7} ~onSpawn
+  - equip{item=soul_slice_6:0;delay=8} ~onSpawn
+  - equip{item=soul_slice_7:0;delay=9} ~onSpawn
+  - equip{item=soul_slice_8:0;delay=10} ~onSpawn
+  - remove{delay=11} @self ~onSpawn
+  
+Soul_Slice_3:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,-90
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=soul_slice_1:0;delay=3} ~onSpawn
+  - equip{item=soul_slice_2:0;delay=4} ~onSpawn
+  - equip{item=soul_slice_3:0;delay=5} ~onSpawn
+  - equip{item=soul_slice_4:0;delay=6} ~onSpawn
+  - equip{item=soul_slice_5:0;delay=7} ~onSpawn
+  - equip{item=soul_slice_6:0;delay=8} ~onSpawn
+  - equip{item=soul_slice_7:0;delay=9} ~onSpawn
+  - equip{item=soul_slice_8:0;delay=10} ~onSpawn
+  - remove{delay=11} @self ~onSpawn
+  
+Soul_Slice_4:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,90
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=soul_slice_1:0;delay=3} ~onSpawn
+  - equip{item=soul_slice_2:0;delay=4} ~onSpawn
+  - equip{item=soul_slice_3:0;delay=5} ~onSpawn
+  - equip{item=soul_slice_4:0;delay=6} ~onSpawn
+  - equip{item=soul_slice_5:0;delay=7} ~onSpawn
+  - equip{item=soul_slice_6:0;delay=8} ~onSpawn
+  - equip{item=soul_slice_7:0;delay=9} ~onSpawn
+  - equip{item=soul_slice_8:0;delay=10} ~onSpawn
+  - remove{delay=11} @self ~onSpawn
+  
+Soul_Wave:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=soul_wave_1:0;delay=3} ~onSpawn
+  - equip{item=soul_wave_2:0;delay=4} ~onSpawn
+  - equip{item=soul_wave_3:0;delay=5} ~onSpawn
+  - equip{item=soul_wave_4:0;delay=6} ~onSpawn
+  - equip{item=soul_wave_5:0;delay=7} ~onSpawn
+  - equip{item=soul_wave_6:0;delay=8} ~onSpawn
+  - equip{item=soul_wave_7:0;delay=9} ~onSpawn
+  - remove{delay=10} @self ~onSpawn
+  
+# Death Spin #
+
+Death_Spin_1:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=soul_spin:0;delay=3} ~onSpawn
+  - remove{delay=10} @self ~onSpawn
+
+Death_Spin_2:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=soul_spin:4;delay=3} ~onSpawn
+  - remove{delay=10} @self ~onSpawn
+  
+Death_Spin_3:
+  Type: ARMOR_STAND
+  Pose:
+      LeftArm: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=soul_spin:5;delay=3} ~onSpawn
+  - remove{delay=10} @self ~onSpawn
+  
+# Reaping Claw #
+
+Reaping_Claw:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    HasArms: false
+    Interactable: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - effect:particles{particle=redstone;color=#4bb599;amount=15;hS=0.45;vS=0.1;y=0.1;speed=0;forwardOffset=0;sideOffset=0} @modelpart{p=particle} ~onTimer:3
+  - effect:particles{particle=redstone;color=#afe4a4;amount=15;hS=0.45;vS=0.1;y=0.1;speed=0;forwardOffset=0;sideOffset=0} @modelpart{p=particle} ~onTimer:3
+  - model{mid=reaping_claw;n=false} @self ~onSpawn
+  - state{s=skill} @self ~onSpawn
+  - remove{delay=40} @self ~onSpawn
+  
+# Surge #
+  
+Surge:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=soul_cross_1:0;delay=3} ~onSpawn
+  - equip{item=soul_cross_2:0;delay=4} ~onSpawn
+  - equip{item=soul_cross_3:0;delay=5} ~onSpawn
+  - equip{item=soul_cross_4:0;delay=6} ~onSpawn
+  - equip{item=soul_cross_5:0;delay=7} ~onSpawn
+  - equip{item=soul_cross_6:0;delay=8} ~onSpawn
+  - equip{item=soul_cross_7:0;delay=9} ~onSpawn
+  - equip{item=soul_cross_8:0;delay=10} ~onSpawn
+  - remove{delay=11} @self ~onSpawn
+  
+# Soul Scythe #
+
+Soul_Scythe:
+  Type: ARMOR_STAND
+  Options:
+    Marker: true
+    Small: false
+    HasArms: false
+    Interactable: false
+    Invisible: true
+    Invincible: true
+  Skills:
+  - model{mid=soul_scythe;n=false} @self ~onSpawn
+  - state{s=skill} @self ~onSpawn
+  - remove{delay=25} @self ~onSpawn
+  
+# God Of Death #
+
+God_Of_Death:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Collidable: false
+    Interactable: false
+    Invincible: true
+  Skills:
+  - model{mid=god_of_death;n=false} @self ~onSpawn
+  - state{s=spawn} @self ~onSpawn
+  
+# Death Slice #
+  
+Death_Slice:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,-15
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=death_slice_1:0;delay=3} ~onSpawn
+  - equip{item=death_slice_2:0;delay=4} ~onSpawn
+  - equip{item=death_slice_3:0;delay=5} ~onSpawn
+  - equip{item=death_slice_4:0;delay=6} ~onSpawn
+  - equip{item=death_slice_5:0;delay=7} ~onSpawn
+  - equip{item=death_slice_6:0;delay=8} ~onSpawn
+  - equip{item=death_slice_7:0;delay=9} ~onSpawn
+  - equip{item=death_slice_8:0;delay=10} ~onSpawn
+  - remove{delay=11} @self ~onSpawn
+
+# Death Spin #
+
+Death_Spin:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=death_spin:0;delay=3} ~onSpawn
+  - remove{delay=10} @self ~onSpawn
+
+# Laceration #
+
+reaper_Laceration_Dash:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,0
+  ItemHand: laceration_dash_1
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=reaper_laceration_dash_1:0;delay=2} ~onSpawn
+  - equip{item=reaper_laceration_dash_2:0;delay=3} ~onSpawn
+  - equip{item=reaper_laceration_dash_3:0;delay=4} ~onSpawn
+  - equip{item=reaper_laceration_dash_4:0;delay=5} ~onSpawn
+  - equip{item=reaper_laceration_dash_5:0;delay=6} ~onSpawn
+  - equip{item=reaper_laceration_dash_6:0;delay=7} ~onSpawn
+  - remove{delay=8} @self ~onSpawn
+  
+reaper_Laceration_Slash:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,0
+  ItemHand: laceration_slash_1
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=reaper_laceration_slash_1:0;delay=2} ~onSpawn
+  - equip{item=reaper_laceration_slash_2:0;delay=3} ~onSpawn
+  - equip{item=reaper_laceration_slash_3:0;delay=4} ~onSpawn
+  - equip{item=reaper_laceration_slash_4:0;delay=5} ~onSpawn
+  - equip{item=reaper_laceration_slash_5:0;delay=6} ~onSpawn
+  - remove{delay=7} @self ~onSpawn
+  
+reaper_Blood_Cut1:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,0
+  ItemHand: blood_cut_1
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=reaper_blood_cut_1:0;delay=2} ~onSpawn
+  - equip{item=reaper_blood_cut_2:0;delay=3} ~onSpawn
+  - equip{item=reaper_blood_cut_3:0;delay=4} ~onSpawn
+  - equip{item=reaper_blood_cut_4:0;delay=5} ~onSpawn
+  - equip{item=reaper_blood_cut_5:0;delay=6} ~onSpawn
+  - equip{item=reaper_blood_cut_6:0;delay=7} ~onSpawn
+  - equip{item=reaper_blood_cut_7:0;delay=8} ~onSpawn
+  - equip{item=reaper_blood_cut_8:0;delay=9} ~onSpawn
+  - remove{delay=10} @self ~onSpawn
+  
+reaper_Blood_Cut2:
+  Type: ARMOR_STAND
+  Pose:
+      LeftArm: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=reaper_blood_cut_1:5;delay=2} ~onSpawn
+  - equip{item=reaper_blood_cut_2:5;delay=3} ~onSpawn
+  - equip{item=reaper_blood_cut_3:5;delay=4} ~onSpawn
+  - equip{item=reaper_blood_cut_4:5;delay=5} ~onSpawn
+  - equip{item=reaper_blood_cut_5:5;delay=6} ~onSpawn
+  - equip{item=reaper_blood_cut_6:5;delay=7} ~onSpawn
+  - equip{item=reaper_blood_cut_7:5;delay=8} ~onSpawn
+  - equip{item=reaper_blood_cut_8:5;delay=9} ~onSpawn
+  - remove{delay=10} @self ~onSpawn
+  
+reaper_Blood_Cut3:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  ItemHead: blood_cut_1
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=reaper_blood_cut_1:4;delay=2} ~onSpawn
+  - equip{item=reaper_blood_cut_2:4;delay=3} ~onSpawn
+  - equip{item=reaper_blood_cut_3:4;delay=4} ~onSpawn
+  - equip{item=reaper_blood_cut_4:4;delay=5} ~onSpawn
+  - equip{item=reaper_blood_cut_5:4;delay=6} ~onSpawn
+  - equip{item=reaper_blood_cut_6:4;delay=7} ~onSpawn
+  - equip{item=reaper_blood_cut_7:4;delay=8} ~onSpawn
+  - equip{item=reaper_blood_cut_8:4;delay=9} ~onSpawn
+  - remove{delay=10} @self ~onSpawn
+  
+# Forbidden Art #
+
+reaper_Shadow_Spin:
+  Type: ARMOR_STAND
+  Pose:
+      Head: 0,0,0
+  ItemHead: shadow_spin
+  Options:
+    Marker: true
+    Small: false
+    Collidable: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - mounttarget{delay=1} @owner ~onSpawn
+  - equip{item=reaper_shadow_spin:4} ~onSpawn
+  - remove{delay=20} @self ~onSpawn
+  
+reaper_Death_Mark:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,0
+  ItemHand: death_mark_1
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=reaper_death_mark_1:0;delay=2} ~onSpawn
+  - equip{item=reaper_death_mark_2:0;delay=4} ~onSpawn
+  - equip{item=reaper_death_mark_3:0;delay=6} ~onSpawn
+  - equip{item=reaper_death_mark_4:0;delay=8} ~onSpawn
+  - equip{item=reaper_death_mark_5:0;delay=10} ~onSpawn
+  - remove{delay=12} @self ~onSpawn
+  
+reaper_Ninja_Shadow_1:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,0
+  ItemHand: ninja_shadow_1_1
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=reaper_ninja_shadow_1_1:0;delay=2} ~onSpawn
+  - equip{item=reaper_ninja_shadow_1_2:0;delay=3} ~onSpawn
+  - equip{item=reaper_ninja_shadow_1_3:0;delay=4} ~onSpawn
+  - equip{item=reaper_ninja_shadow_1_4:0;delay=5} ~onSpawn
+  - remove{delay=6} @self ~onSpawn
+  
+reaper_Ninja_Shadow_2:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,0
+  ItemHand: ninja_shadow_2_1
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=reaper_ninja_shadow_2_1:0;delay=2} ~onSpawn
+  - equip{item=reaper_ninja_shadow_2_2:0;delay=3} ~onSpawn
+  - equip{item=reaper_ninja_shadow_2_3:0;delay=4} ~onSpawn
+  - equip{item=reaper_ninja_shadow_2_4:0;delay=5} ~onSpawn
+  - remove{delay=6} @self ~onSpawn
+  
+reaper_Ninja_Shadow_3:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,0
+  ItemHand: ninja_shadow_3_1
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=reaper_ninja_shadow_3_1:0;delay=2} ~onSpawn
+  - equip{item=reaper_ninja_shadow_3_2:0;delay=3} ~onSpawn
+  - equip{item=reaper_ninja_shadow_3_3:0;delay=4} ~onSpawn
+  - equip{item=reaper_ninja_shadow_3_4:0;delay=5} ~onSpawn
+  - remove{delay=6} @self ~onSpawn
+  
+reaper_Ninja_Shadow_4:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,0
+  ItemHand: ninja_shadow_4_1
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=reaper_ninja_shadow_4_1:0;delay=2} ~onSpawn
+  - equip{item=reaper_ninja_shadow_4_2:0;delay=3} ~onSpawn
+  - equip{item=reaper_ninja_shadow_4_3:0;delay=4} ~onSpawn
+  - equip{item=reaper_ninja_shadow_4_4:0;delay=5} ~onSpawn
+  - remove{delay=6} @self ~onSpawn
+  
+reaper_Shadow_Slash_0:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,-180
+  ItemHand: shadow_slash_1
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=reaper_shadow_slash_1:0;delay=2} ~onSpawn
+  - equip{item=reaper_shadow_slash_2:0;delay=3} ~onSpawn
+  - equip{item=reaper_shadow_slash_3:0;delay=4} ~onSpawn
+  - equip{item=reaper_shadow_slash_4:0;delay=5} ~onSpawn
+  - equip{item=reaper_shadow_slash_5:0;delay=6} ~onSpawn
+  - equip{item=reaper_shadow_slash_6:0;delay=7} ~onSpawn
+  - equip{item=reaper_shadow_slash_7:0;delay=8} ~onSpawn
+  - remove{delay=9} @self ~onSpawn
+  
+reaper_Shadow_Slash_1:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,-45
+  ItemHand: shadow_slash_1
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=reaper_shadow_slash_1:0;delay=2} ~onSpawn
+  - equip{item=reaper_shadow_slash_2:0;delay=3} ~onSpawn
+  - equip{item=reaper_shadow_slash_3:0;delay=4} ~onSpawn
+  - equip{item=reaper_shadow_slash_4:0;delay=5} ~onSpawn
+  - equip{item=reaper_shadow_slash_5:0;delay=6} ~onSpawn
+  - equip{item=reaper_shadow_slash_6:0;delay=7} ~onSpawn
+  - equip{item=reaper_shadow_slash_7:0;delay=8} ~onSpawn
+  - remove{delay=9} @self ~onSpawn
+  
+reaper_Shadow_Slash_2:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,-135
+  ItemHand: shadow_slash_1
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=reaper_shadow_slash_1:0;delay=2} ~onSpawn
+  - equip{item=reaper_shadow_slash_2:0;delay=3} ~onSpawn
+  - equip{item=reaper_shadow_slash_3:0;delay=4} ~onSpawn
+  - equip{item=reaper_shadow_slash_4:0;delay=5} ~onSpawn
+  - equip{item=reaper_shadow_slash_5:0;delay=6} ~onSpawn
+  - equip{item=reaper_shadow_slash_6:0;delay=7} ~onSpawn
+  - equip{item=reaper_shadow_slash_7:0;delay=8} ~onSpawn
+  - remove{delay=9} @self ~onSpawn
+  
+reaper_Shadow_Slash_3:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,0
+  ItemHand: shadow_slash_1
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=reaper_shadow_slash_1:0;delay=2} ~onSpawn
+  - equip{item=reaper_shadow_slash_2:0;delay=3} ~onSpawn
+  - equip{item=reaper_shadow_slash_3:0;delay=4} ~onSpawn
+  - equip{item=reaper_shadow_slash_4:0;delay=5} ~onSpawn
+  - equip{item=reaper_shadow_slash_5:0;delay=6} ~onSpawn
+  - equip{item=reaper_shadow_slash_6:0;delay=7} ~onSpawn
+  - equip{item=reaper_shadow_slash_7:0;delay=8} ~onSpawn
+  - remove{delay=9} @self ~onSpawn
+  
+reaper_Shadow_Slash_Down:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,-90
+  ItemHand: shadow_slash_1
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=reaper_shadow_slash_1:0;delay=2} ~onSpawn
+  - equip{item=reaper_shadow_slash_2:0;delay=3} ~onSpawn
+  - equip{item=reaper_shadow_slash_3:0;delay=4} ~onSpawn
+  - equip{item=reaper_shadow_slash_4:0;delay=5} ~onSpawn
+  - equip{item=reaper_shadow_slash_5:0;delay=6} ~onSpawn
+  - equip{item=reaper_shadow_slash_6:0;delay=7} ~onSpawn
+  - equip{item=reaper_shadow_slash_7:0;delay=8} ~onSpawn
+  - remove{delay=9} @self ~onSpawn
+  
+reaper_Shadow_Pierce:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,-90
+  ItemHand: shadow_pierce_1
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=reaper_shadow_pierce_1:0;delay=2} ~onSpawn
+  - equip{item=reaper_shadow_pierce_2:0;delay=3} ~onSpawn
+  - equip{item=reaper_shadow_pierce_3:0;delay=4} ~onSpawn
+  - equip{item=reaper_shadow_pierce_4:0;delay=5} ~onSpawn
+  - equip{item=reaper_shadow_pierce_5:0;delay=6} ~onSpawn
+  - remove{delay=7} @self ~onSpawn
+  
+reaper_Shadow_Cut:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,0
+      LeftArm: 0,0,0
+      Head: 0,0,0
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - skill{s=Reaper_Shadow_Cut} ~onSpawn
+  - remove{delay=10} @self ~onSpawn
+  
+reaper_Shadow_Ground_Pound:
+  Type: ARMOR_STAND
+  Pose:
+      RightArm: 0,0,0
+  ItemHand: ground_pound_1
+  Options:
+    Marker: true
+    Small: false
+    HasArms: true
+    Invisible: true
+    Invincible: true
+  Skills:
+  - equip{item=reaper_ground_pound_1:0;delay=2} ~onSpawn
+  - equip{item=reaper_ground_pound_2:0;delay=3} ~onSpawn
+  - equip{item=reaper_ground_pound_3:0;delay=4} ~onSpawn
+  - equip{item=reaper_ground_pound_4:0;delay=5} ~onSpawn
+  - equip{item=reaper_ground_pound_5:0;delay=6} ~onSpawn
+  - equip{item=reaper_ground_pound_6:0;delay=7} ~onSpawn
+  - equip{item=reaper_ground_pound_7:0;delay=8} ~onSpawn
+  - remove{delay=9} @self ~onSpawn
+
+# d6c5c201226340603acb09a02073aa9b92df8fe9 # 44687

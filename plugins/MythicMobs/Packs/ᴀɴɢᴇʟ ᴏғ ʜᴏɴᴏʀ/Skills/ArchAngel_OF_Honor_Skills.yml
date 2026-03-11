@@ -1,0 +1,233 @@
+#----- Graph Slash Evo -----#
+
+Graph_Slash_Evo:
+  Cooldown: 0.5
+  Conditions:
+  - crouching false
+  - hasaura{n=ATTACK_CD} false
+  Skills:
+  - skill{s=Graph_Slash_Evo_1}
+  - skill{s=Graph_Slash_Evo_2}
+  - skill{s=Graph_Slash_Evo_3}
+  - effect:sound{s=honor_evo:brutal.antares_evo_slash;volume=1;pitch=1} @origin
+
+  
+Graph_Slash_Evo_1:
+  Conditions:
+  - hasaurastacks{auraName=graph_slash_aura;stacks=1} false
+  - hasaurastacks{auraName=graph_slash_aura;stacks=2} false
+  Skills:
+  - Aura{auraName=graph_slash_aura;duration=200;maxStacks=3;delay=1} @self
+  - effect:sound{s=honor_evo:brutal.antares_evo_slash;volume=1;pitch=1} @origin
+  - totem{md=2;c=1;oH=Graph_Slash_Evo_DAMAGE;hnp=true;hp=true;hR=2;vR=2;i=1} @forward{f=1;lockpitch=true}
+  - summon{type=Antares_Graph_Slash_Evo_1;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=1;y=0;sideOffset=0;lockpitch=true}
+  
+Graph_Slash_Evo_2:
+  Conditions:
+  - hasaurastacks{auraName=graph_slash_aura;stacks=1} true
+  - hasaurastacks{auraName=graph_slash_aura;stacks=2} false
+  Skills:
+  - Aura{auraName=graph_slash_aura;duration=200;maxStacks=3;delay=1} @self
+  - effect:sound{s=honor_evo:brutal.antares_evo_slash;volume=1;pitch=1} @origin
+  - totem{md=2;c=1;oH=Graph_Slash_Evo_DAMAGE;hnp=true;hp=true;hR=2;vR=2;i=1} @forward{f=1;lockpitch=true}
+  - summon{type=Antares_Graph_Slash_Evo_2;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=1;y=0;sideOffset=0;lockpitch=true}
+
+Graph_Slash_Evo_3:
+  Conditions:
+  - hasaurastacks{auraName=graph_slash_aura;stacks=1} false
+  - hasaurastacks{auraName=graph_slash_aura;stacks=2} true
+  - onground true
+  Skills:
+  - lunge{velocity=0.4;velocityY=0} @forward{f=1;y=0;lockpitch=true}
+  - effect:sound{s=honor_evo:brutal.antares_evo_slash;volume=1;pitch=1} @origin
+  - auraremove{aura=graph_slash_aura;delay=1} @self
+  - totem{md=2;c=1;oH=Graph_Slash_Evo_DAMAGE;hnp=true;hp=true;hR=2;vR=2;i=1} @forward{f=1;lockpitch=true}
+  - summon{type=Antares_Graph_Slash_Evo_1;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=1;y=0;sideOffset=0;lockpitch=true}
+  - summon{type=Antares_Graph_Slash_Evo_2;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=1;y=0;sideOffset=0;lockpitch=true}
+  
+Graph_Slash_Evo_DAMAGE:
+  Skills:
+  - damage{a=25;pkb=true;hnp=true;hp=true}
+  - Aura{auraName=ATTACK_CD;duration=3} @self
+  
+#----- Esoteric Dash Evo -----#
+
+Esoteric_Dash_Evo:
+  Cooldown: 0
+  Conditions:
+  - crouching false
+  Skills:
+  - lunge{velocity=4;velocityY=0} @forward{f=15;y=0.1}
+  - summon{type=Esoteric_Dash_Evo;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=0;y=0;lockpitch=true}
+  - effect:particles{particle=flash;hS=2;vS=1;y=0.6;speed=0;forwardOffset=0;sideOffset=0} @self
+  - effect:particles{particle=flash;hS=2;vS=1;y=0.6;speed=0;forwardOffset=0;sideOffset=0;size=0.4} @self
+  - effect:sound{s=honor_evo:brutal.antares_evo_dash;volume=1.2;pitch=1.1} @origin
+
+#----- Aether Strike Evo -----#
+Aether_Strike_Evo:
+  Cooldown: 10.0
+  Skills:
+  - leap{velocity=200} @forward{f=10;y=15}
+  - orbital{bulletType=MOB;mob=Antares_Aether_Strike_Evo_1;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=15;oy=-1;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0} @self{lockpitch=true}
+  - effect:sound{s=entity.warden.heartbeat;volume=1.3;pitch=0.6} @self
+  - effect:sound{s=entity.warden.sonic_charge;volume=1.3;pitch=1.45} @self
+  - delay 15
+  - lunge{velocity=0.7;velocityY=-1} @forward{f=150;y=-5;lockpitch=true}
+  - stun{d=15;f=true} @self
+  - projectile{bulletType=MOB;mob=Antares_Aether_Strike_Evo_2;onHitBlockSkill=Aether_Strike_Evo_2;v=35;i=1;hR=1;vR=1;mr=30;hnp=true;hO=0;sE=false;sB=true;hs=false;hfs=0;sfo=0;syo=5;tyo=0} @Forward{f=15;y=-20;lockpitch=true}
+  
+Aether_Strike_Evo_2:
+  Skills:
+  - summon{type=Antares_Aether_Strike_Evo_Pro;amount=1;radius=0;yRadius=0;onSurface=true} @ProjectileForward{f=5;y=6}
+  - effect:sound{s=honor_evo:brutal.honor_evo_impact;volume=1;pitch=1} @origin
+  - summon{type=VFX_Windbound_Fury_Ground_Crack_Debris;amount=1;radius=0;yRadius=0;onSurface=true} @ProjectileForward{f=2;y=1.8}
+  - summon{type=Antares_Celestial_Explosion_Big;amount=1;radius=0;yRadius=0;onSurface=true} @ProjectileForward{f=2;y=0}
+  - summon{type=Antares_Blue_Ground_Crack;amount=1;radius=0;yRadius=0;onSurface=true} @ProjectileForward{f=2;y=1.8}
+  - effect:particles{particle=flash;hS=2;vS=1;y=0.6;speed=0;forwardOffset=0;sideOffset=0} @ProjectileForward{f=2;y=1.8}
+  - effect:particles{particle=flash;hS=2;vS=1;y=0.6;speed=0;forwardOffset=0;sideOffset=0;size=0.4} @ProjectileForward{f=2;y=1.8}
+  - effect:particlering{particle=redstone;color=#3edcd2;radius=1;points=10;amount=1;hS=0;vS=0;y=0.1} @ProjectileForward{f=2;y=1.8}
+  - effect:particlering{particle=redstone;color=#3edcd2;radius=2;points=30;amount=1;hS=0;vS=0;y=0.1;delay=1} @ProjectileForward{f=2;y=1.8}
+  - effect:particlering{particle=redstone;color=#3edcd2;radius=3;points=50;amount=1;hS=0;vS=0;y=0.1;delay=2} @ProjectileForward{f=2;y=1.8}
+  - effect:particlering{particle=redstone;color=#3edcd2;radius=4;points=80;amount=1;hS=0;vS=0;y=0.1;delay=3} @ProjectileForward{f=2;y=1.8}
+  - effect:particlering{particle=redstone;color=#3edcd2;radius=5;points=110;amount=1;hS=0;vS=0;y=0.1;delay=4} @ProjectileForward{f=2;y=1.8}
+  - effect:particlering{particle=redstone;color=#3edcd2;radius=6;points=150;amount=1;hS=0;vS=0;y=0.1;delay=5} @ProjectileForward{f=2;y=1.8}
+  - effect:particlering{particle=redstone;color=#3edcd2;radius=7;points=190;amount=1;hS=0;vS=0;y=0.1;delay=6} @ProjectileForward{f=2;y=1.8}
+  - effect:particlering{particle=redstone;color=#3edcd2;radius=8;points=220;amount=1;hS=0;vS=0;y=0.1;delay=7} @ProjectileForward{f=2;y=1.8}
+  - effect:particlering{particle=redstone;color=#3edcd2;radius=9;points=260;amount=1;hS=0;vS=0;y=0.1;delay=8} @ProjectileForward{f=2;y=1.8}
+  - totem{md=2;c=1;oH=Aether_Strike_Evo_DAMAGE_D;hnp=true;hp=true;hR=7;vR=7;i=1}
+  - blockwave{duration=40;radius=4;radiusY=5;velocity=2;shape=sphere;hidesourceblock=false} @projectileforward{f=2}
+  - delay 25
+  - effect:sound{s=honor_evo:brutal.honor_evo_impact;volume=1;pitch=1} @origin
+  - totem{md=2;c=1;oH=Aether_Strike_Evo_DAMAGE_D;hnp=true;hp=true;hR=7;vR=7;i=1}
+  - summon{type=VFX_Winbound_Fury_Ground_Crack_Debris;amount=1;radius=0;yRadius=0;onSurface=true} @ProjectileForward{f=2;y=1.8}
+  - summon{type=Antares_Celestial_Explosion_Small;amount=1;radius=0;yRadius=0;onSurface=true} @ProjectileForward{f=2;y=0.75}
+  - summon{type=VFX_Windbound_Fury_Ground_Crack_Debris;amount=1;radius=0;yRadius=0;onSurface=true} @ProjectileForward{f=2;y=0.75}
+  - blockwave{duration=40;radius=4;radiusY=5;velocity=2;shape=sphere;hidesourceblock=false} @projectileforward{f=2}
+  - delay 25
+  - effect:sound{s=antares_evo_vfx_sounds:brutal.antares_evo_despawn;volume=1;pitch=1} @origin
+
+Aether_Strike_Evo_DAMAGE_D:
+  Skills:
+  - skill{s=Aether_Strike_Evo_DAMAGE} @EntitiesNearOrigin{r=6}
+
+Aether_Strike_Evo_DAMAGE:
+  TargetConditions:
+  - owner{} false
+  Skills:
+  - damage{a=13;pkb=true;hnp=true;hp=true;i=true;ie=true}
+  - throw{velocityY=7}
+  - potion{type=SLOW;duration=40;level=50;hasParticles=false}
+  
+Aether_Strike_Evo_DAMAGE_SP:
+  Skills:
+  - skill{s=Aether_Strike_Evo_DAMAGE_S} @EntitiesNearOrigin{r=6}
+  
+Aether_Strike_Evo_DAMAGE_S:
+  TargetConditions:
+  - owner{} false
+  Skills:
+  - damage{a=25}
+  - throw{velocityY=7}
+  - potion{type=SLOW;duration=40;level=50;hasParticles=false}
+  
+Aether_Ultimate_Evo_DAMAGE_D:
+ Skills:
+ - skill{s=Aether_Ultimate_Evo_DAMAGE} @EntitiesNearOrigin{r=10}
+  
+Aether_Ultimate_Evo_DAMAGE:
+ Skills:
+ - damage{a=10;pkb=true;hnp=true;hp=true;ie=true;ia=true}
+
+#----- Light Flame Antares -----#
+
+# Code made by Seii #
+
+Light_Flame_Antares:
+  Skills:
+  - skill{s=LightFlame_Spiral_RING} @selflocation
+  - delay 5
+  - orbital{bulletType=MOB;mob=Antares_Light_Flame_Antares;hr=1;vr=1;hp=false;hnp=false;r=0;points=1;i=1;duration=110;oy=1;rx=0;ry=0;rz=0;avx=0;avy=0;avz=0} @self
+  - skill{s=LightFlame_Spiral_RING;repeat=30;repeatinterval=3} @self
+  - effect:sound{s=entity.illusioner.cast_spell;volume=0.8;pitch=0.8;repeat=25;repeati=5} @self
+  - effect:sound{s=item.trident.return;volume=0.4;pitch=0.8;repeat=25;repeati=5} @self
+  - summon{type=FX_LightFlame_Spieral;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=0;y=1}
+  - delay 100
+  - summon{type=Antares_Tornado;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=0;y=0}
+  - summon{type=Antares_Celestial_Explosion_Big;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=0;y=0}
+  - totem{md=2;c=1;oH=Aether_Strike_Evo_DAMAGE_D;hnp=true;hp=true;hR=7;vR=7;i=1}
+  - summon{type=VFX_Winbound_Fury_Ground_Crack_Debris;amount=1;radius=0;yRadius=0;onSurface=true} @ProjectileForward{f=2;y=1.8}
+  - delay 25
+  - summon{type=Antares_Celestial_Explosion_Big;amount=1;radius=0;yRadius=0;onSurface=true} @forward{f=0;y=0}
+  - totem{md=2;c=1;oH=Aether_Strike_Evo_DAMAGE_SP;hnp=true;hp=true;hR=7;vR=7;i=1}
+
+  - summon{type=VFX_Winbound_Fury_Ground_Crack_Debris;amount=1;radius=0;yRadius=0;onSurface=true} @ProjectileForward{f=2;y=1.8}
+  - effect:sound{s=honor_evo:brutal.honor_evo_impact;volume=1;pitch=1} @origin
+  - totem{md=2;c=1;oH=LightFlame_Spiral_PULL;hnp=true;hp=true;hR=2;vR=2;i=1} @forward
+  
+LightFlame_Spiral_PULL:
+  TargetConditions:
+  - owner{} false
+  Skills:
+  - pull{velocity=3.5;to=true}
+  - damage{a=35}
+  
+LightFlame_Spiral_RING:
+  Skills:
+  - totem{md=2;c=1;oH=LightFlame_Spiral_PULL;hnp=true;hp=true;hR=5;vR=5;i=1}
+  - effect:particlering{p=dust_color_transition;color1=#8df9ff;color2=#c2f9fc;radius=1;points=80;amount=1;hS=0;vS=0;y=0.1;size=0.75}
+  - effect:particlering{p=dust_color_transition;color1=#8df9ff;color2=#c2f9fc;radius=2;points=80;amount=1;hS=0;vS=0;y=0.1;size=0.75;delay=1}
+  - effect:particlering{p=dust_color_transition;color1=#8df9ff;color2=#c2f9fc;radius=3;points=80;amount=1;hS=0;vS=0;y=0.1;size=0.75;delay=2}
+  - effect:particlering{p=dust_color_transition;color1=#8df9ff;color2=#c2f9fc;radius=4;points=80;amount=1;hS=0;vS=0;y=0.1;size=0.75;delay=3}
+  - effect:particlering{p=dust_color_transition;color1=#8df9ff;color2=#c2f9fc;radius=5;points=80;amount=1;hS=0;vS=0;y=0.1;size=0.75;delay=4}
+  - effect:particlering{p=dust_color_transition;color1=#8df9ff;color2=#c2f9fc;radius=6;points=80;amount=1;hS=0;vS=0;y=0.1;size=0.75;delay=5}
+  - effect:particlering{p=dust_color_transition;color1=#8df9ff;color2=#c2f9fc;radius=6.5;points=80;amount=1;hS=0;vS=0;y=0.1;size=0.75;delay=6}
+ 
+#----- Heaven Judgement Evo -----#
+ 
+Heaven_Judgement_Evo:
+  Skills:
+  - summon{type=Antares_Heaven_Judgement_Evo;amount=1;radius=0;yRadius=0;onSurface=true} @self
+  - effect:sound{s=entity.illusioner.prepare_mirror;volume=1;pitch=1} @origin
+  - effect:particlering{particle=redstone;color=#3edcd2;radius=1;points=10;amount=1;hS=0;vS=0;y=0.1;delay=3} @self
+  - effect:particlering{particle=redstone;color=#3edcd2;radius=2;points=30;amount=1;hS=0;vS=0;y=0.1;delay=2} @self
+  - effect:particlering{particle=redstone;color=#3edcd2;radius=3;points=50;amount=1;hS=0;vS=0;y=0.1} @self
+  - delay 60
+  - effect:sound{s=entity.illusioner.cast_spell;volume=1;pitch=1} @origin
+  - effect:sound{s=entity.illusioner.prepare_blindness;volume=1;pitch=1} @origin
+  - skill{s=Aether_Ultimate_Evo_1} @forward
+  
+Aether_Ultimate_Evo_1:
+  Skills:
+  - skill{s=Aether_Ultimate_Evo_SKILL;repeat=10;repeatinterval=4} @RandomLocationsNearOrigin{a=2;r=9;s=3;minr=0}
+  
+Aether_Ultimate_Evo_SKILL:
+  Skills:
+  - effect:sound{s=entity.illusioner.cast_spell;volume=0.3;pitch="random(0.8, 1.1)";delay=3}
+  - randomskill{skills=Heaven_Evo_SUMMON_1,Heaven_Evo_SUMMON_2,Heaven_Evo_SUMMON_3}
+  
+Heaven_Evo_SUMMON_1:
+  Skills:
+  - summon{type=Antares_Heaven_Judgement_Skill;amount=1;radius=0;yRadius=0;onSurface=true}
+  
+Heaven_Evo_SUMMON_2:
+  Skills:
+  - summon{type=Antares_Heaven_Judgement_Skill;amount=1;radius=0;yRadius=0;onSurface=true}
+  
+Heaven_Evo_SUMMON_3:
+  Skills:
+  - summon{type=Antares_Heaven_Judgement_Skill;amount=1;radius=0;yRadius=0;onSurface=true}
+  
+Aether_Ultimate_Evo_Projectile:
+  Skills:
+  - projectile{bulletType=MOB;mob=Antares_Aether_Strike_Evo_3;onHitBlockSkill=Aether_Ultimate_Evo_DMG;v=20;i=1;hR=1;vR=1;mr=20;hnp=true;hO=0;sE=false;sB=true;hs=false;hfs=0;sfo=0;syo=15;tyo=0} @selflocation
+  
+Aether_Ultimate_Evo_DMG:
+  Skills:
+  - summon{type=Antares_Aether_Strike_Evo_Pro;amount=1;radius=0;yRadius=0;onSurface=true} @ProjectileForward{f=5;y=6}
+  - effect:sound{s=honor_evo:brutal.honor_evo_impact;volume=1;pitch=1} @origin
+  - summon{type=Ground_Crack_Debris;amount=1;radius=0;yRadius=0;onSurface=true} @ProjectileForward{f=2;y=2.7}
+  - summon{type=Antares_Celestial_Impact;amount=1;radius=0;yRadius=0;onSurface=true} @ProjectileForward{f=2;y=3}
+  - summon{type=Antares_Blue_Ground_Crack_Small;amount=1;radius=0;yRadius=0;onSurface=true} @ProjectileForward{f=2;y=2.7}
+  - totem{md=2;c=1;oH=Aether_Ultimate_Evo_DAMAGE_D;hnp=true;hp=true;hR=2;vR=2;i=1} 
+  - delay 50
+  - effect:sound{s=honor_sounds:brutal.honor_despawn;volume=1;pitch=1} @origin

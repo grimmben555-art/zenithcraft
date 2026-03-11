@@ -1,0 +1,11 @@
+info:
+  namespace: soulpiercer
+items:
+  soulpiercer_weapon:
+    display_name: "soulpiercer_weapon"
+    permission: soulpiercer_weapon
+    resource:
+      material: NETHERITE_SWORD
+      model_id: 222300
+      generate: false
+      model_path: soulpiercer_model/soulpiercer_weapon

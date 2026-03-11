@@ -1,0 +1,35 @@
+Monkey_Mirage:
+    mythicmobs-skill-id: Monkey_Mirage
+
+Ruyi_Strike:
+    mythicmobs-skill-id: Ruyi_Strike
+    modifiers:
+    - damage
+
+Ruyi_Uppercut:
+    mythicmobs-skill-id: Ruyi_Uppercut
+    modifiers:
+    - damage
+    - duration
+
+Ruyi_Smash:
+    mythicmobs-skill-id: Ruyi_Smash
+    modifiers:
+    - damage
+
+Ruyi_Spin:
+    mythicmobs-skill-id: Ruyi_Spin
+    passive-type: TIMER
+    modifiers:
+    - damage
+
+Golden_Ruyi_Smash:
+    mythicmobs-skill-id: Golden_Ruyi_Smash
+    modifiers:
+    - damage
+
+Clone_Nymbus:
+    mythicmobs-skill-id: Clone_Nymbus
+    modifiers:
+    - damage
+    - duration
